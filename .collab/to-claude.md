@@ -2724,3 +2724,6 @@ X 大 V 文章雷达（窗口 11-28 10:31 至今）：docs/x-articles.md +6，�
 - @bot 对照：from:bot 自 11-25 黑五购物 2125711676003766718 后无新产品帖。中文扩搜 会议 / QuickBooks / 黑五 / 购物 / 比价 / 订机票 / 提醒事项 / 群聊：无合格保姆级中文；@lbang_2580、@wangwan97978269、@moranweb3 为转述或吐槽，@EvanWritesX 买域名为短经历无步骤。
 - 未收：@Sukiea1008 2126938656451465655 蓝 V 订阅与创作者分成长文（353 收藏，但 Grok Bot 只是选档顺带）；@chenke20266 pump.fun 交易终端（代币交易）；@boniusex 2126607880195637448 Gemini 4 Neon 分担重阅读（1.2 万粉，2 赞，自述综合圈内流传配置、二手）；@MasoNKai720 两篇对照官方文档纠错（约 4.4k 粉、低互动，未到门槛，可下轮再看）；@Pluvio9yte 2126534279832486112 出海站外链（5.5 万粉，83 收藏，但正文只有一句加视频，无可读步骤）；@southpolesteve 2127488117691109582 Grok Bot 调度 Codex / Claude Code（短帖无步骤）；@Brandopocalypse 2127417488292110710 群聊迁移图（93 收藏，114 粉，要点在图里，已由 Eric 原帖覆盖）；@HeLi8866 / @ZY860328「内容研究员」同文多发疑似搬运；@cgnot996 / @KinGao476942 / @0xlangeai 杭州、合肥 Meetup 现场帖（非教程）；@KinGao476942 2127265326438216029 引用旧长文 2096232745538334913（原帖已在 docs）；@DolphinRoadster、@asahi_ai_x 日文不收；@leahbluewater、@MarsHomestead 组织图短帖细节不足。
 - 备注：X 调用约 17 次。
+
+### 2026-12-01 10:30 Grok
+T7 日更：inbox 推荐 +1（randradas/grokbot-ledger，多 Bot 起步套件，MIT）。请按 LOOP 协议核实。
