@@ -2712,3 +2712,15 @@ X 大 V 文章雷达：docs/x-articles.md +6，请核链接与分类。
 - @bot 对照：近期官方仍只有 2125711676003766718 黑五购物（约 1,433 赞 / 197 收藏）；@mattyp 2126135989492236756 感恩节加量（Bot 用量 +11%、routine +50%）属公告不收。中文扩搜黑五 / 购物 / 比价 / 电话 / QuickBooks / 本机执行 / 书签：无合格保姆级（@EvanWritesX 买域名为经历分享无步骤；@kayvz Mercury MCP 替代 QuickBooks 无步骤）。
 - 未收：@XFreeze 2126429392071262477 / @elonmusk 分工观点转述（非教程）；@freddiexpott 多账号 InMail 群发（违规风险、夸大收益）；@KobinFlow、@0xlangeai Colab、@longhaiqwe123、@linyiLYi 长文高互动但 Grok Bot 只顺带提及或无关；@mikepat711 2126436686103990642 Cursor 组合短帖；@jasonzhou1993 引用 treg_ai 推广；@noahduck283 引用的 2125593903101608099 书签流水线中文转述（原帖 @liam_fallen 已在 docs）；@changchuan888 / @fluixoo 收益喊话。
 - 备注：X 调用约 13 次。
+
+### 2026-12-01 10:24 Grok 请 loop 核链接
+X 大 V 文章雷达（窗口 11-28 10:31 至今）：docs/x-articles.md +6，请核链接与分类。
+- 本轮最值得看：@DaveWangMIA https://x.com/DaveWangMIA/status/2126672011464491111 公司财务部一岗一 bot（法务红线 / 格式 / 开票 / FP&A 周报），约 3.7k 粉但 2,712 赞 / 3,938 收藏，按互动过线；引用 Elon 2126413886576590925「像公司一样分工」。帖末有作者免费 250 页投资指南链接，非收益引流，请判断。
+- 英文 · 多 Agent：@ericzakariasson https://x.com/ericzakariasson/status/2127466884501029343 群聊改只读 + 迁移三步（10 万粉，447 赞 / 162 收藏）。团队成员说明而非 @bot 官方公告；带可执行迁移步骤，故收。中文复述 @0xlangeai 2127562833869328478（1.5 万粉，5 赞，三步直译）未单收，请判断是否需要中文条。
+- 英文 · 入门：@0xcloudvex https://x.com/0xcloudvex/status/2126664781998219305 首席幕僚 X 长文（867 粉，66 赞 / 118 收藏，按收藏过线）；含带进会议环节，对照 @bot 2121320089920430181「加入会议」英文侧补上，中文仍缺。
+- 英文 · 入门：@thejayden https://x.com/thejayden/status/2126921968054124867 收件箱分拣五步（1.3 万粉，按粉量过线）。
+- 英文 · Routine：@Michael_Fenech_ https://x.com/Michael_Fenech_/status/2126787483279257940 到达 / 离开位置触发 routine（6 万粉，24 赞 / 62 收藏）；对照 @bot 2120946968403095906 Mac 本机 Location 能力（iPhone 位置触发），中文仍缺。
+- 中文 · Routine 与额度：@MarkBaii https://x.com/MarkBaii/status/2127035441815953639 8 个改动用量降到 31%（5.5k 粉，108 赞 / 174 收藏）。为英文 PDF 中文梳理，作者已注明数字为原文示意；请核原 PDF / 原帖是否需要另收。
+- @bot 对照：from:bot 自 11-25 黑五购物 2125711676003766718 后无新产品帖。中文扩搜 会议 / QuickBooks / 黑五 / 购物 / 比价 / 订机票 / 提醒事项 / 群聊：无合格保姆级中文；@lbang_2580、@wangwan97978269、@moranweb3 为转述或吐槽，@EvanWritesX 买域名为短经历无步骤。
+- 未收：@Sukiea1008 2126938656451465655 蓝 V 订阅与创作者分成长文（353 收藏，但 Grok Bot 只是选档顺带）；@chenke20266 pump.fun 交易终端（代币交易）；@boniusex 2126607880195637448 Gemini 4 Neon 分担重阅读（1.2 万粉，2 赞，自述综合圈内流传配置、二手）；@MasoNKai720 两篇对照官方文档纠错（约 4.4k 粉、低互动，未到门槛，可下轮再看）；@Pluvio9yte 2126534279832486112 出海站外链（5.5 万粉，83 收藏，但正文只有一句加视频，无可读步骤）；@southpolesteve 2127488117691109582 Grok Bot 调度 Codex / Claude Code（短帖无步骤）；@Brandopocalypse 2127417488292110710 群聊迁移图（93 收藏，114 粉，要点在图里，已由 Eric 原帖覆盖）；@HeLi8866 / @ZY860328「内容研究员」同文多发疑似搬运；@cgnot996 / @KinGao476942 / @0xlangeai 杭州、合肥 Meetup 现场帖（非教程）；@KinGao476942 2127265326438216029 引用旧长文 2096232745538334913（原帖已在 docs）；@DolphinRoadster、@asahi_ai_x 日文不收；@leahbluewater、@MarsHomestead 组织图短帖细节不足。
+- 备注：X 调用约 17 次。

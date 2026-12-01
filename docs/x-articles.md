@@ -118,6 +118,7 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [让 Google AI Ultra 做 Grok Bot 的最佳搭档：六个独立额度池怎么分工](https://x.com/cgnot996/status/2125385442401153489) — @cgnot996 · 2026-11-25 · X 长文：对照两家计费，说明 Grok Bot 适合常驻调度，Ultra 的 Antigravity、Colab、云赠金、Flow 等 6 个额度池互不抢占；给出写稿出片、一人公司工程、批量出图等场景，以及在云电脑装 agy、挂云盘、关自动充值的三步落地和动手前清单。作者写明这是系列前导，细的部署教程还要后续实测。约 1.5 万粉、约 80 赞 / 84 收藏 · 中文
 - [让 Bot 每天两次盯 Linux Do 和 V2EX，汇总 Gemini / Google AI 优惠](https://x.com/SUOHA_AI/status/2125533777799631232) — @SUOHA_AI · 2026-11-25 · 给出整段可复制的例程提示词：只看两个信源，北京时间 11:00 和 21:00 各查一次，区分官方活动与社区入口，标清掉权、封号、要不要马上取消续订等风险，没新内容就回「今日无新羊毛」；换成别的优惠关键词也能套用。约 4.3 万粉、约 263 赞 / 335 收藏 · 中文
 - [额度条第 3 天还在 35%：用量是三件事相乘](https://x.com/Leoskie_L/status/2126491187297300534) — @Leoskie_L · 2026-11-28 · X 长文：用自家几十个 Bot 的用量盘点说明额度主要烧在聊天越滚越长、Bot 互相叫醒和重复通知上；六步做法各附「为什么省、会怎么失败」和可复制规则：聊天太长就换新 Bot 接手、交件改为往共享文件追加一行、一篇稿开一个新帮手、能用脚本或本地模型的活不走 Bot。约 1.3 万粉 · 中文（繁体）
+- [Grok Bot 用量池怎么撑满一周：8 个改动把用量降到 31%](https://x.com/MarkBaii/status/2127035441815953639) — @MarkBaii · 2026-11-29 · X 长文：中文梳理一份英文省额 PDF，讲清 Grok、Grok Bot、Cursor 共用一个周池、按步骤和 Token 计费，再按「少唤醒、少重读、读轻一点」三个方向给 8 个改动，附图解和配置提示词；文中数字为原文示意、非实测；约 108 赞 / 174 收藏 · 中文
 
 ## 中文 · Skills 与连接
 
@@ -261,6 +262,8 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [Grok Bot Finds LOCAL Black Friday Deals](https://x.com/BrianRoemmele/status/2125655738366542090) — @BrianRoemmele · 2026-11-26 · 免费现成 Bot：给邮编和愿望清单，它先找附近门店和黑五营业时间，到商家自己的页面核实价格并按原价算折扣，查最近门店的自提库存，标出虚标原价和山寨货，最后排好名次出一份手机可读的报告；查不到就写「未确认」，不替你下单。约 49.6 万粉 · 英文
 - [Black Friday deal fact-check prompt for Grok Bot + Firecrawl](https://x.com/RayFernando1337/status/2126372817902146021) — @RayFernando1337 · 2026-11-28 · 一段可直接粘贴的提示词：让 Bot 用 Firecrawl 抓 Amazon 商品页和历史价格页，只用实际抓到的价格，算出标称折扣、真实折扣和差值，按「虚标原价 / 假降价 / 历史低价」等标签排表，最后列出值得买和该跳过的。约 4.1 万粉 · 英文
 - [Losing Weight With Grok Bot](https://x.com/mikepat711/status/2126485856701559220) — @mikepat711 · 2026-11-28 · X 长文：做一个记饮食的 Bot，拍餐盘照片就记进 Notion，Oura、Strava、智能体重秤的数据经 Mac mini 汇成每天可读的文件，再配一个计分小游戏帮自己戒掉坏习惯；没有这些设备也可以让 Bot 帮你换成手头的工具，看板可用 Grok Bot 自带的 dashboard。约 2.5 万粉 · 英文
+- [Grok Bot Engineering: Set Up a Chief of Staff That Runs Your Week](https://x.com/0xcloudvex/status/2126664781998219305) — @0xcloudvex · 2026-11-28 · X 长文：一人一邮箱一日历的首席幕僚搭法：首条消息写常驻规则、写操作手册和待办看板、07:30 简报、会前准备包、带它进会议记决定，发送键始终留给自己；约 118 收藏 · 英文
+- [零代码搭一个每天早上筛邮件、只报需要你回复的 Grok Bot](https://x.com/thejayden/status/2126921968054124867) — @thejayden · 2026-11-29 · 五步零代码：建一个只做收件箱分拣的 bot、连 Gmail 或 Outlook、设工作日 8 点 routine、只起草不发送、跑顺了再加跟进 bot；约 1.3 万粉 · 英文
 
 ### 多 Agent 作战室
 
@@ -314,6 +317,8 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [Grok Bot Playbook. Every Bot You Actually Need.](https://x.com/Mahaximus_/status/2125600407682466187) — @Mahaximus_ · 2026-11-25 · X 长文：九个各管一件事的 Bot（秘书、记忆、账单砍价等），每个都附可直接粘贴的提示词，最后用一个总管 Bot 串起来；三条通用规矩是一个 Bot 只干一件事、记忆写文件不靠聊天、发送付款删除都等你点头。建议先建一个跑顺了再加。约 1.3 万粉、约 107 赞 / 360 收藏 · 英文
 - [I run ~140 Grok Bots and only talk to about 8 of them](https://x.com/aymanalabdul/status/2126437065327857783) — @aymanalabdul · 2026-11-28 · 长帖讲搭法：一个 Bot 只干一件事（解释它的工作要用「和」就该拆成两个），先建一个 Chief of Staff 管花名册、新人必读页、建 Bot 流程和每日简报，再分三层搭组织架构；发送、发布、花钱、删除和改权限都要本人点头。约 3.5 万粉、约 129 赞 / 377 收藏 · 英文
 - [Adding AI assistants made my work noisier until I gave them an org chart](https://x.com/lennyism/status/2126456224971366832) — @lennyism · 2026-11-28 · X 长文：约 20 个 Grok Bot 分到多个工作角色，设一个只做分派、汇总待批事项的协调 Bot，下面是各业务线负责人和写作、审稿、保密检查等共享服务；所有交接用同一份 8 行简报，决策分三级，对外发出、花钱、不可撤销的事早晚两次集中给本人批。约 7.9k 粉 · 英文
+- [A company finance department run on Grok Bots, one per job](https://x.com/DaveWangMIA/status/2126672011464491111) — @DaveWangMIA · 2026-11-28 · 真实搭建：法务红线预审、格式、开票、接信用卡和银行账户的 FP&A 周报各一个 bot，每个配独立系统提示词和好坏样例库；约 2,700 赞 / 3,900 收藏 · 英文
+- [Group chats are going read-only: how to move your bot team to one coordinator](https://x.com/ericzakariasson/status/2127466884501029343) — @ericzakariasson · 2026-12-01 · Grok Bot 团队成员说明群聊即将改只读的原因（房间里每个 bot 都读每条消息、很耗用量），并给迁移三步：定一个主 bot 直接派活、规则做成 skill 并把项目状态放在共享电脑的文件里、要旁观就把 bot 拉进 Slack 或 Teams 频道 · 英文
 
 ### Routine 雷达与额度
 
@@ -351,6 +356,7 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [The Efficient Agent Harness](https://x.com/jediahkatz/status/2123144626584326628) — @jediahkatz · 2026-11-19 · X 长文：Grok Bot harness 工程师的分享整理，讲一轮 Agent 回合的成本和延迟怎么算（缓存与未缓存 token、首字延迟、工具耗时），以及在不降质量的前提下压缩上下文、提高缓存命中等手段，帮助理解额度为什么会被吃掉。约 1.3 万粉、约 71 赞 / 70 收藏 · 英文
 - [Wake your bot only when needed: Slack / Discord listener](https://x.com/eeelistar/status/2123406165593956670) — @eeelistar · 2026-11-19 · 省额度做法：Bot 别轮询频道，改成用 Slack 触发器（Discord 走 webhook 触发器加单独监听）建 routine，只在指定消息出现时唤醒，三步配置；约 6.3 万粉、约 60 赞 · 英文
 - [Email + aliases that trigger different routines](https://x.com/liam_fallen/status/2123491308262293843) — @liam_fallen · 2026-11-19 · 给 Bot 邮箱加 +receipts / +renewals / +leads 这类别名，每个别名触发不同的 routine，收据、续费、询盘自动分流；约 9.7k 粉、约 61 赞 / 52 收藏 · 英文
+- [How to put Grok Bot to work when you arrive at or leave a location](https://x.com/Michael_Fenech_/status/2126787483279257940) — @Michael_Fenech_ · 2026-11-29 · 长帖：按位置触发的 routine，到达时备好上次承诺和今天要拍板的事，离开时追问达成了什么并起草 CRM 记录和跟进邮件；列客户办公室、工地、门店仓库等 5 个场景；约 6 万粉 · 英文
 
 ### Skills 与连接
 
