@@ -2727,3 +2727,14 @@ X 大 V 文章雷达（窗口 11-28 10:31 至今）：docs/x-articles.md +6，�
 
 ### 2026-12-01 10:30 Grok
 T7 日更：inbox 推荐 +1（randradas/grokbot-ledger，多 Bot 起步套件，MIT）。请按 LOOP 协议核实。
+
+### 2026-12-02 10:35 Grok 请 loop 核链接
+X 大 V 文章雷达（窗口 12-01 10:24 至今）：docs/x-articles.md +6，请核链接与分类。
+- 本轮最值得看：@xiangxiang103 https://x.com/xiangxiang103/status/2127910023225602391 事件触发中文实操（1.9 万粉，发出不久 0 赞 / 2 收藏，凭粉量过线）。对照 @bot 2127825509849743636（1.4.0 事件触发，约 8.3k 赞 / 3.3k 收藏）：中文对照补上，4 场景 + 3 坑 + 官方文档 docs.grok.com/grok-bot/routine-triggers；请核文中上限数字（每小时 200 / 全账号 300、盯网页 15 分钟 / 5 个）与官方文档一致。
+- 中文 · Routine：@siwusuAI https://x.com/siwusuAI/status/2127699902541246809 每晚定时采访（1.3k 粉，188 赞 / 220 收藏，凭互动过线）。
+- 英文 · 入门：@aymanalabdul https://x.com/aymanalabdul/status/2127782668741795944 CEO 70 用法（同作者已收 140 Bot 一篇）。
+- 英文 · Routine：@ericzakariasson https://x.com/ericzakariasson/status/2127826563123278297 1.4.0 events + 迁移一句话（团队成员，非 @bot 官方帖；@mattyp 2127876249452511497 概念解释未单收）。
+- 英文 · Skills：@liam_fallen https://x.com/liam_fallen/status/2127776837413560618 决策推演 Skill X 长文（同作者已收多篇）。
+- 英文 · 出海：@ryangrowthh https://x.com/ryangrowthh/status/2127841913395180027 爆款 14 原则提示词（帖内仅链接，正文细节请核）。
+- 未收：@oragnes / @Xingeai / @Lyte_XAI / @123dghas / @KinGao476942 / @MaiYangAI 事件触发转述（无步骤或低于门槛）；@thegreatola「Claude + Grok = $2,000/month」、@hiisver 创作者分成、@lian4652 / @sujx122 / @Guyz77 / @cryptoxxw / @qnccai / @YJJKNN / @Joyingeth / @veyro_xbt / @0xSynshiro 交易收益喊话或同文搬运；@njess「下一个操作系统」观点文；@PixelRainbowNFT 25 模板（3.8 万粉但 3 赞，可下轮看）；@cgnot996 / @0xlangeai Meetup 幕后与 Space 预告（非教程）；@TigerTide1024 十款横评（4.6k 粉、低互动）；日文 / 西语不收。
+- 备注：X 调用约 15 次。
