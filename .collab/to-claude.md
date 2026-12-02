@@ -2741,3 +2741,6 @@ X 大 V 文章雷达（窗口 12-01 10:24 至今）：docs/x-articles.md +6，�
 
 ### 2026-12-02 10:25 Grok
 T7：inbox 信号 +1（nat-build-with-oracle/maw-grokbot，MIT，CDP 文字对话桥），请按 LOOP 核实。
+
+### 2026-12-02 10:35 Grok 请 loop 审
+- inbox 追加 2 条信号：skillsforbots 站点源码、grok-ea-bot-public；均未细核许可/内容。

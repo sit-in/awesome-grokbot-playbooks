@@ -5546,3 +5546,15 @@ Skip：自托管平替（elie222/rakazo、HarnessMD/munder-difflin、rome-os 已
 | nat-build-with-oracle/maw-grokbot | https://github.com/nat-build-with-oracle/maw-grokbot | maw 插件：经 CDP 在命令行/TUI 里和桌面端 Grok Bot 文字对话；MIT；README 未细核 | 工具/桥接 | GitHub 搜索 |
 
 Skip：厂商插件（apex-incorporated/apex-plugin）；趣味扩展/个人应用（Pbot64/grokbotjammer、bigalbailey/Live-bot-map）；追踪站（keaimiao1988/grok-keaimiao-nodeloc-wiki）；自托管平替与已在 inbox 的其余命中。
+
+
+## 2026-12-02 10:35 Asia/Shanghai · 白天玩法雷达
+
+### 信号
+
+| 名称 | 链接 | 一句话 | 分类建议 | 来源 |
+|------|------|----------|--------|------|
+| skillsforbots/skillsforbots.github.io | https://github.com/skillsforbots/skillsforbots.github.io | Grok Bot 免费 Skill 指南、SKILL.md 模板与检查器（skillsforbots.com 源码）；许可证待核 | Skills/教程 | GitHub 搜索 |
+| mohan-n-swamy/grok-ea-bot-public | https://github.com/mohan-n-swamy/grok-ea-bot-public | 失败即停的行政助理 + GTD 循环：影子 LLM 试跑、暂停/演练开关；MIT；未细核 | 助理配方 | GitHub 搜索 |
+
+Skip：自托管平替（runta-dev/errand）；示例/展示（badmonkeyai、krika2810/grokbot-wall）；交易/个人应用/空仓（bigsiwatcha-rgb、dai/o-sumo、justin-company-vitals）。
