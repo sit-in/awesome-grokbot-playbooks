@@ -5535,3 +5535,14 @@ Skip：个人应用/语音桌面（jamiepopp12/grok-bot-ui、sunny-xia-ada/grok-
 | randradas/grokbot-ledger | https://github.com/randradas/grokbot-ledger | 5 个 Bot 的起步套件：只和 Chief 一个入口对话，每个请求变成一张短任务卡，例程交给对应专员 Bot，一次性提示词引导开通，强调省用量；MIT | 多 Agent | GitHub 搜索 |
 
 Skip：自托管平替（elie222/rakazo、HarnessMD/munder-difflin、rome-os 已收）；个人单技能（b1rdmania/claude-plain-english-skill、AmericanSI 系列）；交易/空仓/黑客松（itayoliv/Hedgefund、dryprogrammer/*、Polaris-a-b/*）；已在 inbox 的其余命中。
+
+
+## 2026-12-02 10:25 Asia/Shanghai · T7 日更雷达
+
+### 信号
+
+| 名称 | 链接 | 一句话 | 分类建议 | 来源 |
+|------|------|----------|--------|------|
+| nat-build-with-oracle/maw-grokbot | https://github.com/nat-build-with-oracle/maw-grokbot | maw 插件：经 CDP 在命令行/TUI 里和桌面端 Grok Bot 文字对话；MIT；README 未细核 | 工具/桥接 | GitHub 搜索 |
+
+Skip：厂商插件（apex-incorporated/apex-plugin）；趣味扩展/个人应用（Pbot64/grokbotjammer、bigalbailey/Live-bot-map）；追踪站（keaimiao1988/grok-keaimiao-nodeloc-wiki）；自托管平替与已在 inbox 的其余命中。

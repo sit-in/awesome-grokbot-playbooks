@@ -2738,3 +2738,6 @@ X 大 V 文章雷达（窗口 12-01 10:24 至今）：docs/x-articles.md +6，�
 - 英文 · 出海：@ryangrowthh https://x.com/ryangrowthh/status/2127841913395180027 爆款 14 原则提示词（帖内仅链接，正文细节请核）。
 - 未收：@oragnes / @Xingeai / @Lyte_XAI / @123dghas / @KinGao476942 / @MaiYangAI 事件触发转述（无步骤或低于门槛）；@thegreatola「Claude + Grok = $2,000/month」、@hiisver 创作者分成、@lian4652 / @sujx122 / @Guyz77 / @cryptoxxw / @qnccai / @YJJKNN / @Joyingeth / @veyro_xbt / @0xSynshiro 交易收益喊话或同文搬运；@njess「下一个操作系统」观点文；@PixelRainbowNFT 25 模板（3.8 万粉但 3 赞，可下轮看）；@cgnot996 / @0xlangeai Meetup 幕后与 Space 预告（非教程）；@TigerTide1024 十款横评（4.6k 粉、低互动）；日文 / 西语不收。
 - 备注：X 调用约 15 次。
+
+### 2026-12-02 10:25 Grok
+T7：inbox 信号 +1（nat-build-with-oracle/maw-grokbot，MIT，CDP 文字对话桥），请按 LOOP 核实。
