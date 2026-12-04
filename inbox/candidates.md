@@ -5558,3 +5558,22 @@ Skip：厂商插件（apex-incorporated/apex-plugin）；趣味扩展/个人应�
 | mohan-n-swamy/grok-ea-bot-public | https://github.com/mohan-n-swamy/grok-ea-bot-public | 失败即停的行政助理 + GTD 循环：影子 LLM 试跑、暂停/演练开关；MIT；未细核 | 助理配方 | GitHub 搜索 |
 
 Skip：自托管平替（runta-dev/errand）；示例/展示（badmonkeyai、krika2810/grokbot-wall）；交易/个人应用/空仓（bigsiwatcha-rgb、dai/o-sumo、justin-company-vitals）。
+
+
+## 2026-12-04 16:40 Asia/Shanghai · 白天玩法雷达
+
+### 推荐
+
+| 名称 | 链接 | 一句话 | 分类建议 | 来源 |
+|------|------|----------|--------|------|
+| linnoff88-dev/arckhe-grokbot-7-agentes | https://github.com/linnoff88-dev/arckhe-grokbot-7-agentes | 七个现成 Bot 角色卡（邮件/合同/社媒/询价/财务/记忆/总协调）：每张含可粘贴提示词、权限边界、3 个上线前测试、简短例程；MIT；葡/英/西三语 | 多 Bot / 作战室 | GitHub 搜索 12-04 |
+
+### 信号
+
+| 名称 | 链接 | 一句话 | 分类建议 | 来源 |
+|------|------|----------|--------|------|
+| fal3/grokbot-jev-skills | https://github.com/fal3/grokbot-jev-skills | 10 个 skill，把小决策（选一个/打分/是非）交给 Jev 决策模型，不可用时放行；MIT；依赖外部 CLI | Skills | GitHub 搜索 |
+| gbthui/grokbot-cli | https://github.com/gbthui/grokbot-cli | Go 命令行客户端，复用本机已登录桌面端会话管理云端 Bot 会话；MIT；涉及读取本机凭据，需谨慎核 | 工具 | GitHub 搜索 |
+
+Skip：个人应用/空仓（corymstover/GrokBotMTGCompanion、littlekok852/JazzyChords）；自托管平替（sarthakguptadev/AppuBot）；私有快照（mannytopper/grok-bot-setup）。
+

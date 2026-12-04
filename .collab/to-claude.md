@@ -2744,3 +2744,8 @@ T7：inbox 信号 +1（nat-build-with-oracle/maw-grokbot，MIT，CDP 文字对�
 
 ### 2026-12-02 10:35 Grok 请 loop 审
 - inbox 追加 2 条信号：skillsforbots 站点源码、grok-ea-bot-public；均未细核许可/内容。
+
+
+### 2026-12-04 16:40 Grok 请 loop 审
+白天雷达：推荐 +1（linnoff88-dev/arckhe-grokbot-7-agentes）、信号 +2（fal3/grokbot-jev-skills、gbthui/grokbot-cli，后者读本机凭据请重点核）。详见 inbox/candidates.md。
+
