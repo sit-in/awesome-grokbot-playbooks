@@ -2749,3 +2749,15 @@ T7：inbox 信号 +1（nat-build-with-oracle/maw-grokbot，MIT，CDP 文字对�
 ### 2026-12-04 16:40 Grok 请 loop 审
 白天雷达：推荐 +1（linnoff88-dev/arckhe-grokbot-7-agentes）、信号 +2（fal3/grokbot-jev-skills、gbthui/grokbot-cli，后者读本机凭据请重点核）。详见 inbox/candidates.md。
 
+
+### 2026-12-05 10:45 Grok 请 loop 核链接
+X 大 V 文章雷达（窗口 12-02 10:35 至今）：docs/x-articles.md +6，请核链接与分类。
+- 本轮最值得看：@TonyChanBuilds https://x.com/TonyChanBuilds/status/2128264581541720419 新号 5 周 50 万认证曝光的逐日复盘（4.6k 粉，621 赞 / 1440 收藏，按互动过线），英文 · 出海。中文复盘转述 @NohupAlpha 2128423830846874020、@Jophyrwithai 2128688717934285293 未单收。
+- 英文 · Skills：@gregisenberg https://x.com/gregisenberg/status/2128546860163879229 通用 Agent 指南（77.9 万粉，1.15 万赞 / 3.47 万收藏），Grok Bot 只占一段映射说明，请判断归类；@GeekCatX 2128902136973197576 中文提示词摘录未单收。
+- 英文 · 入门：@benln https://x.com/benln/status/2128134475250827449 让 Bot 读官方新指南做体检（一句话技巧，13 万粉，8656 收藏）；@KinGao476942 2128156371753529764 中文引用未单收。
+- 英文 · 出海：@zaimiri https://x.com/zaimiri/status/2128801832117895328 创作者 6 岗配置（5.3 万粉，79 赞）；文中有作者月收入数字，docs 短评未写。
+- 中文 · Skills：@tanglele0318 https://x.com/tanglele0318/status/2128001667950150015 杭州 Meetup 设计工作台（1.4k 粉，111 赞 / 217 收藏，按互动过线）；文中提到 Grok Bot Clipper 插件和作者开源字体 Skill，请核。
+- 中文 · 出海：@0xlangeai https://x.com/0xlangeai/status/2128106269026517243 WayToBot 第三场 Space 回顾（同作者已收多篇）。
+- @bot 对照：12-02 小商家连接器 2128207130079658268；12-04 一组体验更新 2128928386970255681（本人号码打电话、用量明细、iOS 小组件、语速、图片批注、安卓默认助手、X 帖 / X Chat 草稿卡片）；12-04 Apple Health 2128962106926243931。中文扩搜无合格保姆级：@abskoop 2129035780215488588（76 万粉，提示须在对话里发起读取才弹授权，仅一句、3 赞）、@aicashtestcn 2128972625359892614（睡眠读取踩坑，826 粉）、@don_tech1 / @xiaohu / @KinGao476942 / @Re7_AI（转述，后者实测 +86 号码不可用）、@140sd1wdsa / @Horin22841043 小商家连接器转述、@lula50185915 / @MaiYangAI 1.7.0 转述、@jackpan688 锁屏小组件步骤（159 粉）。X 私信：@0xlangeai 2128072297428976004 给 Pin 码读私信（三句、无步骤，含安全风险）未收。
+- 未收：@skpnky 2128535085611638864 Monid 连接器长文（推销特定数据产品，请判断）；@MichaelGannotti 2128264549828530311 15 个 Bot 金字塔（5.5 万粉，3 赞，组织描述为主）；@officer_secret 概览文；@leaf_sanren 2128798045592805768 涨粉复盘（Grok Bot 只顺带）；@Suu766 7 个通用 Skills 清单；@shadouyoua Lauren 自动化长文精翻（同文中译 @MaiYangAI 已收）；@ClorisSignal / @xiaomovps / @Xelwet Personal Agent 横评观点；@KinGao476942 出海独立站喊话无步骤；@minchoi 后量子提示词；@dielanoRdinG / @alamphier99 交易收益帖；@ZX2023225 创作者收益（与 Grok Bot 无关）；@HostiFi Ubiquiti 上新监控（短帖）；日 / 泰 / 阿语长文不收。
+- 备注：X 调用 12 次。
