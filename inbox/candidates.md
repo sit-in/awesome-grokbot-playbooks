@@ -5577,3 +5577,28 @@ Skip：自托管平替（runta-dev/errand）；示例/展示（badmonkeyai、kri
 
 Skip：个人应用/空仓（corymstover/GrokBotMTGCompanion、littlekok852/JazzyChords）；自托管平替（sarthakguptadev/AppuBot）；私有快照（mannytopper/grok-bot-setup）。
 
+
+## 2026-12-05 10:40 Asia/Shanghai · T7 日更雷达
+
+### 推荐
+
+| 名称 | 链接 | 一句话 | 分类建议 | 来源 |
+|------|------|----------|--------|------|
+| thoughtpilot99/grok-gtm-team | https://github.com/thoughtpilot99/grok-gtm-team | 8 个 Bot 跑增长全流程，克隆接入后每天只批一份名单；MIT；未细核 | 多 Bot / 作战室 | GitHub 搜索 12-05 |
+| Paulo-Augusto-Malfara/grok-bot-fleet | https://github.com/Paulo-Augusto-Malfara/grok-bot-fleet | 一队 Bot 的模式：总管 + 审批关卡 + 评审委员会；MIT；未细核 | 多 Bot / 作战室 | GitHub 搜索 |
+| tszkitzhao/grok-bot-templates | https://github.com/tszkitzhao/grok-bot-templates | 8 个现成 Bot 模板（邮件/学校/财务/客服/法务/电话/新闻 + 管其余的 HR Bot）；MIT；未细核 | 模板 | GitHub 搜索 |
+| yatesd/grok-bot-team-playbook | https://github.com/yatesd/grok-bot-team-playbook | 小服务业务跑 Bot 团队的可复用模式；MIT；未细核 | 多 Bot / 作战室 | GitHub 搜索 |
+| MikeysMolecules/grok-bot-builds | https://github.com/MikeysMolecules/grok-bot-builds | 模板、skill、SOP 与零成本工具合集；MIT；未细核 | Skills / 模板 | GitHub 搜索 |
+| jrpgricardo/rules-md-grok-bots | https://github.com/jrpgricardo/rules-md-grok-bots | 每个 Bot 开工前都读的共享 RULES.md：规则、评审流程、如何增补；MIT | 协作规范 | GitHub 搜索 |
+
+### 信号
+
+| 名称 | 链接 | 一句话 | 分类建议 | 来源 |
+|------|------|----------|--------|------|
+| brandgr1m/grokbot-diagram | https://github.com/brandgr1m/grokbot-diagram | 每日一张图：哪个 Bot 做了什么、谁交给谁、什么在等你；许可证待核 | 工具 | GitHub 搜索 |
+| waynesutton/grokbot-convex-guide | https://github.com/waynesutton/grokbot-convex-guide | 用 Convex + Grok Bot 交付的指南；MIT | 教程 | GitHub 搜索 |
+| KKclaw/grok-bot-routines-examples | https://github.com/KKclaw/grok-bot-routines-examples | 例程示例集；MIT；未细核 | 例程 | GitHub 搜索 |
+| Fukubun1024/grok-bot-templates | https://github.com/Fukubun1024/grok-bot-templates | 面向 X 创作者的模板与 skill（日文）；MIT | 模板 | GitHub 搜索 |
+| gkietle/grokbot-bridge | https://github.com/gkietle/grokbot-bridge | Paseo 插件，经一个 webhook 让各 agent 给 Bot 发消息；与 hetaoBackend 同名不同仓 | 桥接 | GitHub 搜索 |
+
+Skip：自托管平替/展示/个人应用（CDenn03/relay、Cys-Norigin/botmessenger、grok-bot-mood、expressions、watchface、ESP32、trading-desk、Neuralis 等）。
