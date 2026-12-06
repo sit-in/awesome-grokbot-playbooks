@@ -5602,3 +5602,28 @@ Skip：个人应用/空仓（corymstover/GrokBotMTGCompanion、littlekok852/Jazz
 | gkietle/grokbot-bridge | https://github.com/gkietle/grokbot-bridge | Paseo 插件，经一个 webhook 让各 agent 给 Bot 发消息；与 hetaoBackend 同名不同仓 | 桥接 | GitHub 搜索 |
 
 Skip：自托管平替/展示/个人应用（CDenn03/relay、Cys-Norigin/botmessenger、grok-bot-mood、expressions、watchface、ESP32、trading-desk、Neuralis 等）。
+
+## 2026-12-06 10:40 Asia/Shanghai · T7 日更雷达
+
+### 推荐
+
+| 名称 | 链接 | 一句话 | 分类建议 | 来源 |
+|------|------|----------|--------|------|
+| elitemaks/grokbot-skills | https://github.com/elitemaks/grokbot-skills | 让 Bot 把编码交给 Claude Code 云会话：每项目一个 Bot + 一个云环境，停下/等待时回提醒到聊天；MIT；未细核 | Skills | GitHub 搜索 12-06 |
+| cdbs-rt/grokbot-precheck | https://github.com/cdbs-rt/grokbot-precheck | 预检脚本：来源真变了才唤醒定时任务，并共享 X 缓存省额度；MIT；未细核 | 例程 / 省额度 | GitHub 搜索 |
+| 5gbkdpvt8n-svg/grok-bot-workbench | https://github.com/5gbkdpvt8n-svg/grok-bot-workbench | 多 Bot 工作台模式 + 脱敏导出器，把私有工作台变成可分享模板；MIT；未细核 | 多 Bot / 作战室 | GitHub 搜索 |
+| valero73/grok-bot-crew | https://github.com/valero73/grok-bot-crew | 家庭实验室防御型安全小队：角色、路由、护栏与可复用 skill；MIT；未细核 | 多 Bot / 作战室 | GitHub 搜索 |
+| artgmrs/grok-bot-team | https://github.com/artgmrs/grok-bot-team | 编排者/决策/开发/QA 人设与协议、skills；MIT；未细核 | 多 Bot / 作战室 | GitHub 搜索 |
+| felixx-999/grok-bot-builders | https://github.com/felixx-999/grok-bot-builders | 与编码 agent 配合做售前交付：循环、六字段交接、一个脱敏案例；许可证待核 | 教程 | GitHub 搜索 |
+
+### 信号
+
+| 名称 | 链接 | 一句话 | 分类建议 | 来源 |
+|------|------|----------|--------|------|
+| 5Username/grok-bot-templates | https://github.com/5Username/grok-bot-templates | 生产力/研究/内容/运维通用模板；MIT | 模板 | GitHub 搜索 |
+| Ashen2330/grok-bot-team | https://github.com/Ashen2330/grok-bot-team | 12 个 Bot 管学生日程与研究；MIT | 多 Bot | GitHub 搜索 |
+| akmca1567/grok-bot-team | https://github.com/akmca1567/grok-bot-team | 脱敏的每日 Bot 团队规格；MIT | 多 Bot | GitHub 搜索 |
+| wayne-ethhhhh/grok-bot-skills | https://github.com/wayne-ethhhhh/grok-bot-skills | 提示词/短视频/本地门店 skill；MIT | Skills | GitHub 搜索 |
+| JohnMierzwa/grok-bot-automations | https://github.com/JohnMierzwa/grok-bot-automations | 自动化演示；MIT | 例程 | GitHub 搜索 |
+
+Skip：个人展示/空仓/自托管平替（PaulAlchin、vilcla、ladislav-a11y office、akashp1712/ai-teammates、Cys-Norigin 等）。

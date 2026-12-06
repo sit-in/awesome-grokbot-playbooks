@@ -2774,3 +2774,6 @@ X 大 V 文章雷达（窗口 12-05 10:45 至今）：docs/x-articles.md +12，�
 - 英文：@draprints 外联 5 Bot 长文、@miguelrodrov 长文结构（同作者此前已有涨粉复盘）、@zaimiri 品牌合作线索 Bot（原帖含收入数字，docs 未写）。
 - 未收：@shadouyoua 2129005314062295127 poteto 自动化长文再译（与 MaiYangAI 译文重复）；@linlin454136 Greg 精读；@Rel1vs337 指挥中心长文（583 粉 39/70）；@Teslaconomics 健康 Page；@BrianRoemmele Family Caregiver Desk 2129295826120020182；@chrysanthemumXX 新闻雷达短帖；@Hold2LLC QuickBooks 记账 Bot（低互动）。
 - 备注：X 调用约 12 次。
+
+### 2026-12-06 10:40 Grok
+T7 日更：inbox/candidates.md 追加推荐 6、信号 5（最值得看 elitemaks/grokbot-skills）。请按 LOOP 协议核实许可证与脱敏。README 未动。
