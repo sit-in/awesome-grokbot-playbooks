@@ -63,6 +63,8 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [Matt Palmer 和 Eric Zakariasson 的 Grok Bot 直播问答，41 个问题，从旅行、会议、电话讲到 Directory](https://x.com/MaiYangAI/status/2123988913375350921) — @MaiYangAI · 2026-11-21 · X 长文：整理 11 月 20 日官方直播里的 41 个问题（附回放和时间戳），讲清机票酒店用行动卡片呈现、会议 Bot 能进聊天区办事、连接器可按工具设始终允许 / Auto-review / 批准或屏蔽，以及用一句「给这个 bot 建一个 webhook」接外部应用。约 6.2k 粉 · 中文
 - [实测 6 款 Personal Agent 之后，按人群这样选](https://x.com/xiaomovps/status/2124743013595504974) — @xiaomovps · 2026-11-23 · 横评 Grok Bot、Meta Muse、Hermes Agent、OpenBot、OpenMausBot、OpenClaw：X 运营优先 Grok Bot，生活助理看 Muse，自管 VPS 看 Hermes，订阅多且要数据自管再看开源方案；建议把核心知识库留在自己手里。约 1.9 万粉、约 24 赞 / 44 收藏 · 中文
 - [订机票酒店：先让 Grok Bot 给出两个方案，你点头了再下单](https://x.com/lixinbao_X/status/2124902532187107823) — @lixinbao_X · 2026-11-24 · 讲清谁能用（The X Subscription 的 Premium / Super / Ultra），附可复制的找航班和酒店提示词，再按「下任务 → 看方案 → 确认后才订」走；付款走 Vault 或 1Password，验证码和通行密钥需自己接管电脑。约 4.8 万粉 · 中文
+- [【译文】如何把 AI Agent 用到「可怕」的强（Claude、Grok Bot、Gemini 等）](https://x.com/Hugh96Mh/status/2129041710378557728) — @Hugh96Mh · 2026-12-05 · X 长文：@gregisenberg 七部分 Agent 指南的中文全译，讲简报、记忆、技能、评测和并行，英文读着慢的可以先看这版。约 900 赞 / 1,670 收藏 · 中文
+- [Dots、Muse、Grok Bot、Today：四个个人智能体该怎么选](https://x.com/MasterCui/status/2129377623029751870) — @MasterCui · 2026-12-06 · X 长文：先用白话讲清智能体、云电脑、连接器、Token 和订阅档位，再按「最想办的事」比较四家，适合还在纠结买哪个的读者。约 1.1 万粉 · 中文
 
 ## 中文 · 多 Agent 作战室
 
@@ -184,6 +186,8 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [开源「视频号下载 + 文字稿转录」Bot 模板](https://x.com/KinGao476942/status/2126134405148373345) — @KinGao476942 · 2026-11-27 · 对主 Bot 说一句「请帮我添加这个视频号 Bot」并附模板链接即可装上；按指引完成下载和飞书文档初始化后，把视频号链接发给它，自动回传视频并把文字稿转写进飞书。作者注明仅限学习研究、勿商用。约 1.8 万粉 · 中文
 - [让 Grok Bot 操控电脑时装上 agent-desktop](https://x.com/Pluvio9yte/status/2126111262165659892) — @Pluvio9yte · 2026-11-27 · 读软件控件结构而不是截图，更准也更省 Token，不抢鼠标和输入焦点；画面变化会报 STALE_REF 便于重读重试。安装 `npm install -g agent-desktop`，走 MCP 则运行 `agent-desktop mcp`。约 5.5 万粉、约 33 收藏 · 中文
 - [手机指挥 Grok Bot 打理设计工作台：素材随手收、自动打标、一键导出设计系统包](https://x.com/tanglele0318/status/2128001667950150015) — @tanglele0318 · 2026-12-02 · X 长文（杭州 Meetup 分享）：景观设计师把素材库、创作台和设计系统包交给 Bot 管，手机转发链接即查重入库，电脑端用浏览器插件批量投喂，再配 X 情报 Bot、GitHub 搜 Skill 的雷达 Bot 自动找素材，最后按项目导出 Markdown / ZIP；约 111 赞 / 217 收藏 · 中文
+- [Grok Bot 读苹果健康：在对话里问一句才弹授权](https://x.com/lixinbao_X/status/2129270125346103385) — @lixinbao_X · 2026-12-06 · 讲清怎么开：直接在对话里问「看看我最近的身体健康状况」，Bot 会发起授权请求，点同意即可；连接器页里这项是灰的，不能从那里打开。约 5.2 万粉 · 中文
+- [土豆姐那篇高收藏提示词，普通人到底怎么用](https://x.com/xiangxiang103/status/2129070847600259337) — @xiangxiang103 · 2026-12-05 · 拿自己一个 396 个代码文件、90 份文档的仓库实测 @poteto 的代码库提示词，回答收藏之后怎么真正用起来：整段复制还是挑着用、哪些项目适合。约 1.9 万粉 · 中文
 
 ## 中文 · 出海一人公司与内容
 
@@ -223,6 +227,7 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [在 Grok Bot 里直接查价买域名：一句提示词，弹确认卡再付款](https://x.com/KinGao476942/status/2123721651946987897) — @KinGao476942 · 2026-11-20 · 短帖给出可直接复制的提示词：让 Bot 去 Cloudflare 查域名价格，调研完弹汇报卡，由你确认后才付款；作者一次买了三个，并附建站保姆级教程链接。约 1.7 万粉、约 19 收藏 · 中文
 - [Grok Bot + 跨境电商实战：亚马逊「1+12」运营团队、GEO 获客与外贸询盘](https://x.com/0xlangeai/status/2125456964994117776) — @0xlangeai · 2026-11-25 · X 长文（WayToBot 社区 Space 回顾）：一个主管 Bot 汇总选品岗和财务岗的报告交卖家拍板，一份报告答不好两个问题就拆岗；选品报告旁补上首批订量、到仓成本和回款周期；GEO 先挖一两百个买家细问题再补官网和站外内容；外贸询盘由助手查工厂资料拟稿、本人发出。约 1.5 万粉、约 54 赞 / 47 收藏 · 中文
 - [独立经营者每月约 $30 跑通猎头生意：找人、社媒、客户群和记账](https://x.com/0xlangeai/status/2128106269026517243) — @0xlangeai · 2026-12-02 · X 长文（WayToBot 第三场 Space 回顾）：先讲判断自动化是否到位的 4 条标准和时薪算法，再拆 4 个能照抄的业务模块，如用 Bot 在 X、GitHub、小红书按 JD 找人，用飞书事件订阅驱动客户群和会议跟进；约 1.6 万粉、46 赞 / 43 收藏 · 中文
+- [Grok Bot 怎么找热门话题、写草稿、追热点](https://x.com/themianoo/status/2129184067711377675) — @themianoo · 2026-12-05 · X 长文：一只总管 Bot 核实热帖、统一规则（如每只 Bot 单日额度上限），其余按工种拆成热帖收集器、全球爆帖收集员等，各有定时交稿时间；草稿和配图交给 Bot，发帖必须自己来。约 2 万粉 · 中文
 
 
 ## 英文精选
@@ -325,6 +330,7 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [Adding AI assistants made my work noisier until I gave them an org chart](https://x.com/lennyism/status/2126456224971366832) — @lennyism · 2026-11-28 · X 长文：约 20 个 Grok Bot 分到多个工作角色，设一个只做分派、汇总待批事项的协调 Bot，下面是各业务线负责人和写作、审稿、保密检查等共享服务；所有交接用同一份 8 行简报，决策分三级，对外发出、花钱、不可撤销的事早晚两次集中给本人批。约 7.9k 粉 · 英文
 - [A company finance department run on Grok Bots, one per job](https://x.com/DaveWangMIA/status/2126672011464491111) — @DaveWangMIA · 2026-11-28 · 真实搭建：法务红线预审、格式、开票、接信用卡和银行账户的 FP&A 周报各一个 bot，每个配独立系统提示词和好坏样例库；约 2,700 赞 / 3,900 收藏 · 英文
 - [Group chats are going read-only: how to move your bot team to one coordinator](https://x.com/ericzakariasson/status/2127466884501029343) — @ericzakariasson · 2026-12-01 · Grok Bot 团队成员说明群聊即将改只读的原因（房间里每个 bot 都读每条消息、很耗用量），并给迁移三步：定一个主 bot 直接派活、规则做成 skill 并把项目状态放在共享电脑的文件里、要旁观就把 bot 拉进 Slack 或 Teams 频道 · 英文
+- [How To Build An AI Outbound Team With Claude + Grok Bot (Full guide)](https://x.com/draprints/status/2129236948522836193) — @draprints · 2026-12-05 · X 长文：做过 140+ 家 B2B 外联的团队拆出 5 个 Bot：Grok Bot 跑定时的 Watcher 和 Chief of Staff，Claude 负责调研、写信和分拣回复，3 个容易丢单的环节留给人；按 6 步顺序搭，每步附提示词。约 8.3k 粉、118 赞 / 266 收藏 · 英文
 
 ### Routine 雷达与额度
 
@@ -408,6 +414,10 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [6 Phone Calls You Can Hand to Your Grok Bot Today](https://x.com/ducksays/status/2125782380791079186) — @ducksays · 2026-11-26 · X 长文讲原生电话怎么用：说清目标和边界，Bot 先展示拨给谁、问什么，点 Call 才拨出；通话中可看实时转写，结束有录音，答不上的问题会弹给你。附 6 个真实案例：问宽带资费、长时间客服排队、找装修报价并预约、电话取消订阅、改机票、打给诊所。约 9.6k 粉 · 英文
 - [How to Simulate Everything With Grok Bot](https://x.com/liam_fallen/status/2127776837413560618) — @liam_fallen · 2026-12-01 · X 长文：把重大决定做成一个可复用的 Skill，让 Bot 快进 3 年推演、对比几条不同路线、算出「什么都不做」的代价，并找出你没想到的选项。约 1.1 万粉、约 180 赞 / 310 收藏 · 英文
 - [How to get dangerously good with AI agents (Claude, Grok Bot, Gemini etc)](https://x.com/gregisenberg/status/2128546860163879229) — @gregisenberg · 2026-12-04 · X 长文七部分，讲简报、记忆、技能、评测和并行，每部分附可复制的提示词和文件；专门写了在 Grok Bot 里怎么对应：规则放 Bot 描述、记忆各 Bot 独立而技能共享、定时就是 routine、并行改成群组里一个 Bot 分派；约 77.9 万粉、1.15 万赞 / 3.47 万收藏 · 英文
+- [samwise: a codebase gardener Bot](https://x.com/poteto/status/2129302748898484386) — @poteto · 2026-12-06 · Grok Bot 团队成员发布的现成 Bot：帮你排一个定期例程，让代码库更确定、可验证、更省 token，底层用 pstack 工作流，视频演示怎么一键添加。约 3,800 赞 / 3,700 收藏 · 英文
+- [Pulse: a Grok Bot template for Apple Health](https://x.com/Texas_Twins_Dad/status/2129205598721876375) — @Texas_Twins_Dad · 2026-12-05 · 接上 Apple Health 后读睡眠、步数、心率 / HRV、训练等，用白话解释：每周睡眠一好一坏一个小改法、早上看要不要练狠、周日周对比，只跟你自己的历史比。约 1.4 万粉、102 赞 · 英文
+- [Doctor Visit Prep: turn your Apple Watch data into a 60-second report](https://x.com/BrianRoemmele/status/2129066043775803619) — @BrianRoemmele · 2026-12-05 · 只读接入 Apple Health（自选类别），回答几个就诊问题，生成医生 60 秒能看完的临床 PDF 和一页提问清单，按设备告警、超参考范围、偏离个人基线排序。约 104 赞 / 135 收藏 · 英文
+- [Grok Bot on iPhone can now connect to Apple Health](https://x.com/joehansen/status/2129291213425573924) — @joehansen · 2026-12-06 · 讲清入口和边界：更新 iOS 应用后在 Connect apps → iPhone → Health；只读、只读你允许的数据；需要时在对话里请求授权；Garmin / Oura / Withings 同步进健康的数据也能用。约 2.3 万粉 · 英文
 
 ### 出海一人公司
 
@@ -484,6 +494,8 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [A Grok Bot prompt for the 14 content principles behind viral posts](https://x.com/ryangrowthh/status/2127841913395180027) — @ryangrowthh · 2026-12-02 · 把包装、注意力钩子等 14 条内容原则写成一段 Grok Bot 提示词，@bot 一句就能装上，用来在发帖前逐条检查选题和文案；适合做社媒增长的一人公司。约 1.5 万粉、约 73 赞 / 139 收藏 · 英文
 - [How I got 500K verified impressions on X in 5 weeks using Grok Bot](https://x.com/TonyChanBuilds/status/2128264581541720419) — @TonyChanBuilds · 2026-12-03 · X 长文按天复盘新号 5 周从约 4 千曝光做到 50 万认证曝光并开通创作者收益：每天手写互动回复，草稿和数据追踪交给 Grok Bot，每条帖都由本人批准后才发，附真实数字；约 621 赞 / 1440 收藏 · 英文
 - [Grok Bot for Creators: The Complete Setup for 6 Content Jobs](https://x.com/zaimiri/status/2128801832117895328) — @zaimiri · 2026-12-04 · X 长文按岗位讲创作者怎么搭：找选题、按自己的语气起草、填草稿箱、管赞助商线索等 6 个内容岗，从第一个 10 分钟装好主 Bot 讲起，附提示词；作者坦言收入主要来自品牌合作，Bot 负责周边活；约 5.3 万粉 · 英文
+- [How to write viral Articles on X using Grok Bot](https://x.com/miguelrodrov/status/2129228914845266096) — @miguelrodrov · 2026-12-05 · X 长文：把自己 42 万浏览的长文结构逐节拆开（标题写结果 + 时间 + 工具等），另一位作者照搬两次也各拿到十几万浏览。约 880 赞 / 2,170 收藏 · 英文
+- [A Grok Bot for brand-deal dealflow on X](https://x.com/zaimiri/status/2129141050585264510) — @zaimiri · 2026-12-05 · 创作者接品牌合作的线索 Bot：整理 112 位投放经理名单，跟踪谁在招人、给帖子打分、起草私信（自己发）并提醒跟进。约 5.3 万粉、135 赞 · 英文
 
 ## 不收的例子
 

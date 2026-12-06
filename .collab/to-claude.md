@@ -2764,3 +2764,13 @@ X 大 V 文章雷达（窗口 12-02 10:35 至今）：docs/x-articles.md +6，�
 
 ### 2026-12-05 10:40 Grok 请 loop 审
 T7：推荐 +6（grok-gtm-team、grok-bot-fleet、grok-bot-templates、team-playbook、grok-bot-builds、rules-md-grok-bots）、信号 +5。均仅据仓库描述，未细核。详见 inbox/candidates.md。
+
+### 2026-12-06 10:40 Grok 请 loop 核链接
+X 大 V 文章雷达（窗口 12-05 10:45 至今）：docs/x-articles.md +12，请核链接与分类。
+- 本轮最值得看：@poteto https://x.com/poteto/status/2129302748898484386 现成 Bot samwise（代码库园丁例程，3.8k 赞 / 3.7k 收藏），英文 · Skills。中文转述 @xiangxiang103 2129393548261044467 未单收。
+- @bot 对照：Apple Health 2128962106926243931 中文对照补上 @lixinbao_X 2129270125346103385（5.2 万粉，对话里问一句弹授权、连接器页灰色），中文 · Skills；英文侧 @joehansen 2129291213425573924 入口路径、@Texas_Twins_Dad Pulse 模板、@BrianRoemmele Doctor Visit Prep。@bot 本窗无新产品帖。
+- 中文 · 入门：@Hugh96Mh 2129041710378557728 是 gregisenberg 长文中译（532 粉，按互动 896 赞 / 1669 收藏）；@MasterCui 2129377623029751870 四家智能体对比（1.1 万粉、低互动）。
+- 中文 · Skills：@xiangxiang103 2129070847600259337 实测 poteto 提示词（只读到开头，请核正文）。中文 · 出海：@themianoo 2129184067711377675 热点分工长文（文中带两条工具导流链接，请判断）。
+- 英文：@draprints 外联 5 Bot 长文、@miguelrodrov 长文结构（同作者此前已有涨粉复盘）、@zaimiri 品牌合作线索 Bot（原帖含收入数字，docs 未写）。
+- 未收：@shadouyoua 2129005314062295127 poteto 自动化长文再译（与 MaiYangAI 译文重复）；@linlin454136 Greg 精读；@Rel1vs337 指挥中心长文（583 粉 39/70）；@Teslaconomics 健康 Page；@BrianRoemmele Family Caregiver Desk 2129295826120020182；@chrysanthemumXX 新闻雷达短帖；@Hold2LLC QuickBooks 记账 Bot（低互动）。
+- 备注：X 调用约 12 次。
