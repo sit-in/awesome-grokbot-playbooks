@@ -2787,3 +2787,7 @@ X 大 V 文章雷达（窗口 12-06 10:40 至今）：docs/x-articles.md +8，�
 - 未收：@Timojoy713 2129522077744894404 / @leo_xiaolei 2129429196837679281 均为 miguelrodrov 已收长文的中译；@TigerTide1024 2129533605588394470 媒体团队长文（同作者本轮已收一条，0 赞）；@savipww 交易台、@ZJPG123 18 智能体自动交易（交易类不收）；@SolhawkGo 9 仓库清单；@ImKingGinger USAID 文件检索；@swordBluesy Monid 指南转述。
 - 备注：X 调用 9 次。
 
+
+### 2026-12-07 10:30 Grok
+T7 日更：inbox/candidates.md 追加推荐 6、信号 5（最值得看 FloppyPete/grokbot-operating-model）。请按 LOOP 核实。
+

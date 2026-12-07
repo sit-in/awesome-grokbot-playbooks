@@ -5627,3 +5627,29 @@ Skip：自托管平替/展示/个人应用（CDenn03/relay、Cys-Norigin/botmess
 | JohnMierzwa/grok-bot-automations | https://github.com/JohnMierzwa/grok-bot-automations | 自动化演示；MIT | 例程 | GitHub 搜索 |
 
 Skip：个人展示/空仓/自托管平替（PaulAlchin、vilcla、ladislav-a11y office、akashp1712/ai-teammates、Cys-Norigin 等）。
+
+## 2026-12-07 10:30 Asia/Shanghai · T7 日更雷达
+
+### 推荐
+
+| 名称 | 链接 | 一句话 | 分类建议 | 来源 |
+|------|------|----------|--------|------|
+| FloppyPete/grokbot-operating-model | https://github.com/FloppyPete/grokbot-operating-model | 一个家庭如何用一队 Bot：角色、规则、复核；CC-BY-4.0；未细核 | 多 Bot / 作战室 | GitHub 搜索 12-07 |
+| hundleyclay-blip/grok-bot-workbench | https://github.com/hundleyclay-blip/grok-bot-workbench | 车队模式：路由、审批闸、事实标签、对齐的例程；MIT；未细核 | 多 Bot / 作战室 | GitHub 搜索 |
+| az9713/grokbot-patterns | https://github.com/az9713/grokbot-patterns | Grok Bot 自己写的团队模式调研报告；许可证待核 | 教程 | GitHub 搜索 |
+| muralikonda/grokbot-webhook-bridge | https://github.com/muralikonda/grokbot-webhook-bridge | 无服务器桥：语音备忘触发 webhook 例程并把回复回送设备；MIT；未细核 | 桥接 | GitHub 搜索 |
+| davidadamshirley/grok-bot-skills-pack | https://github.com/davidadamshirley/grok-bot-skills-pack | 通用 skill/例程模板库；MIT；未细核 | Skills | GitHub 搜索 |
+| ZETTAI-INC/grokbot-skills | https://github.com/ZETTAI-INC/grokbot-skills | 建站 Bot 的 40 个 skill（日文），含 Cloudflare 发布；许可证 other | Skills | GitHub 搜索 |
+
+### 信号
+
+| 名称 | 链接 | 一句话 | 分类建议 | 来源 |
+|------|------|----------|--------|------|
+| Gabriel-Silva-7/grokbot-prompts | https://github.com/Gabriel-Silva-7/grokbot-prompts | 项目管理提示词，Dev 编排 T3 Code/QA/营销（葡语）；MIT | 模板 | GitHub 搜索 |
+| nikshaybisht/grok-bot-fleet | https://github.com/nikshaybisht/grok-bot-fleet | 总控 Bot 路由多专才 Bot 的文档与模板；MIT | 多 Bot | GitHub 搜索 |
+| ochsk11/grok-bot-fleet | https://github.com/ochsk11/grok-bot-fleet | 贷款顾问用约 30 个 Bot 跑业务；MIT | 案例 | GitHub 搜索 |
+| samuelrobinsonnow/grok-bot-playbook | https://github.com/samuelrobinsonnow/grok-bot-playbook | 营销 Bot 团队的 skills/例程/提示词；许可证 other | 模板 | GitHub 搜索 |
+| mitchellchua/grok-bot-templates | https://github.com/mitchellchua/grok-bot-templates | 小企业可复用 Bot 配置 | 模板 | GitHub 搜索 |
+
+Skip：展示/空仓/个人应用/硬件（signnuse3、mr-grokbot、cardputer、watchface、hackathon、PaulAlchin 等）。
+
