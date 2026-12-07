@@ -5663,3 +5663,34 @@ Skip：展示/空仓/个人应用/硬件（signnuse3、mr-grokbot、cardputer、
 | spenfree/newsdesk-pipeline | https://github.com/spenfree/newsdesk-pipeline | 每日两次新闻简报流水线：采集、排序、写作、校验，再交给 Grok Bot；MIT；仓内暂无内容，未细核 | 例程 | GitHub 搜索 |
 | tradersnow222/snow-watch | https://github.com/tradersnow222/snow-watch | 滑雪/单板雪况提醒的 Grok Bot 模板；MIT；未细核 | 模板 | GitHub 搜索 |
 | prcdiscover2026/grok-bot-market-desk | https://github.com/prcdiscover2026/grok-bot-market-desk | 中文美股媒体与研究台的 Bot 团队；MIT；仓内暂无内容，未细核 | 多 Bot / 案例 | GitHub 搜索 |
+
+## 2026-12-07 16:40 Asia/Shanghai · 周更候选
+
+> 上周（11-30）没有周更，本批从 11-23 周更之后到今天各轮「推荐」里挑，大约 40 条；同时看了 github-radar 12-07 日报，今天没有标【适合 Awesome】的条目。用 gh 只读核了星标、许可证、最近推送和 README，跟 box 仓 README/docs/examples 以及前四周周更里还没确认的条目都去过重。没有 star、fork 或提 PR。等 sitin 确认后才改 README。
+
+### 候选（5 条）
+
+1. [cdbs-rt/grokbot-precheck](https://github.com/cdbs-rt/grokbot-precheck) - 给定时任务用的预检脚本：先比对公开网页/API 和本地去重索引，没有新内容就返回退出码 10，Bot 直接静默收工，不调模型；几个 Bot 当天共用一份 X 搜索缓存，同一批帖子不会重复搜。Bot 名、数据目录和数据源都写在配置里，有中文简介。0★ · MIT · 12-06 更新。
+   - 建议分类：⏰ Routine 与摘要　标签：`routine` `usage` `dedupe` `x-cache` `zh`
+2. [randradas/grokbot-ledger](https://github.com/randradas/grokbot-ledger) - 5 个 Bot 的起步套件，提示词只用一次：建好之后你只跟 Chief 说话，每个请求变成一张短任务卡（谁做、怎样算完成、哪里要你点头）；例程挂在对应的专员 Bot 上；Steward 每天把各 Bot 写下的经验和脚本同步给全队；审批只在 Chief 的对话里做。主打省用量。0★ · MIT · 12-03 更新。
+   - 建议分类：👥 多 Bot 团队　标签：`multi-bot` `war-room` `front-door` `usage`
+3. [5gbkdpvt8n-svg/grok-bot-workbench](https://github.com/5gbkdpvt8n-svg/grok-bot-workbench) - 一个入口、多个专才的工作台模式：规矩写进所有 Agent 都加载的同一个 skill，多步任务沉淀成 workflow；另附导出脚本，把私有工作台（或备份）脱敏成可分享的模板。作者的工作台跑到了 28 个 Agent、57 个 skill，花名册已脱敏。0★ · MIT · 12-05 更新。
+   - 建议分类：👥 多 Bot 团队 / 📦 模板与目录　标签：`multi-bot` `template` `redaction` `skills`
+4. [kissy-yang/grok-radar](https://github.com/kissy-yang/grok-radar) - 本机 macOS 看板：看哪个 Bot 在跑，打开本机缓存里的一轮对话，把某个事件交给指定 Bot（会打开官方客户端并预填草稿，发送仍要你确认），还能看本周额度。界面有中英文，带测试。需要 Apple Silicon、已登录的官方客户端和辅助功能权限。2★ · MIT · 11-26 更新。
+   - 建议分类：🧩 技能与玩法（客户端/看板）　标签：`macos` `dashboard` `multi-bot` `usage` `zh`
+5. [zthreefires/relaybot](https://github.com/zthreefires/relaybot) - 在 Mac 上让 Grok Bot 用 /codex 或 /claude 把改代码的活派给本机 Codex CLI 或 Claude Code，带上聊天里的上下文；结果、报错和审批请求经 webhook 回到原对话，回复一句就能接着跑同一个会话。中英双语说明，有安装脚本，项目还早期。1★ · MIT · 12-05 更新。
+   - 建议分类：🧩 技能与玩法（跨工具编排）　标签：`codex` `claude-code` `webhook` `bridge` `zh`
+
+注：5 条都在 0–2★，属于玩法新、还没火的那类，收不收由 sitin 定。
+
+### 没收（一句话理由）
+
+- 前四周周更 20 条（11-02 到 11-23）还没进 README，这里不重复提。
+- austinmao/zero-human-starter-pack（MIT，8 个角色 Bot 加增长/运营/生活扩展包）：跟 grokbot-ledger 是同一种「一个入口」套路，名额给了更省用量的 ledger，先留在 inbox。
+- linnoff88-dev/arckhe-grokbot-7-agentes：7 张角色卡，每张带权限边界和上线前测试，写得扎实，但只有葡/英/西三语，先留在 inbox。
+- JidaDiao/muse2grok：仓库现在 404（已删除或转私有），不收。
+- 派活桥只记一笔：muse2grok、Slingshot-Swag/grok-bot-bridge、gkietle/grokbot-bridge、muralikonda/grokbot-webhook-bridge 跟 README 里已有的桥重复，留在 inbox。
+- ma-pony/weixin-grokbot-adapter：微信渠道正好是个缺口，但许可证是 NOASSERTION，也没发 npm，等作者补上再看。
+- 12-05 到 12-07 那批 grok-bot-team / fleet / templates 同名仓（tszkitzhao、yatesd、FloppyPete、hundleyclay-blip 等）：多数「未细核」，彼此高度同质，下周再挑一两条。
+- gbthui/grokbot-cli：会读取本机已登录会话的凭据，安全风险要先核清楚，暂不收。
+- 无许可证或许可证待核（HongtianChan/Grokbot-RedNote、jrrqd/grokbot-command-center、hongfaqiu/rokbot、skillsforbots 等）：先不收。
