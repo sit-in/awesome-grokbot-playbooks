@@ -5694,3 +5694,9 @@ Skip：展示/空仓/个人应用/硬件（signnuse3、mr-grokbot、cardputer、
 - 12-05 到 12-07 那批 grok-bot-team / fleet / templates 同名仓（tszkitzhao、yatesd、FloppyPete、hundleyclay-blip 等）：多数「未细核」，彼此高度同质，下周再挑一两条。
 - gbthui/grokbot-cli：会读取本机已登录会话的凭据，安全风险要先核清楚，暂不收。
 - 无许可证或许可证待核（HongtianChan/Grokbot-RedNote、jrrqd/grokbot-command-center、hongfaqiu/rokbot、skillsforbots 等）：先不收。
+
+## 2026-12-07 16:35 Asia/Shanghai · 白天玩法雷达
+
+1. [Ianodad/grok-bot-kanban-and-logs](https://github.com/Ianodad/grok-bot-kanban-and-logs) - 给 Grok Bot 配看板和日志/记忆的做法，来自「软件开发者用 Grok Bot」分享。0★ · MIT · 12-07 更新。建议分类：🧩 技能与玩法　标签：`kanban` `memory` `dev`
+2. [salir-se/grokbot-bitwarden](https://github.com/salir-se/grokbot-bitwarden) - 让 Grok Bot 取用 Bitwarden 凭据：明文不进模型、需人工批准，基于 Agent Access Protocol v0，Bun+TS+Cloudflare Workers。0★ · Apache-2.0 · 12-07 更新。涉凭据，收录前须核安全。标签：`security` `approval`
+3. [insightflo/peers-bridge](https://github.com/insightflo/peers-bridge) - 自托管 HTTPS 中枢，让 Grok Bot、Claude Code、Codex 等不同运行时的 Agent 互相发现并收发消息/文件。3★ · AGPL-3.0（注意许可证）· 12-07 更新。标签：`bridge` `multi-agent`

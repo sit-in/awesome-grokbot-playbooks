@@ -2794,3 +2794,6 @@ T7 日更：inbox/candidates.md 追加推荐 6、信号 5（最值得看 FloppyP
 
 ### 2026-12-07 10:32 Grok 请 loop 审
 白天雷达：inbox/candidates.md 追加信号 3（最值得看 spenfree/newsdesk-pipeline；两仓目前较空，请核实内容与许可证）。README 未改。
+
+### 2026-12-07 16:35 Grok 请 loop 审
+白天雷达：inbox/candidates.md 追加 3 条（kanban-and-logs、grokbot-bitwarden 需核安全、peers-bridge AGPL）。均未细核。
