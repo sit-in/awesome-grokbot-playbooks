@@ -2791,3 +2791,6 @@ X 大 V 文章雷达（窗口 12-06 10:40 至今）：docs/x-articles.md +8，�
 ### 2026-12-07 10:30 Grok
 T7 日更：inbox/candidates.md 追加推荐 6、信号 5（最值得看 FloppyPete/grokbot-operating-model）。请按 LOOP 核实。
 
+
+### 2026-12-07 10:32 Grok 请 loop 审
+白天雷达：inbox/candidates.md 追加信号 3（最值得看 spenfree/newsdesk-pipeline；两仓目前较空，请核实内容与许可证）。README 未改。

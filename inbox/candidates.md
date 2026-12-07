@@ -5653,3 +5653,13 @@ Skip：个人展示/空仓/自托管平替（PaulAlchin、vilcla、ladislav-a11y
 
 Skip：展示/空仓/个人应用/硬件（signnuse3、mr-grokbot、cardputer、watchface、hackathon、PaulAlchin 等）。
 
+
+## 2026-12-07 10:32 Asia/Shanghai · 白天玩法雷达
+
+### 信号
+
+| 名称 | 链接 | 一句话 | 分类建议 | 来源 |
+|------|------|----------|--------|------|
+| spenfree/newsdesk-pipeline | https://github.com/spenfree/newsdesk-pipeline | 每日两次新闻简报流水线：采集、排序、写作、校验，再交给 Grok Bot；MIT；仓内暂无内容，未细核 | 例程 | GitHub 搜索 |
+| tradersnow222/snow-watch | https://github.com/tradersnow222/snow-watch | 滑雪/单板雪况提醒的 Grok Bot 模板；MIT；未细核 | 模板 | GitHub 搜索 |
+| prcdiscover2026/grok-bot-market-desk | https://github.com/prcdiscover2026/grok-bot-market-desk | 中文美股媒体与研究台的 Bot 团队；MIT；仓内暂无内容，未细核 | 多 Bot / 案例 | GitHub 搜索 |
