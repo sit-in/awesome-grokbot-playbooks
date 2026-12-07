@@ -2777,3 +2777,13 @@ X 大 V 文章雷达（窗口 12-05 10:45 至今）：docs/x-articles.md +12，�
 
 ### 2026-12-06 10:40 Grok
 T7 日更：inbox/candidates.md 追加推荐 6、信号 5（最值得看 elitemaks/grokbot-skills）。请按 LOOP 协议核实许可证与脱敏。README 未动。
+
+### 2026-12-07 10:35 Grok 请 loop 核链接
+X 大 V 文章雷达（窗口 12-06 10:40 至今）：docs/x-articles.md +8，请核链接与分类。
+- 本轮最值得看：@KinGao476942 https://x.com/KinGao476942/status/2129517422050767351 云电脑装 Orca 指挥多 Agent 保姆级教程（1.9 万粉，186 赞 / 333 收藏），中文 · 多 Agent。同作者已收多篇；@0xlangeai、@miles_mazy、@MaiYangAI（音频版）引用未单收。
+- @bot 对照：12-04 体验更新串 2128928386970255681 的两项补上中文对照——X 帖 / X Chat 草稿卡片 → @TigerTide1024 2129503715623313560（5.5k 粉，有步骤，按粉量过线，互动低），中文 · 出海；本人号码打电话 → @JacksAISites 2129516566836318291（1.5 万粉，对着官方文档讲条款、验证、Take over），中文 · 入门。@bot 本窗无新产品帖。
+- 中文 · 多 Agent：@bljping1 2129567451788587023 科技情报工作台（1.2 万粉，低互动，Grok Bot 只负责盯 X 一岗，请判断）。
+- 英文：@knoxtwts 2129538121037656331 七部分长文（同作者已收 2 篇），英文 · 多 Agent；@Pastpassport、@seanpepisky、@kseniam0s 三篇同一模板的「How I got … using Grok Bot」复盘，英文 · 出海。
+- 未收：@Timojoy713 2129522077744894404 / @leo_xiaolei 2129429196837679281 均为 miguelrodrov 已收长文的中译；@TigerTide1024 2129533605588394470 媒体团队长文（同作者本轮已收一条，0 赞）；@savipww 交易台、@ZJPG123 18 智能体自动交易（交易类不收）；@SolhawkGo 9 仓库清单；@ImKingGinger USAID 文件检索；@swordBluesy Monid 指南转述。
+- 备注：X 调用 9 次。
+

@@ -65,6 +65,7 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [订机票酒店：先让 Grok Bot 给出两个方案，你点头了再下单](https://x.com/lixinbao_X/status/2124902532187107823) — @lixinbao_X · 2026-11-24 · 讲清谁能用（The X Subscription 的 Premium / Super / Ultra），附可复制的找航班和酒店提示词，再按「下任务 → 看方案 → 确认后才订」走；付款走 Vault 或 1Password，验证码和通行密钥需自己接管电脑。约 4.8 万粉 · 中文
 - [【译文】如何把 AI Agent 用到「可怕」的强（Claude、Grok Bot、Gemini 等）](https://x.com/Hugh96Mh/status/2129041710378557728) — @Hugh96Mh · 2026-12-05 · X 长文：@gregisenberg 七部分 Agent 指南的中文全译，讲简报、记忆、技能、评测和并行，英文读着慢的可以先看这版。约 900 赞 / 1,670 收藏 · 中文
 - [Dots、Muse、Grok Bot、Today：四个个人智能体该怎么选](https://x.com/MasterCui/status/2129377623029751870) — @MasterCui · 2026-12-06 · X 长文：先用白话讲清智能体、云电脑、连接器、Token 和订阅档位，再按「最想办的事」比较四家，适合还在纠结买哪个的读者。约 1.1 万粉 · 中文
+- [Grok Bot 用你自己的手机号打电话：条款、来电验证和通话中怎么接管](https://x.com/JacksAISites/status/2129516566836318291) — @JacksAISites · 2026-12-06 · 长帖对着官方文档讲清：目前只能打美国、首次要接受拨号条款、每次拨号前确认，通话中可看实时文字稿并点 Take over 接过来，本人号码在聊天里验证、30 天过期 · 中文
 
 ## 中文 · 多 Agent 作战室
 
@@ -91,6 +92,8 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [搭一个内容运营 Bot 小团队：一个总管，四个成员，规矩先定好](https://x.com/ai_goge/status/2124051130002944248) — @ai_goge · 2026-11-21 · X 长文：找不到群聊入口时改用总管派活，选题 / 写作 / 视频脚本 / 数据复盘四个成员按顺序交接；写清目录谁能写、成员不互相派活、发帖登录花钱都留人工，并附可复制的边界清单、派活和越界测试指令。约 4.5k 粉、约 51 赞 / 51 收藏 · 中文
 - [用 Grok Bot 调度、Claude Code 写代码：经 T3 Code 把多台电脑串起来](https://x.com/alin_zone/status/2124819103701668321) — @alin_zone · 2026-11-23 · 五步：本机装 T3 Code 和 Claude Code，打开 T3 Connect，把 MCP 地址加到 Grok Bot 并走 OAuth，再定一条「编程任务都交给 Opus 5.5」的规则；默认可连 3 台机器。作者写明这套组合尚未亲自跑通，具体演示见视频。约 1.3 万粉、约 196 赞 / 341 收藏 · 中文
 - [Grok Bot + Obsidian：一个 vault 配 6 个定时 Bot，做 24 小时研究团队](https://x.com/savvy_luvvvv/status/2126375207887568994) — @savvy_luvvvv · 2026-11-28 · 中文整理：vault 建收件、笔记、来源、产出、运行记录、每日六个目录，收件、补链接、研究、日报、挑矛盾、合并去重六个 Bot 按各自时间表跑，每条笔记带 source / supports / contradicts / supersedes 关联字段；附一段可整段粘贴的开场提示词，写明审批队列通过前不写入正式笔记、先给计划和改动预览再动手。约 76 赞 / 122 收藏 · 中文
+- [Grok Bot 云电脑装 Orca，同时指挥 Claude Code、Codex、Antigravity 跑同一个任务](https://x.com/KinGao476942/status/2129517422050767351) — @KinGao476942 · 2026-12-06 · X 长文保姆级四步：在云电脑装好 Orca、加项目、把同一段任务派给几个 Agent、看结果挑一份，常用活可建成自定义模型的 Bot；186 赞 / 333 收藏 · 中文
+- [我用 5 个 AI 搭了一个科技情报工作台](https://x.com/bljping1/status/2129567451788587023) — @bljping1 · 2026-12-06 · X 长文搭建实录：Gemini 收深度资料、Grok Bot 跟踪 X 热点存进 Google Drive、研究助手核查出稿，正文、来源和待核事项分开，最后自己决定发不发 · 中文
 
 ## 中文 · Routine 雷达与额度
 
@@ -228,6 +231,7 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [Grok Bot + 跨境电商实战：亚马逊「1+12」运营团队、GEO 获客与外贸询盘](https://x.com/0xlangeai/status/2125456964994117776) — @0xlangeai · 2026-11-25 · X 长文（WayToBot 社区 Space 回顾）：一个主管 Bot 汇总选品岗和财务岗的报告交卖家拍板，一份报告答不好两个问题就拆岗；选品报告旁补上首批订量、到仓成本和回款周期；GEO 先挖一两百个买家细问题再补官网和站外内容；外贸询盘由助手查工厂资料拟稿、本人发出。约 1.5 万粉、约 54 赞 / 47 收藏 · 中文
 - [独立经营者每月约 $30 跑通猎头生意：找人、社媒、客户群和记账](https://x.com/0xlangeai/status/2128106269026517243) — @0xlangeai · 2026-12-02 · X 长文（WayToBot 第三场 Space 回顾）：先讲判断自动化是否到位的 4 条标准和时薪算法，再拆 4 个能照抄的业务模块，如用 Bot 在 X、GitHub、小红书按 JD 找人，用飞书事件订阅驱动客户群和会议跟进；约 1.6 万粉、46 赞 / 43 收藏 · 中文
 - [Grok Bot 怎么找热门话题、写草稿、追热点](https://x.com/themianoo/status/2129184067711377675) — @themianoo · 2026-12-05 · X 长文：一只总管 Bot 核实热帖、统一规则（如每只 Bot 单日额度上限），其余按工种拆成热帖收集器、全球爆帖收集员等，各有定时交稿时间；草稿和配图交给 Bot，发帖必须自己来。约 2 万粉 · 中文
+- [X 推文和私信草稿卡片：5 分钟搭一条「AI 代笔、自己点发」流水线](https://x.com/TigerTide1024/status/2129503715623313560) — @TigerTide1024 · 2026-12-06 · 长帖步骤：连上 X 后把发帖权限设为 Needs approval，单独建一个代笔 Bot 喂高赞旧帖立规矩，手机分享菜单丢素材，横滑挑版本点 Post 或 Discard · 中文
 
 
 ## 英文精选
@@ -331,6 +335,7 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [A company finance department run on Grok Bots, one per job](https://x.com/DaveWangMIA/status/2126672011464491111) — @DaveWangMIA · 2026-11-28 · 真实搭建：法务红线预审、格式、开票、接信用卡和银行账户的 FP&A 周报各一个 bot，每个配独立系统提示词和好坏样例库；约 2,700 赞 / 3,900 收藏 · 英文
 - [Group chats are going read-only: how to move your bot team to one coordinator](https://x.com/ericzakariasson/status/2127466884501029343) — @ericzakariasson · 2026-12-01 · Grok Bot 团队成员说明群聊即将改只读的原因（房间里每个 bot 都读每条消息、很耗用量），并给迁移三步：定一个主 bot 直接派活、规则做成 skill 并把项目状态放在共享电脑的文件里、要旁观就把 bot 拉进 Slack 或 Teams 频道 · 英文
 - [How To Build An AI Outbound Team With Claude + Grok Bot (Full guide)](https://x.com/draprints/status/2129236948522836193) — @draprints · 2026-12-05 · X 长文：做过 140+ 家 B2B 外联的团队拆出 5 个 Bot：Grok Bot 跑定时的 Watcher 和 Chief of Staff，Claude 负责调研、写信和分拣回复，3 个容易丢单的环节留给人；按 6 步顺序搭，每步附提示词。约 8.3k 粉、118 赞 / 266 收藏 · 英文
+- [how to get dangerously good with Grok Bot (routines, team bots & 24/7 automations)](https://x.com/knoxtwts/status/2129538121037656331) — @knoxtwts · 2026-12-06 · X 长文七部分：每个岗位一个目标、共用一份手册、可复用 Skills、通过 / 不通过检查，再用事件触发扩成全天候团队，附岗位说明和验收清单；146 收藏 · 英文
 
 ### Routine 雷达与额度
 
@@ -496,6 +501,9 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [Grok Bot for Creators: The Complete Setup for 6 Content Jobs](https://x.com/zaimiri/status/2128801832117895328) — @zaimiri · 2026-12-04 · X 长文按岗位讲创作者怎么搭：找选题、按自己的语气起草、填草稿箱、管赞助商线索等 6 个内容岗，从第一个 10 分钟装好主 Bot 讲起，附提示词；作者坦言收入主要来自品牌合作，Bot 负责周边活；约 5.3 万粉 · 英文
 - [How to write viral Articles on X using Grok Bot](https://x.com/miguelrodrov/status/2129228914845266096) — @miguelrodrov · 2026-12-05 · X 长文：把自己 42 万浏览的长文结构逐节拆开（标题写结果 + 时间 + 工具等），另一位作者照搬两次也各拿到十几万浏览。约 880 赞 / 2,170 收藏 · 英文
 - [A Grok Bot for brand-deal dealflow on X](https://x.com/zaimiri/status/2129141050585264510) — @zaimiri · 2026-12-05 · 创作者接品牌合作的线索 Bot：整理 112 位投放经理名单，跟踪谁在招人、给帖子打分、起草私信（自己发）并提醒跟进。约 5.3 万粉、135 赞 · 英文
+- [How I got 365K views on X in one day using Grok Bot](https://x.com/Pastpassport/status/2129579018508718489) — @Pastpassport · 2026-12-06 · X 长文按小时复盘一条帖子从 0 到 36.5 万浏览：Bot 按作者语气和已验证格式起草、给开头打分，作者大改并确认后才发；2.1 万粉 · 英文
+- [How I deleted 1,300 bot accounts on X in 3 days using Grok Bot](https://x.com/seanpepisky/status/2129581859067572641) — @seanpepisky · 2026-12-06 · X 长文：让 Bot 找出账号里的假粉和死号，同时停掉招来假粉的发帖习惯，3.5 万粉降到约 3.4 万后两天新增 300 多真人粉 · 英文
+- [How I got 1M+ views on X in 10 days using Grok Bot](https://x.com/kseniam0s/status/2129636301318299685) — @kseniam0s · 2026-12-07 · X 长文：想法自己出、Bot 按本人语气包装，删改后才发，按天给出真实数据，适合想日更又不想被占满时间的创业者 · 英文
 
 ## 不收的例子
 
