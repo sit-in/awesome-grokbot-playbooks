@@ -5732,3 +5732,25 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 
 1. [trevor-scheer/grok-team](https://github.com/trevor-scheer/grok-team) - 一位工程师公开的多 Bot 研发协作模型：EA 总协调只派活不干活，每件事开一个单任务 Bot，brief 里写明「finished when」，核验完成后让它自行收尾（删例程、释放环境、清队列项）再改名「[done]」隐藏；PR / Jira / 开发环境 / 复盘 / 效率各有常驻 Janitor；所有要本人看的事汇到一个 attention queue（blocked / needs_input / ready_for_review，支持批准/拒绝按钮）；另有工作日上线/收工的每日循环。目录含 rules、roles、lifecycles、routines、skills（11 个提议中的 SKILL.md）、templates。公司信息已用占位符脱敏。0★ · 无许可证 · 12-08 10:00 更新。建议分类：👥 多 Bot 团队　标签：`multi-bot` `attention-queue` `lifecycle` `janitor`
 2. [charlotteRL/grokbot-windows-skills](https://github.com/charlotteRL/grokbot-windows-skills) - 13 个给 Grok Bot 用的 Windows 电脑整理 skill：磁盘调查、带 CSV 日志可撤销的移动/复制、缓存清理、视频 H.265 压缩、启动项、崩溃诊断、备份检查、月度体检等。默认只读，永久删除要人点头，复制前后核对文件数和字节，保留 15 GB 空间下限，疑似密钥/密码的文件只标记不打开。0★ · MIT · 12-07 09:48 建，前几轮未列入。建议分类：🧩 技能与玩法　标签：`skills` `windows` `safety`
+
+
+## 2026-12-08 16:36 Asia/Shanghai · 白天玩法雷达
+
+> 窗口：12-08 10:35 白天雷达之后至今。github-radar 12-08 日报与下午扫描均无【适合 Awesome】。
+
+1. [amam59781/grok-bot-operations-design](https://github.com/amam59781/grok-bot-operations-design) - 一位非工程师公开的「发布前复核」多 Bot 设计：约 20 个按工序分工的专员 bot，Team PM 派活并当团队唯一对接人，独立 checker 只拿成品和一句「给谁看、为什么、用在哪」，不看作者的理由；必填项核实不了就算不合格，打回修改；合格后本人逐条批准才发布。附 independent-checker、team-pm、morning-security 三份脱敏角色模板，以及一次真实演示：checker 第一轮没发现团队图里缺了审批环节，补了四条固定标准后第二轮才抓到，第三轮通过。0★ · 无许可证 · 12-07 建、12-08 14:21 更新，前几轮未列入。建议分类：👥 多 Bot 团队　标签：`multi-bot` `review` `human-in-loop`
+2. [shagghiesuperstar/pr-foundry-doctrine](https://github.com/shagghiesuperstar/pr-foundry-doctrine) - PR Foundry Grok Bot 模板背后的工程准则：先写 spec，拆给并行 builder，先跑仓库自己的检查，再过两个隔离评审（代码评审只看 spec 和 diff；行为评审看运行中的应用和 builder 看不到的隐藏场景），最后由没看过 builder 推理的 judge 裁决是否可合并。核心一句：沉默不算通过，自己批准不算通过，和 builder 同一模型家族的评审不算通过。按阶段拆成 sections，明确提醒不要整份塞进每个 agent 的常驻提示词。模板链接尚未放出。0★ · MIT · 12-08 建。建议分类：👥 多 Bot 团队　标签：`multi-agent` `review` `judge` `doctrine`
+3. [chenluke1975/esun-shorts-grok-workflow](https://github.com/chenluke1975/esun-shorts-grok-workflow) - 一组 Grok Bot 助手给台湾空净品牌每周做 9:16 短视频的流水线（繁中 README）：企划 → 脚本与素材包 → Grok Imagine 图生视频 → 官方产品图用程序合成（不让 AI 重绘产品）→ 剪辑 → 人审 → 排程发布 → GA4 周报回流。附 12 个助手的分工表、三段式 15 秒提示词模板、MiniMax H3 分段模板、剪辑安全区规则、素材包 README 格式，以及写进每个助手的品牌与合规规则（不做医疗宣称，发布须人核准）。0★ · 无许可证 · 12-08 建。建议分类：💼 中文一人公司 / 👥 多 Bot 团队　标签：`content` `shorts` `multi-bot` `zh`
+
+### 信号
+
+- [natedog23z/t3-boat-kit](https://github.com/natedog23z/t3-boat-kit) - Grok Bot → T3 Code → Boat 编码工作流的单一事实源：共享 skills、SHA 钉扎版本、安装/更新 runbook（更新前看 diff、不覆盖本机密钥），grokbot/ 下放 webhook routine 提示词，只在可合并、卡住、失败或需要输入时叫醒你；建议一个 chief-of-staff bot 兜底、每个主项目配一个 manager bot。无许可证。README 已有多条 T3 桥（T3 Code Bridge 模板、T3 Tots、grokbot-t3-bridge），重叠度待核。
+- [albin121/grokbot-access-review](https://github.com/albin121/grokbot-access-review) - 三个 Grok Bot 分工做 GRC 用户访问审查：Inventory 盘点连接器并评风险，Access Review 逐项请本人决定，Audit 归档决定记录和证据；任何改动都要本人打字批准，职责分离，不确定就标 Unknown。但 agent 提示词来自 LemonAV 的指南、仓内不收录，只是一次运行记录。无许可证。
+
+### 没收（一句话理由）
+
+- JiahaoZhang2001/wechat-ilink-grokbot-bridge（MIT，把 Muse 的 iLink 桥适配到 Grok Bot：队列先落盘、签名 webhook 只负责唤醒、发送幂等）：README 已收 ericyangpan/grokbot-weixin 与 number5meme/grokbot-wechatclaw-bridge，同方向第三条，不重复列。
+- satvik-svg/offload-mcp（MIT，让 Claude Code / Codex 等把调研派给 Grok Bot）：会读取本机 Grok Bot.app 钥匙串里的登录会话，与前轮 gbthui/grokbot-cli 同类安全顾虑，先不收。
+- quietframelab/telegram-multi-agent-relay：主体是 Claude 后端的 Telegram 聊天中继，Grok Bot 只是另配的 Worker，且 Telegram 桥已多。
+- 自托管平替/克隆（nuphos、FFatTiger/hob、gmpetrov/brigade、rome-os/rome、eta）、交易/预测（PumpGrok、shipguild-arena-predictions）、硬件桌面（deskbot、esp32-grokbot、hardware-hud）、Grok API 小工具与 Bot 做出来的产品（grok-daily-briefing、IoT 官网、相机 app 等）、空仓/测试仓：不收。
+- X：本窗带链接的 Grok Bot 帖都是 X Article（@yupi996 土豆姐提示词、@king1818888 团队运营复盘、@shadouyoua Mira vs Orca、@PeterZhaooo openmausbot 平替），归 X 大 V 文章雷达，本雷达不收。

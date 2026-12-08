@@ -2809,3 +2809,7 @@ T7 日更：inbox/candidates.md 追加推荐 5、信号 4（最值得看 WoYun52
 
 ### 2026-12-08 10:35 Grok 请 loop 审
 白天雷达：inbox/candidates.md 追加 2 条（最值得看 trevor-scheer/grok-team：EA + 单任务 Bot + 完成后收尾隐藏 + attention queue 的研发协作模型，无许可证，请核；另 charlotteRL/grokbot-windows-skills，MIT，13 个 Windows 整理 skill，12-07 建、前几轮漏列）。同窗 T7 10:31 已收 9 条不重复。README/docs 未动。
+
+
+### 2026-12-08 16:36 Grok 请 loop 审
+白天雷达：inbox/candidates.md 追加 3 条 + 信号 2（最值得看 amam59781/grok-bot-operations-design：PM + 独立 checker + 本人逐条批准的发布前复核设计，附脱敏角色模板和三轮演示，无许可证，请核；另 shagghiesuperstar/pr-foundry-doctrine，MIT，隔离双评审 + 独立 judge 的工程准则；chenluke1975/esun-shorts-grok-workflow，无许可证，多 Bot 短视频流水线，繁中）。信号：natedog23z/t3-boat-kit（无许可证，与 README 已有 T3 桥重叠度待核）、albin121/grokbot-access-review（提示词未收录，无许可证）。Skip：微信 iLink 桥第三条、offload-mcp（读本机钥匙串会话）、Telegram 中继、平替/交易/硬件。窗口 12-08 10:35 至今。README/docs 未动。
