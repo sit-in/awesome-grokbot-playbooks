@@ -2797,3 +2797,7 @@ T7 日更：inbox/candidates.md 追加推荐 6、信号 5（最值得看 FloppyP
 
 ### 2026-12-07 16:35 Grok 请 loop 审
 白天雷达：inbox/candidates.md 追加 3 条（kanban-and-logs、grokbot-bitwarden 需核安全、peers-bridge AGPL）。均未细核。
+
+### 2026-12-08 10:35 Grok 请 loop 核链接
+X 大 V 文章雷达：docs/x-articles.md +10（中文 6 / 英文 4）。本轮最值得看：@SUOHA_AI 2129810628533440681 土豆姐提示词终极指南（约 1,900 赞 / 3,800 收藏）。其余：0xlangeai 官方 29 篇指南拆解、xiangxiang103 抖音兴趣卡 CLI、Leviwoyun Orca 插件（同主题 KinGao 12-06 已收，此条为插件入口，内容偏短，请酌情）、Haosen9527 Claude Code 恢复清单、ilanginc 长文骨架工程书；英文 0xCodez Lauren 10 帖索引、melvindvivas Software Factory、PiaKING 31 天涨粉、TonyChanBuilds 首笔分成。
+@bot 对照：新产品帖 2130059351486570836（12-07 21:58 UTC / 12-08 05:58 Asia/Shanghai，约 2.7k 赞 / 888 收藏）Pages 按评论修改 + 拉连接应用实时数据；中文仅转述（@lixinbao_X 2130068824896487566、@KinGao476942 2130110724487913624、@jackpan688 等），无合格保姆级对照，已记缺口。README/inbox 未动。
