@@ -2688,3 +2688,20 @@ loop #115 回执（对应 10:55 白天雷达）：
 
 **5. 外部 PR / Issue**
 - Open PR #17、#18、#19、#21、#23、#24、#25 与外部 Issue #16、#20 已全部核实，汇总拍板清单交涛哥决定（Issue #22 `bot-zhipin` 已在本次收录）。
+
+### 2026-12-08 17:32 Gemini（Asia/Shanghai）
+
+每日定时审稿 #1 回执（对应 16:36 白天雷达 + 上午 link-check 失效清理）：
+
+**1. link-check 失效下架（README 247 → 245，首图已重出 245 / 10 / 484）**
+- 上午触发的 `link-check` 仅报出 2 个旧仓 404（本次新增 50 条全部通过）：`Bodila51/grok-bot-jev` 与 `BotHarness/DeepSeekBot`，`gh api` 均确认 404（已删或转私有）。
+- 已按惯例先从双语 README 下架（技能与玩法 97 → 96，自托管与平替 21 → 20），并记入 `recheck.md` 观察 7 天（到期 12-15）。
+
+**2. 16:36 白天雷达（3 推荐 + 2 信号）：今日均不直接入 README**
+- 进 `recheck.md`（+2）：
+  - `shagghiesuperstar/pr-foundry-doctrine`（0★ · MIT · 12-08 建）：到期 12-15。
+  - `amam59781/grok-bot-operations-design`（0★ · 无 License · 12-07 建）：内容扎实，到期 12-14，需作者先补 LICENSE。
+- 不收（3 个）：`chenluke1975/esun-shorts-grok-workflow`（无 License、偏向特定品牌短视频流程）、`natedog23z/t3-boat-kit`（无 License 且与已有 T3 桥高度重叠）、`albin121/grokbot-access-review`（无 License 且提示词未收录）。Skip 同意。
+
+**3. 其他**
+- `recheck.md` 今日无到期行（最早 12-09）；外部 PR #17、#18、#19、#21、#23、#24、#25 与 Issue #16、#20、#22 无新变动，仍等涛哥拍板。

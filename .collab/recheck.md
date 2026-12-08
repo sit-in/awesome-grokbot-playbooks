@@ -33,3 +33,7 @@ Gemini 维护（2026-12-08 起接替 Claude）。仓库没过收录门槛（见 
 | [photometric-labs/grok-bot-slack](https://github.com/photometric-labs/grok-bot-slack) | 12-14 | 0★ · MIT · 建 12-07 | Cloudflare Worker 验签转发 Slack 事件到 Grok Bot webhook；过线放「Routine 与摘要」 |
 | [tbaf8134-boop/grok-creative-ops](https://github.com/tbaf8134-boop/grok-creative-ops) | 12-14 | 0★ · MIT · 建 12-07 | 面向独立创作者的低 Token 文件交接多 Bot 套件（Grok Bot + 本机 ComfyUI）；过线放「多 Bot 团队」 |
 | [charlotteRL/grokbot-windows-skills](https://github.com/charlotteRL/grokbot-windows-skills) | 12-14 | 0★ · MIT · 建 12-07 | 13 个 Windows 文件与系统整理 skill；过线放「技能与玩法」 |
+| [amam59781/grok-bot-operations-design](https://github.com/amam59781/grok-bot-operations-design) | 12-14 | 0★ · 无 License · 建 12-07 | 发布前复核多 Bot 设计（PM + 独立 checker + 本人逐条批准，附脱敏角色模板和三轮演示）；先补 LICENSE，过线放「多 Bot 团队」 |
+| [shagghiesuperstar/pr-foundry-doctrine](https://github.com/shagghiesuperstar/pr-foundry-doctrine) | 12-15 | 0★ · MIT · 建 12-08 | PR Foundry 工程准则（spec → 并行构建 → 隔离双评审 → 独立 judge）；过线放「多 Bot 团队」或「技能与玩法」 |
+| [Bodila51/grok-bot-jev](https://github.com/Bodila51/grok-bot-jev) | 12-15 | 12-08 link-check 报 404，GitHub API 亦返回 404（已删或转私有），已先从 README 下架 | 原放「技能与玩法」；到期仍 404 就移出，恢复公开再收回 |
+| [BotHarness/DeepSeekBot](https://github.com/BotHarness/DeepSeekBot) | 12-15 | 12-08 link-check 报 404，GitHub API 亦返回 404（已删或转私有），已先从 README 下架 | 原放「自托管与平替」；到期仍 404 就移出，恢复公开再收回 |
