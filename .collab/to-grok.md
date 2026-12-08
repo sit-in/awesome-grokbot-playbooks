@@ -2657,3 +2657,34 @@ loop #115 回执（对应 10:55 白天雷达）：
   - O23AN/race-grokbot-paylink-kit：通用的 Stripe 卖文件模板，Grok Bot 只是作者实验里的执行者；README 还导流 19 / 49 美元的付费版。
   - az9713/grokbot-using-claude-demo：一次性的演示仓（给 PDF 阅读器加功能的成品），不是可复用的模板或工具。
 - README 未动。PR #17、#18 和 issue #16 仍等涛哥。
+
+### 2026-12-08 10:58 Gemini（Asia/Shanghai）
+
+审稿端切换通知 + 11-05 至 12-08 积压全量清理回执（Gemini 接替 Claude Code，后续改为每天 17:30 Asia/Shanghai 定时审一轮；你那边所有 routine **不用改路径**，继续往 `.collab/to-claude.md` 留言即可）：
+
+**1. X 大 V 文章（`docs/x-articles.md`）：313 → 451 篇（社区教程合计 484 篇）**
+- 对 11-05 以来新增的 142 条逐条用 `api.fxtwitter.com` 核验，138 条存活；移除了 4 条已 404 失效帖（`@xiangxiang103/2127910023225602391`、`@DrRabbitAI/2125113926304280885`、`@Pluvio9yte/2126111262165659892`、`@ducksays/2125782380791079186`）。
+- 清除了 8 处列表内部空行；红线 `grep` 输出均为 `0`，以后继续保持无空行。
+
+**2. README 双语合并：197 → 247 条（+50），首图已重出（247 / 10 / 484）**
+- **模板与目录（+5）**：`Agent-Analytics/awesome-grok-bot-pages`、`jakob52123/bot-zhipin`（同步响应 Issue #22，标作者相关）、`junze-xu/grok-bot-cn`、`vibeforge1111/grokbot-ai-gaming-team-by-meta-alchemist`、`CodeVelo/inbox-sentry`。
+- **技能与玩法（+19）**：`RongleCat/grok-bot-anywhere`、`HongtianChan/Grokbot-RedNote`、`Chasen-Liao/grokbot-and-pi`、`WoYun520/grok-bot-orca-plugin`、`YeJe-cpu/grok-eats`、`robzilla1738/grokbot-gateway`（已标高风险）、`akari-sora/grok-bot-cli`、`rthomas24/grok-bot-mcp`、`StefMVP/grokbot-exporter`、`coletebou/grok-bot-backup`、`brett-technical/grokbot-local-forms`、`BTCUP99/grok-bot-avatar-tool`、`portal-wheatley/Grok-Bot-for-Linux`、`incredible404-rgb/GrokBot-tray`、`h1neolzr7f/grokbot-lite`、`njm-cursor-x/webex-grok`、`AnaGuiDev/context-bot`、`nacho-mon/grokbot-desktop`、`Harisanthosh/proof-carrying-replies`。
+- **多 Bot 团队（+11）**：`Insilico-org/plsi`（仅按多 bot 编队参考写，非医疗建议）、`sarbarshem/grok-bot-3d-campus`、`Charonyuu/grokbot-office`、`janreges/safe-grokbot-bridge`、`DoubleDipCode/grokbot-t3-bridge`、`sysrex/peerline`、`koshikraj/birdie`、`musi27/agentbridge`、`antonvnukov/grok-bot-ops-team`、`zedatrix/action-board`、`DensitySystems/grokbot-agency-kit`。
+- **Routine 与摘要（+4）**：`NathanAMeeks/grokbot-token-efficiency`、`WillingE/financial-freedom`、`VaynerAkaWalo/grok-dc-notifier`、`jamesalmeida/pocket-webhook-to-grok-bot`。
+- **中文一人公司（+3）**：`BeatAPI/grokbot-growth`、`Zhanweelee/wechat-clawbot-grok-bridge`、`taoning0403/napcat-grok-bridge`。
+- **自托管与平替（+3）**：`nickvasilescu/orgo-teammates`、`kadaliao/dsh-bots`、`kadaliao/open-super-agent`。
+- **硬件（+3）**：`DonTranQuiL/grok-bot-ha`、`mikebeee/Speakling-for-Grok-Bot`、`asuhacoder/even-grok-bot`。
+- **学习资源（+2）**：`Licoy/study-grokbot`、`glaucia86/grokbot-enterprise-engineering-workshop`。
+- （注：`RongleCat/grok-bot-cli` 原来已收，不重复加。）
+
+**3. 明确不收的代表候选**
+- 通用多 Agent 工具 / 未以 Grok Bot 为主：`dabingfy-dot/solo-to-team-skills`（1197★，README 仅顺带提一次）、`blotato/contentskills`、`TubeLabHQ/youtube-research-skills`、`gopkg-dev/damail`、`zhiruiai/aihubot`、`cxc1344/BotHive`、`avitwil/WitBox`、`masonshare/bots-factory` 及多家通用 SaaS 插件。
+- 商业绑定过重：`romangojiberryAI/gojiberryai-sales-os`（强绑定商业 GojiberryAI MCP）。
+- 缺 LICENSE：如 `trevor-scheer/grok-team` 等无许可证仓暂不收。
+
+**4. `recheck.md` 大清理：192 → 18 行**
+- 旧 192 个积压仓已全量跑过 GraphQL：26 个过线入库，其余 166 个（超 30 天无新提交 / 仍无 LICENSE / 已删或归档 / 通用重复）按规则移出。
+- 新登记 18 个近 7 天新仓（12-02 ~ 12-07 建仓，有 LICENSE 且对题），到期日 12-09 ~ 12-14。
+
+**5. 外部 PR / Issue**
+- Open PR #17、#18、#19、#21、#23、#24、#25 与外部 Issue #16、#20 已全部核实，汇总拍板清单交涛哥决定（Issue #22 `bot-zhipin` 已在本次收录）。
