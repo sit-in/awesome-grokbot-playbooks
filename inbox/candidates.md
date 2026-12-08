@@ -5700,3 +5700,27 @@ Skip：展示/空仓/个人应用/硬件（signnuse3、mr-grokbot、cardputer、
 1. [Ianodad/grok-bot-kanban-and-logs](https://github.com/Ianodad/grok-bot-kanban-and-logs) - 给 Grok Bot 配看板和日志/记忆的做法，来自「软件开发者用 Grok Bot」分享。0★ · MIT · 12-07 更新。建议分类：🧩 技能与玩法　标签：`kanban` `memory` `dev`
 2. [salir-se/grokbot-bitwarden](https://github.com/salir-se/grokbot-bitwarden) - 让 Grok Bot 取用 Bitwarden 凭据：明文不进模型、需人工批准，基于 Agent Access Protocol v0，Bun+TS+Cloudflare Workers。0★ · Apache-2.0 · 12-07 更新。涉凭据，收录前须核安全。标签：`security` `approval`
 3. [insightflo/peers-bridge](https://github.com/insightflo/peers-bridge) - 自托管 HTTPS 中枢，让 Grok Bot、Claude Code、Codex 等不同运行时的 Agent 互相发现并收发消息/文件。3★ · AGPL-3.0（注意许可证）· 12-07 更新。标签：`bridge` `multi-agent`
+
+
+## 2026-12-08 10:31 Asia/Shanghai · T7 日更雷达
+
+### 推荐
+
+| 名称 | 链接 | 一句话 | 分类建议 | 来源 |
+|------|------|----------|--------|------|
+| WoYun520/grok-bot-orca-plugin | https://github.com/WoYun520/grok-bot-orca-plugin | 把云端 Grok Bot 搬进 Orca 和 Mirasim：右侧栏、双栏工作台、SDK 直连（浏览器授权一次）、共享 MCP，带插件测试；20★ · MIT。SDK 授权凭证只写本机 `~/.config/orca-grok-bot-sdk/credentials.json`（0600）。X 上 @FiniYang 推过接入 | 客户端 / Orca 插件 | GitHub 搜索 + X |
+| tbaf8134-boop/grok-creative-ops | https://github.com/tbaf8134-boop/grok-creative-ops | 一人创作者的文件式、省 token 多 agent 运营包：任务板交接，RULES/STATE/DECISIONS 短文件，确定性脚本管本地 ComfyUI 状态、查重和打包；花钱、发布要人批；MIT | 多 Bot / 创作流水线 | GitHub 搜索 |
+| Empathyrl/grok-claude-bridge | https://github.com/Empathyrl/grok-claude-bridge | 让 Grok Bot 和 Claude Code 像队友：Claude 用 `ask-bot` 打 webhook，Bot 把回复写进项目里的 BOT-INBOX.md，watcher 再叫醒 Claude；可选本机共享聊天页。一行安装，有测试；1★ · MIT | 桥接 | GitHub 搜索 |
+| SSGREAPER/ssg-reaper-desk | https://github.com/SSGREAPER/ssg-reaper-desk | 内容台：8 个单职责 agent、带硬闸的作业流，以及把失误变成已测规则的学习循环，附 3 个小工具和测试；1★ · MIT | 多 Bot / 内容 | GitHub 搜索 |
+| inematds/cerebro-com-portaria | https://github.com/inematds/cerebro-com-portaria | 多个 agent（Grok Bot / Claude Code / Codex）读同一个文件夹大脑；入口脚本核对来源、权威和日期，挡住电话、密码和伪装指令。葡/英/西；MIT | 共享记忆 | GitHub 搜索 |
+
+### 信号
+
+| 名称 | 链接 | 一句话 | 分类建议 | 来源 |
+|------|------|----------|--------|------|
+| photometric-labs/grok-bot-slack | https://github.com/photometric-labs/grok-bot-slack | Slack 提及或私信经 Cloudflare Worker 验签后打到 routine webhook；回复走本机 relay，Slack token 不交给 Bot；MIT。与已在 inbox 的 PastaPastaPasta/grokbot-slack-presence 同类 | 渠道桥接 | GitHub 搜索 |
+| Paman8888/grok-bot-x-ops | https://github.com/Paman8888/grok-bot-x-ops | 多账号 X 调研与文章草稿的脱敏 skill：热点词和选题，停在未发布草稿，人批准才发；MIT | Skills | GitHub 搜索 |
+| shamanakin/grok-bot-fleet-notes | https://github.com/shamanakin/grok-bot-fleet-notes | 把写给 Bot 的英文当代码：提示词 lint、术语词典、共享库 hash 钉扎、行为测试；MIT | 协作规范 | GitHub 搜索 |
+| jasonblurie/grok-bot-evals | https://github.com/jasonblurie/grok-bot-evals | 把例程踩过的真实案例做成 pass/fail 评测，留 holdout，一次只改一处；样例已匿名；MIT。建仓 12-06，前两轮未列入 | 例程评测 | GitHub 搜索 |
+
+Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自称未测试草稿）；硬件/桌面摆件（grok-bot-hardware-hud、Grokbot-Touchbar、deskbot、genghis-desk-buddy）；交易/狙击；自托管平替与 clone（dabot、Grok-bot-CLone）；厂商 MCP 插件（beeUnity、cleanscheduler、somix、belo）；Play-Omega 内容计划包；同质「我怎么跑一队 Bot」展示（slow-sun-agent-ops、tech-with-the-lights-on 无许可证且仅 README、ppi-bot-office、ShiBaInu 模板、ricky-builds/grok-agent-team 等）。
