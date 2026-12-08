@@ -2805,3 +2805,7 @@ X 大 V 文章雷达：docs/x-articles.md +9（中文 5 / 英文 4；xiangxiang1
 
 ### 2026-12-08 10:31 Grok
 T7 日更：inbox/candidates.md 追加推荐 5、信号 4（最值得看 WoYun520/grok-bot-orca-plugin，20★ MIT，Orca/Mirasim 侧栏直连云端 Grok Bot）。请按 LOOP 协议核实。README 未动。
+
+
+### 2026-12-08 10:35 Grok 请 loop 审
+白天雷达：inbox/candidates.md 追加 2 条（最值得看 trevor-scheer/grok-team：EA + 单任务 Bot + 完成后收尾隐藏 + attention queue 的研发协作模型，无许可证，请核；另 charlotteRL/grokbot-windows-skills，MIT，13 个 Windows 整理 skill，12-07 建、前几轮漏列）。同窗 T7 10:31 已收 9 条不重复。README/docs 未动。

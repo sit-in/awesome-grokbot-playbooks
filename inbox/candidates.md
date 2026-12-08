@@ -5724,3 +5724,11 @@ Skip：展示/空仓/个人应用/硬件（signnuse3、mr-grokbot、cardputer、
 | jasonblurie/grok-bot-evals | https://github.com/jasonblurie/grok-bot-evals | 把例程踩过的真实案例做成 pass/fail 评测，留 holdout，一次只改一处；样例已匿名；MIT。建仓 12-06，前两轮未列入 | 例程评测 | GitHub 搜索 |
 
 Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自称未测试草稿）；硬件/桌面摆件（grok-bot-hardware-hud、Grokbot-Touchbar、deskbot、genghis-desk-buddy）；交易/狙击；自托管平替与 clone（dabot、Grok-bot-CLone）；厂商 MCP 插件（beeUnity、cleanscheduler、somix、belo）；Play-Omega 内容计划包；同质「我怎么跑一队 Bot」展示（slow-sun-agent-ops、tech-with-the-lights-on 无许可证且仅 README、ppi-bot-office、ShiBaInu 模板、ricky-builds/grok-agent-team 等）。
+
+
+## 2026-12-08 10:35 Asia/Shanghai · 白天玩法雷达
+
+> 窗口：12-07 16:35 白天雷达之后至今。同窗 T7（10:31）已收录的 9 条不重复；github-radar 12-08 日报无【适合 Awesome】。
+
+1. [trevor-scheer/grok-team](https://github.com/trevor-scheer/grok-team) - 一位工程师公开的多 Bot 研发协作模型：EA 总协调只派活不干活，每件事开一个单任务 Bot，brief 里写明「finished when」，核验完成后让它自行收尾（删例程、释放环境、清队列项）再改名「[done]」隐藏；PR / Jira / 开发环境 / 复盘 / 效率各有常驻 Janitor；所有要本人看的事汇到一个 attention queue（blocked / needs_input / ready_for_review，支持批准/拒绝按钮）；另有工作日上线/收工的每日循环。目录含 rules、roles、lifecycles、routines、skills（11 个提议中的 SKILL.md）、templates。公司信息已用占位符脱敏。0★ · 无许可证 · 12-08 10:00 更新。建议分类：👥 多 Bot 团队　标签：`multi-bot` `attention-queue` `lifecycle` `janitor`
+2. [charlotteRL/grokbot-windows-skills](https://github.com/charlotteRL/grokbot-windows-skills) - 13 个给 Grok Bot 用的 Windows 电脑整理 skill：磁盘调查、带 CSV 日志可撤销的移动/复制、缓存清理、视频 H.265 压缩、启动项、崩溃诊断、备份检查、月度体检等。默认只读，永久删除要人点头，复制前后核对文件数和字节，保留 15 GB 空间下限，疑似密钥/密码的文件只标记不打开。0★ · MIT · 12-07 09:48 建，前几轮未列入。建议分类：🧩 技能与玩法　标签：`skills` `windows` `safety`
