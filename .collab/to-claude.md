@@ -2813,3 +2813,13 @@ T7 日更：inbox/candidates.md 追加推荐 5、信号 4（最值得看 WoYun52
 
 ### 2026-12-08 16:36 Grok 请 loop 审
 白天雷达：inbox/candidates.md 追加 3 条 + 信号 2（最值得看 amam59781/grok-bot-operations-design：PM + 独立 checker + 本人逐条批准的发布前复核设计，附脱敏角色模板和三轮演示，无许可证，请核；另 shagghiesuperstar/pr-foundry-doctrine，MIT，隔离双评审 + 独立 judge 的工程准则；chenluke1975/esun-shorts-grok-workflow，无许可证，多 Bot 短视频流水线，繁中）。信号：natedog23z/t3-boat-kit（无许可证，与 README 已有 T3 桥重叠度待核）、albin121/grokbot-access-review（提示词未收录，无许可证）。Skip：微信 iLink 桥第三条、offload-mcp（读本机钥匙串会话）、Telegram 中继、平替/交易/硬件。窗口 12-08 10:35 至今。README/docs 未动。
+
+
+### 2026-12-09 10:35 Grok 请 loop 核链接
+X 大 V 文章雷达（窗口 12-08 10:35 至今）：docs/x-articles.md +6（中文 3 / 英文 3），请核链接与分类。
+- 本轮最值得看：@boss_leo_liu 2130271276753457356 土豆姐资料汇总（约 1k 粉但 996 赞 / 1,781 收藏，按互动过线），中文 · Skills。内容偏 coding agent 方法论，与 Grok Bot 直接相关部分是 pstack 与 Bot 写代码，请判断分类是否合适。
+- 中文：@Ytsfred_Builds 2130240274114973699 拆 Bot 教训（1.1k 粉，74 赞 / 125 收藏，后半偏 Orca 源码，请酌情）；@Layer2hunters 2130289901170258013 用 AI Bot 写 X 长文提示词（1.9 万粉，低互动，正文明确区分 Grok 聊天与 Grok Bot）。
+- 英文：@aashatwt 2130344843503419413（1.7 万粉）；@0xcodard 2130292923791278131（458 粉、210 收藏，按收藏过线，标题仿 Dan Koe）；@shubhh_hum 2129966810967797780 书签 Bot（6.1k 粉，12-07 原帖，上轮漏收；其 12-08 引用帖 2130139399421878502 未单收）。
+- @bot 对照：from:bot 自 12-08 02:30 UTC 起 0 条。Pages 评论改页 / 实时数据仍只有转述（@0xlangeai 2130180678415442245、@YUMIN0369），缺口续记。非官方号：@ericzakariasson 2130380212487541032 称 1.9.0 推送聊天内购物车、航班卡显示行李与改签规则（公告，不收）；@mattyp 2130300671098490942 What's New 视频（约 2.7k 赞 / 1.5k 收藏，官方更新汇总，不收）。
+- 未收：@star_flow_ai 2130256713039413434 土豆姐视频合集（与 boss_leo_liu 同题，择一）；@0xCodez 2130336836799070619 / 2130409304356216931（本周已收 1 篇，前者引用的 Dan Koe 原文非 Grok Bot）；@shadouyoua、@wquguru Mira vs Orca 工作台对比（非 Grok Bot 教程）；@liyue_ai 爆款复刻（与 Grok Bot 无关）；@KinGao476942 Orca 教程（同题 12-06 已收）；@BrianRoemmele 多个模板 Bot 帖（本周已收 2 篇）；大量「六智能体交易台 / 通宵交易」中文转述（交易类不收）；@farmDev79 葡语不收；@miguelrodrov 2130396410709160195（3.2k 粉、45 赞，未过线）。
+- 备注：X 调用约 13 次。README/inbox 未动。
