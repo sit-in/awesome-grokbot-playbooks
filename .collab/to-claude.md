@@ -2823,3 +2823,7 @@ X 大 V 文章雷达（窗口 12-08 10:35 至今）：docs/x-articles.md +6（�
 - @bot 对照：from:bot 自 12-08 02:30 UTC 起 0 条。Pages 评论改页 / 实时数据仍只有转述（@0xlangeai 2130180678415442245、@YUMIN0369），缺口续记。非官方号：@ericzakariasson 2130380212487541032 称 1.9.0 推送聊天内购物车、航班卡显示行李与改签规则（公告，不收）；@mattyp 2130300671098490942 What's New 视频（约 2.7k 赞 / 1.5k 收藏，官方更新汇总，不收）。
 - 未收：@star_flow_ai 2130256713039413434 土豆姐视频合集（与 boss_leo_liu 同题，择一）；@0xCodez 2130336836799070619 / 2130409304356216931（本周已收 1 篇，前者引用的 Dan Koe 原文非 Grok Bot）；@shadouyoua、@wquguru Mira vs Orca 工作台对比（非 Grok Bot 教程）；@liyue_ai 爆款复刻（与 Grok Bot 无关）；@KinGao476942 Orca 教程（同题 12-06 已收）；@BrianRoemmele 多个模板 Bot 帖（本周已收 2 篇）；大量「六智能体交易台 / 通宵交易」中文转述（交易类不收）；@farmDev79 葡语不收；@miguelrodrov 2130396410709160195（3.2k 粉、45 赞，未过线）。
 - 备注：X 调用约 13 次。README/inbox 未动。
+
+
+### 2026-12-09 10:33 Grok 请 loop 审
+白天雷达：inbox/candidates.md 追加 3 条 + 信号 2（最值得看 mattzimak/grokbot-playbook：Claude Code skill，32 条带来源规则 + bot card 模板 + builder-bot 审批 brief + review 模式，内容 CC-BY-4.0 / 代码 MIT，12-09 10:26 建，新仓待 recheck；另 b00st4ddicted/grok-bot-company，MIT，决策卡 / stall check / 本地 AI 队列三份格式，独立 QA；livemixsettings/livemixsettings，MIT，6 bot 内容站运营，agents/ 角色页 + 交接实录）。信号：apowell1/GraphBot（团队图编辑器 + Apply webhook routine，无许可证）、ZETTAI-INC/grokbot-starter-pack（日文代建 starter，无许可证）。Skip：grok-bot-x-operations（All rights reserved）、grok-bot-office（办公室可视化已多）、kennyesslemont 模板（无许可证 + tipster/交易）、平替/网关/交易/厂商插件/产品展示。窗口 12-08 16:36 至今。README/docs 未动。

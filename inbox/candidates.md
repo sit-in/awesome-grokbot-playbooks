@@ -5754,3 +5754,26 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 - quietframelab/telegram-multi-agent-relay：主体是 Claude 后端的 Telegram 聊天中继，Grok Bot 只是另配的 Worker，且 Telegram 桥已多。
 - 自托管平替/克隆（nuphos、FFatTiger/hob、gmpetrov/brigade、rome-os/rome、eta）、交易/预测（PumpGrok、shipguild-arena-predictions）、硬件桌面（deskbot、esp32-grokbot、hardware-hud）、Grok API 小工具与 Bot 做出来的产品（grok-daily-briefing、IoT 官网、相机 app 等）、空仓/测试仓：不收。
 - X：本窗带链接的 Grok Bot 帖都是 X Article（@yupi996 土豆姐提示词、@king1818888 团队运营复盘、@shadouyoua Mira vs Orca、@PeterZhaooo openmausbot 平替），归 X 大 V 文章雷达，本雷达不收。
+
+
+## 2026-12-09 10:33 Asia/Shanghai · 白天玩法雷达
+
+> 窗口：12-08 16:36 白天雷达之后至今。github-radar 12-08 下午补报与 12-09 日报均无【适合 Awesome】。
+
+1. [mattzimak/grokbot-playbook](https://github.com/mattzimak/grokbot-playbook) - 给 Claude Code（也可当普通 Agent Skill 装）用的非官方 Grok Bot 团队搭建 skill：32 条带来源的编号规则，分账号、编制、指令与记忆、审批与凭据、routine 与成本、电脑/浏览器/模板六组，回答时按规则编号并给出处（官方文档、版本日志到 1.9.0、从业者视频、用户报告，12-09 核对）。核心一句「instructions are requests, settings are gates」：写在指令里的「只出草稿」只是会被忘的文字，真正不能没人点头就发生的事要落成 Ask first 规则、逐工具连接器设置或窄权限凭据，并先测一遍。附 bot card 模板、给「建 bot 的 bot」的审批 brief（Ask first 规则、只出草稿的 routine、对每条外发路径做无害测试并列表记结果）、`review` 审查模式（按 must fix / should fix / consider 分级），以及内容团队、增长、newsletter、中小企业四个用例。0★ · 内容 CC-BY-4.0、代码 MIT · 12-09 10:26 建。新仓，待 recheck。建议分类：📖 学习资源 / 👥 多 Bot 团队　标签：`playbook` `rules` `approvals` `skill`
+2. [b00st4ddicted/grok-bot-company](https://github.com/b00st4ddicted/grok-bot-company) - 一位不写代码的作者把几十个 Grok Bot 按业务线组织成小公司：顶层一个总 chief，下面每条业务线一个 chief 带各自的团队；只有一个 bot-builder（dr eggbot）能新建或修改 bot；做事的 bot 不检查自己的活，独立 QA 只读、只给通过/不通过。附三份可复制格式：决策卡（一张卡一个问题，两三个选项，标出 bot 推荐项和一句理由，卡上写明具体动作）、stall check（一个文本文件，一行 `who | what | sent | expected by`，每天查五次，超时 60 分钟催一次、超时 2 小时变成给本人的卡）、本地 AI 队列（云端 bot 把摘要、分类等批量活写成 JSON 任务丢进共享 Drive 文件夹，两台 Mac 上的 Ollama 本地模型处理；本地结果只当草稿，不做 QA 判定）。另有两条规则：同一任务两次失败就停放等测试过的方案；暂停后逐个重启。作者写明目前零销售。0★ · MIT · 12-08 22:56 建。新仓，待 recheck。建议分类：👥 多 Bot 团队　标签：`multi-bot` `approval-cards` `stall-check` `local-ai`
+3. [livemixsettings/livemixsettings](https://github.com/livemixsettings/livemixsettings) - 一个创作者加 6 个 Grok Bot 运营的免费现场调音参数参考站，`agents/` 逐个写清角色、输入输出、规则、排程和交接：Side Hustle CEO（先上预览站、本人说 go 才发布）、Live Sound Engineer（对照调音台厂商手册起草参数卡，并技术审其他 bot 的 SEO brief 和社媒帖）、SEO & AEO Desk（读 Search Console 写周报和 brief）、社交排程、轮播图制作、工作日早报。公共规则：公开内容由本人批准，Notion 是草稿/brief/报告的共享事实源，大批量先做一条给本人看。附一张 Violin 参数卡从草稿、预览、多轮反馈到上线的交接实录（含 bot 自己发现引用的麦克风不适用并剔除）。站点代码与工作流 MIT，参数内容不在仓内。0★ · MIT · 12-09 00:44 建。新仓，待 recheck。建议分类：👥 多 Bot 团队　标签：`multi-bot` `content` `seo` `handoff`
+
+### 信号
+
+- [apowell1/GraphBot](https://github.com/apowell1/GraphBot) - 在画布上画 Grok Bot 团队图（human / bot / group 节点，reports_to / member_of / handoff 边），点 Apply 把草稿与上次已应用基线的 diff 打成 ops[]，经 webhook 交给「Apply Graph」routine 去建/改 bot、群和 routine；附 routine 提示词模板：最多 25 个 ops，隐藏/删边要 `confirm: true`，按 board revision 做幂等。明确是「先起草再 Apply」，不是实时同步。0★ · 无许可证 · 12-09 00:15 建。
+- [ZETTAI-INC/grokbot-starter-pack](https://github.com/ZETTAI-INC/grokbot-starter-pack) - 日本公司给客户搭 Grok Bot 用的一式（日文，自称测试版）：客户的 dr eggbot 读仓后按 `harness/01-interview.md` 顺序访谈，再整理司令塔说明栏、按需建 AIO·GEO 对策、站点对策、建站、资料、秘书等担当 bot；`skills/` 分 6 个技能包，`packs.yaml` 记 bot 与 skill 对应，附检查个人信息混入的脚本。0★ · 无许可证 · 12-09 07:09 建。
+
+### 没收（一句话理由）
+
+- bones15170323/grok-bot-x-operations（@ai_jitan 的 X 运营 4 个日更 bot + 3 个按需 bot，只出草稿不发帖，指令为日文原文）：LICENSE 写明 All rights reserved、禁止转载再利用，不收。
+- h0mewreck3r/grok-bot-office（MIT，一个 bot 把你的 bot 舰队画成 3D 等距办公室，routine 无变化就提前结束）：README 已有多条办公室/看板可视化（GrokBot Office、Bot 监控室、3D Campus 等），不重复列。
+- kennyesslemont-cpu/grok-bot-templates（6 个 bot 模板 + routine + skill，面向技工/评估师）：无许可证（README 只写「free to copy」），且含 tipster 与交易练习模板。
+- mattzimak/openbot-handbook：OpenBot 自托管平替的手册，不是 Grok Bot 玩法。
+- 自托管平替/网关（gosuda/dalbang、AllenMaxi/patchbay、MaxSikorski/maxbot、csmar432/grokbot2api）、交易（EdwardCKM/grok-night-desk、specialk1974/grokbot-terminal）、厂商插件/MCP（inthhq/inth-plugin、tkfka1/hkaimcp、jaselton/grok-plugins、intuico/calorie-cub-mcp）、Bot 做出来的产品与作品集（anurag-gr/grok-builds、dmh333/test-sites、Godot 游戏、HA 家居配置、RPG 引擎）、特定产品测试笔记（mitchellgunnett/ludus-grokbot-kb）、销售跟进四工具指南（aryanhanda2017-netizen/ai-sales-system-guide，无许可证）、个人 bot 地图（dazzer2712-sys/bot-map）：不收。
+- X：本窗带 GitHub 链接的 Grok Bot 帖多为交易台收益帖（roan-maverick/grok-bot-trader）、repo 清单帖和 Bot 做出来的产品展示；玩法类长文（@0xkvro 12-bot 设置、@CodyLibolt 用量复盘提示词等）归 X 大 V 文章雷达，本雷达不收。
