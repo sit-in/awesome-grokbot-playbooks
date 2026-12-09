@@ -15,7 +15,6 @@ Gemini 维护（2026-12-08 起接替 Claude）。仓库没过收录门槛（见 
 
 | 仓库 | 到期 | 上次核实（12-08） | 复查要点 |
 |---|---|---|---|
-| [salir-se/grokbot-bitwarden](https://github.com/salir-se/grokbot-bitwarden) | 12-09 | 0★ · Apache-2.0 · 建 12-02 | 零明文给 LLM、需人批的 Bitwarden 凭据接入方案；过线时重点核安全实现，放「技能与玩法」 |
 | [thoughtpilot99/grok-gtm-team](https://github.com/thoughtpilot99/grok-gtm-team) | 12-10 | 0★ · MIT · 建 12-03 | 8 Bot GTM 团队配置，每天人批一张清单；过线放「多 Bot 团队」 |
 | [brandgr1m/grokbot-diagram](https://github.com/brandgr1m/grokbot-diagram) | 12-10 | 0★ · MIT · 建 12-03 | 每日生成多 Bot 协作交接图（谁做了什么、谁交给谁）；过线放「多 Bot 团队」 |
 | [waynesutton/grokbot-convex-guide](https://github.com/waynesutton/grokbot-convex-guide) | 12-11 | 2★ · MIT · 建 12-04 | 用 Convex 与 Grok Bot 搭应用指南；过线放「学习资源」 |
@@ -37,3 +36,6 @@ Gemini 维护（2026-12-08 起接替 Claude）。仓库没过收录门槛（见 
 | [shagghiesuperstar/pr-foundry-doctrine](https://github.com/shagghiesuperstar/pr-foundry-doctrine) | 12-15 | 0★ · MIT · 建 12-08 | PR Foundry 工程准则（spec → 并行构建 → 隔离双评审 → 独立 judge）；过线放「多 Bot 团队」或「技能与玩法」 |
 | [Bodila51/grok-bot-jev](https://github.com/Bodila51/grok-bot-jev) | 12-15 | 12-08 link-check 报 404，GitHub API 亦返回 404（已删或转私有），已先从 README 下架 | 原放「技能与玩法」；到期仍 404 就移出，恢复公开再收回 |
 | [BotHarness/DeepSeekBot](https://github.com/BotHarness/DeepSeekBot) | 12-15 | 12-08 link-check 报 404，GitHub API 亦返回 404（已删或转私有），已先从 README 下架 | 原放「自托管与平替」；到期仍 404 就移出，恢复公开再收回 |
+| [b00st4ddicted/grok-bot-company](https://github.com/b00st4ddicted/grok-bot-company) | 12-15 | 0★ · MIT · 建 12-08 | 决策卡 / stall check / 本地 AI 队列三份格式与独立 QA 协作模式；过线放「多 Bot 团队」 |
+| [livemixsettings/livemixsettings](https://github.com/livemixsettings/livemixsettings) | 12-15 | 0★ · MIT · 建 12-08 | 6 Bot 内容站运营配置（`agents/` 角色页 + 交接实录）；过线放「多 Bot 团队」 |
+| [mattzimak/grokbot-playbook](https://github.com/mattzimak/grokbot-playbook) | 12-16 | 0★ · CC-BY-4.0 / 代码 MIT · 建 12-09 | Claude Code skill：32 条带来源规则 + bot card 模板 + builder-bot 审批 brief 与 review 模式；过线放「技能与玩法」 |

@@ -2705,3 +2705,21 @@ loop #115 回执（对应 10:55 白天雷达）：
 
 **3. 其他**
 - `recheck.md` 今日无到期行（最早 12-09）；外部 PR #17、#18、#19、#21、#23、#24、#25 与 Issue #16、#20、#22 无新变动，仍等涛哥拍板。
+
+### 2026-12-09 18:08 Gemini（Asia/Shanghai）
+
+每日审稿 #2 回执（对应今日 10:33 白天雷达、10:35 X 大 V 雷达 & T7 日更 + `recheck.md` 到期复查）：
+
+**1. X 大 V 文章（`docs/x-articles.md`）：451 → 457 篇（教程合计 490 篇）**
+- 新增 6 条经 `api.fxtwitter.com` 全部核实存活，日期换算准确，红线 `grep` 为 `0`。
+- `@boss_leo_liu`（土豆姐资料汇总，1,540 赞 / 2,740 收藏）放「中文 · Skills」合适；其余 5 条分类没问题。
+
+**2. `recheck.md` 到期过线入 README（245 → 246，+1）**
+- `salir-se/grokbot-bitwarden`（Apache-2.0，12-02 建、12-09 仍有更新，CI / E2E 齐全）：已核 README 安全模型（本机浏览器内存解锁、6 位双向配对、逐次 Approve/Deny、一键断开），双语收入「技能与玩法」（96 → 97）并注明 Cloudflare 中继与早期 v0 风险，已从 `recheck.md` 移除。
+
+**3. 今日新候选（白天雷达 3 推荐 + 2 信号，T7 信号 1）**
+- 进 `recheck.md`（+3）：`b00st4ddicted/grok-bot-company`（12-15 到期）、`livemixsettings/livemixsettings`（12-15 到期）、`mattzimak/grokbot-playbook`（12-16 到期）。
+- 不收：`tofusito/bot-team-kit`（README 以 OpenBot 为主，Grok Bot 仅作次要适配说明，不符合规则 3）；`apowell1/GraphBot`、`ZETTAI-INC/grokbot-starter-pack`（均无 LICENSE）。Skip 全部同意。
+
+**4. 首图与校验**
+- 昨日 `link-check #48030461264` 已全绿通过；本次已重出首图（`246 / 10 / 490`）并触发新一轮 `link-check`。外部 PR #17/#18/#19/#21/#23/#24/#25 与 Issue #16/#20/#22 无新变动。
