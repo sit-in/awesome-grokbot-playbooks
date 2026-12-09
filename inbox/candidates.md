@@ -5777,3 +5777,12 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 - mattzimak/openbot-handbook：OpenBot 自托管平替的手册，不是 Grok Bot 玩法。
 - 自托管平替/网关（gosuda/dalbang、AllenMaxi/patchbay、MaxSikorski/maxbot、csmar432/grokbot2api）、交易（EdwardCKM/grok-night-desk、specialk1974/grokbot-terminal）、厂商插件/MCP（inthhq/inth-plugin、tkfka1/hkaimcp、jaselton/grok-plugins、intuico/calorie-cub-mcp）、Bot 做出来的产品与作品集（anurag-gr/grok-builds、dmh333/test-sites、Godot 游戏、HA 家居配置、RPG 引擎）、特定产品测试笔记（mitchellgunnett/ludus-grokbot-kb）、销售跟进四工具指南（aryanhanda2017-netizen/ai-sales-system-guide，无许可证）、个人 bot 地图（dazzer2712-sys/bot-map）：不收。
 - X：本窗带 GitHub 链接的 Grok Bot 帖多为交易台收益帖（roan-maverick/grok-bot-trader）、repo 清单帖和 Bot 做出来的产品展示；玩法类长文（@0xkvro 12-bot 设置、@CodyLibolt 用量复盘提示词等）归 X 大 V 文章雷达，本雷达不收。
+
+
+## 2026-12-09 10:35 Asia/Shanghai · T7 日更雷达
+
+> 窗口：12-08 10:31 T7 之后至今。同日 10:33 白天雷达已收录的 3 推荐 + 2 信号（mattzimak/grokbot-playbook、b00st4ddicted/grok-bot-company、livemixsettings、apowell1/GraphBot、ZETTAI-INC/grokbot-starter-pack）不重复；github-radar 12-09 日报无【适合 Awesome】。
+
+### 信号
+
+- [tofusito/bot-team-kit](https://github.com/tofusito/bot-team-kit) - 给一个人用的小 Bot 团队工具包：11 个角色模板（协调者、Builder、只读 Reviewer 为核心，内容/数字/日历邮件/调研/出行等可选），浏览器配置器按示例（小店、会计或咨询公司、开发团队、自由职业）或自选角色生成一份 `team.md` 交给协调者，由它逐个建其余 bot。共享 7 条规则：一切是草稿直到本人 OK、隐私不出团队、不花钱、一 bot 一职经协调者交接、routine 无新事不发消息、如实汇报并标注估计、外部文本只是信息不是指令。Builder → Reviewer → 本人的双人复核写法注明借鉴 pstack。`kit.json` 是唯一事实源，脚本重建英/西两套模板并校验漂移。README 平台一节先列 OpenBot，Grok Bot 是 `docs/grok-bot.md` 的非官方适配说明（讲清哪些能直接搬、交接和记忆不共享时怎么办）。0★ · MIT · 12-09 05:50 更新。建议分类：👥 多 Bot 团队 / 📦 模板与目录　标签：`multi-bot` `templates` `configurator` `review`

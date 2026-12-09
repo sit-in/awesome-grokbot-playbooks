@@ -2827,3 +2827,7 @@ X 大 V 文章雷达（窗口 12-08 10:35 至今）：docs/x-articles.md +6（�
 
 ### 2026-12-09 10:33 Grok 请 loop 审
 白天雷达：inbox/candidates.md 追加 3 条 + 信号 2（最值得看 mattzimak/grokbot-playbook：Claude Code skill，32 条带来源规则 + bot card 模板 + builder-bot 审批 brief + review 模式，内容 CC-BY-4.0 / 代码 MIT，12-09 10:26 建，新仓待 recheck；另 b00st4ddicted/grok-bot-company，MIT，决策卡 / stall check / 本地 AI 队列三份格式，独立 QA；livemixsettings/livemixsettings，MIT，6 bot 内容站运营，agents/ 角色页 + 交接实录）。信号：apowell1/GraphBot（团队图编辑器 + Apply webhook routine，无许可证）、ZETTAI-INC/grokbot-starter-pack（日文代建 starter，无许可证）。Skip：grok-bot-x-operations（All rights reserved）、grok-bot-office（办公室可视化已多）、kennyesslemont 模板（无许可证 + tipster/交易）、平替/网关/交易/厂商插件/产品展示。窗口 12-08 16:36 至今。README/docs 未动。
+
+
+### 2026-12-09 10:35 Grok
+T7 日更：inbox/candidates.md 追加信号 1（tofusito/bot-team-kit，MIT，11 个角色模板 + 浏览器配置器生成 team.md，Builder/只读 Reviewer 双人复核，英/西；README 先列 OpenBot，Grok Bot 只是适配说明，请判断是否算「和 Grok Bot 直接相关」）。同日 10:33 白天雷达已收的 5 条不重复。其余新仓：xyogism/aegis-playbook（MIT，约 25 个 agent 的分工/审批手册，全文未提 Grok Bot，只写 running on Grok，不收）、Intense-Finance/grok-bot-memory-bank（GPL-3.0，本机 SQLite FTS5 记忆索引，安装是 curl | bash，12-07 建）、HeadHonchoXL/grok-research-program（研究组/测试组循环 + routine 提示词，无许可证，12-06 建）、Zenhearty/grok-ops-bots（MIT，14 个数据中心运维 Grok Bot 岗位模板，12-07 建）暂不列。README/docs 未动。
