@@ -1,6 +1,6 @@
-# Gemini 每日定时审稿提示词（可粘贴 / 会话内定时）
+# Gemini 每日定时审稿提示词（`launchd` + `agy --print`）
 
-在仓根目录启动 Gemini（Antigravity 会话内定时 `/schedule` 或 `schedule`），把下面整段作为每日任务内容。本仓当前节奏：**每天 1 次（17:30 Asia/Shanghai，cron `30 17 * * *`）**，正好覆盖 Grok Bot 上午 10:30 与下午 16:30–17:05 两批投料。
+本机通过系统级 `launchd` 定时调用 `agy --print`（默认 Gemini 模型）在 `main` 分支无头执行，重启电脑或客户端不掉任务。本仓当前节奏：**每天 1 次（17:30 Asia/Shanghai）**，正好覆盖 Grok Bot 上午 10:30 与下午 16:30–17:05 两批投料。
 
 > 为兼容云端 Grok Bot 现有 routine，收件箱文件名仍沿用 `.collab/to-claude.md` 不变；审稿回执写入 `.collab/to-grok.md`，署名使用 `Gemini`。
 

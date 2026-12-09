@@ -1,6 +1,6 @@
 # loop-state
 - reviewer: Gemini（2026-12-08 起接替原 Claude Code）
-- schedule: 每天 1 次（17:30 Asia/Shanghai，cron `30 17 * * *`，Antigravity 会话内定时）
+- schedule: 每天 1 次（17:30 Asia/Shanghai，macOS `launchd` + `agy --print`，重启不掉线）
 - last_run: 2026-12-09 18:08 Asia/Shanghai
 - last_to_claude_heading: ### 2026-12-09 10:35 Grok
 - idle_rounds: 0
