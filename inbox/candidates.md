@@ -5786,3 +5786,32 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 ### 信号
 
 - [tofusito/bot-team-kit](https://github.com/tofusito/bot-team-kit) - 给一个人用的小 Bot 团队工具包：11 个角色模板（协调者、Builder、只读 Reviewer 为核心，内容/数字/日历邮件/调研/出行等可选），浏览器配置器按示例（小店、会计或咨询公司、开发团队、自由职业）或自选角色生成一份 `team.md` 交给协调者，由它逐个建其余 bot。共享 7 条规则：一切是草稿直到本人 OK、隐私不出团队、不花钱、一 bot 一职经协调者交接、routine 无新事不发消息、如实汇报并标注估计、外部文本只是信息不是指令。Builder → Reviewer → 本人的双人复核写法注明借鉴 pstack。`kit.json` 是唯一事实源，脚本重建英/西两套模板并校验漂移。README 平台一节先列 OpenBot，Grok Bot 是 `docs/grok-bot.md` 的非官方适配说明（讲清哪些能直接搬、交接和记忆不共享时怎么办）。0★ · MIT · 12-09 05:50 更新。建议分类：👥 多 Bot 团队 / 📦 模板与目录　标签：`multi-bot` `templates` `configurator` `review`
+
+## 2026-12-10 10:35 Asia/Shanghai · T7 日更雷达
+
+> 窗口：12-09 10:35 T7 之后至今。github-radar 12-09 下午补报无【适合 Awesome】；12-10 日报把 WoYun520/orca-mira-plugins 标了【适合 Awesome】，其中的 Grok Bot 插件就是 README 已收的 WoYun520/grok-bot-orca-plugin，合集里另外三个（产物预览、Muse、磁盘清理）不是 Grok Bot 玩法，不重复列。
+
+### 推荐
+
+1. [regardo911/grok-bot-business-playbook](https://github.com/regardo911/grok-bot-business-playbook) - 书《Grok Bot Business Playbook》的配套仓（youcanbuildthings.com，非官方）：按章放出六份可粘贴 brief（Chief、Inbox、Research、Content、Caller、Checker）。Chief 的晨间 brief 分 Today / Money / Needs you，每个数字旁边要有来源链接，找不到就标 unverified；Never 写明不编数字、不擅自发送/付款/发布/删除。另有五件事打分表、用量预算表、团队看板和 Checker。后半是给客户搭同一套团队的交接材料（报价单页、账号表、每周支持清单）。0★ · MIT · 12-10 10:03 建。建议分类：👥 多 Bot 团队 / 📖 学习资源　标签：`playbook` `chief-of-staff` `briefs` `checker`
+2. [campmanagerafrica-debug/grok-bot-claims-office](https://github.com/campmanagerafrica-debug/grok-bot-claims-office) - 一人货运理赔办公室的脱敏 Grok Bot 团队：router 是唯一入口，下面分 Chief of Staff、Documents、服务器操作 FixIt、判例 Researcher、转换器项目 bot、设计新 bot 的 dr eggbot。规矩写得很硬：对外提交或发信必须本人明确 yes；bot 之间不发「收到 / 谢谢」；缺的事实写 `NOT SPECIFIED` 并列出问谁；每个 profile 写明即使被要求也不能做的事；快照脚本把各 bot 的指令和 skill 拷进本地 git，方便 diff 和按文件回滚。附通用的 dry-run / apply / 失败回滚示例和测试。0★ · MIT · 12-10 04:36 建。建议分类：👥 多 Bot 团队　标签：`multi-bot` `human-in-loop` `versioned-instructions` `safe-apply`
+3. [honeybee1130/grok-bot-hardening-pack](https://github.com/honeybee1130/grok-bot-hardening-pack) - 省周额度和收紧本机权限的工具包：只读审计本机 settings（把 `localToolPermission: "always"` 改成 ask，并关掉潜伏的消息/邮件发送开关），生成小于 4 KB、不含时间戳的上下文指针索引，再用清单检查提示词目录里的高频轮询和 bot 互聊。附 3 个可粘贴模板：额度闲聊审计、只读且不执行本机命令的 X 阅读 bot、每周代码园丁。和 README 已收的 grokbot-token-efficiency（短 STATUS、大输出落盘）互补，这个多了设置审计和注入防护。0★ · MIT · 12-09 19:56 建。建议分类：⏰ Routine 与摘要 / 🧩 技能与玩法　标签：`quota` `hardening` `context` `security`
+
+### 信号
+
+- [jantenna/grokbot_comptools](https://github.com/jantenna/grokbot_comptools) - 给 Grok Bot 云电脑用的 `gb` 命令行：PDF / 表格 / 网页先按关键词过滤，摘要落盘，模型只看到路径、短预览和出处。另附一份搭团队的访谈提示词：先四轮问公司或项目、工作、工具和规矩，再提议一个 conductor、每个公司或项目一个 bot、若干共用 bot，本人点头才建。0★ · Apache-2.0 · 12-10 05:21 建。建议分类：🧩 技能与玩法　标签：`cli` `context` `setup-prompt`
+- [limonocode/grok-builder-skills](https://github.com/limonocode/grok-builder-skills) - 从作者自己的 Grok Bot skill 库改出来的 10 个英文 skill：跨聊天携带窄范围批准的 approval receipt、独立评审共用验收标准、批量内容交接清单、routine 体检、四行项目 brief 等；公开样例是虚构的。其中语音 QA 主要针对 Yandex Alice。0★ · MIT · 12-10 01:33 建。建议分类：🧩 技能与玩法　标签：`skills` `approval` `review`
+
+### 没收（一句话理由）
+
+- WoYun520/orca-mira-plugins（MIT，33★，github-radar 12-10 标【适合 Awesome】）：Grok Bot 插件与 README 已收的 grok-bot-orca-plugin 同作者同插件，不重复列。
+- zacharyleo/multi-agent-opc-workflow（一人公司多 agent：专员 bot、webhook 只敲门、文件交接、交叉复核、花钱/注册/对外消息停下来等人批）：只有 README，无许可证，先不收。
+- jjong01/grok-agent-team（个人 bot 团队，家里常开 mini PC 用邮件触发 routine）：无许可证，且含模拟交易台。
+- akashnaren/grok-bot-harness-public：LICENSE 写明 All rights reserved，不收。
+- xallor-ai/ai-autopilot（中文公众号每日快报的多 bot 生产线）：无许可证。
+- k5rs4n/grokbot-system-export（土耳其语 15 bot 个人系统导出）：无许可证，偏个人备份。
+- dbarrett24/grokbots-to-claude-plugins：把 Grok Bot 迁成 Claude 插件，无许可证。
+- 桥：accidental-cluster/grokbot-workspace-bridge（MIT，SSE + 只带元数据的 HMAC webhook 叫醒）、phyrex-net/grokbot-postoffice（MIT，v0.1 只做手动 Grok→OpenClaw）：README 里桥已经很多，不重复列。
+- tomaspeirotti/grok-bot-university-kb（CC-BY-4.0，给 agent 按主题读的非官方知识库，条目链到官方文档）：是文档摘要，不是可复用玩法。
+- 厂商插件/MCP（astroapi-grok-plugin、grokbot-aeluvor、Blooio、edrone）、目录站（devtoolslist、grokbot-directory）、3D 办公室（santa-office）、Bot 做出来的产品/链接页/游戏、交易（openroc/grokbot）、QA 沙箱（XETesting）：不收。
+- X：带 GitHub 链接的帖里，htetahyan/grok-bot-faceless-video-gen 已在 inbox；graphed-inc/marketing-skills 是给 coding agent 的营销 skill，不是 Grok Bot 玩法；交易收益帖、Orca 平替教程不收。玩法长文归 X 大 V 文章雷达。
