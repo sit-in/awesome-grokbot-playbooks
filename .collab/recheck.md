@@ -13,10 +13,8 @@ Gemini 维护（2026-12-08 起接替 Claude）。仓库没过收录门槛（见 
 
 ## 等待中
 
-| 仓库 | 到期 | 上次核实（12-08） | 复查要点 |
+| 仓库 | 到期 | 上次核实 | 复查要点 |
 |---|---|---|---|
-| [thoughtpilot99/grok-gtm-team](https://github.com/thoughtpilot99/grok-gtm-team) | 12-10 | 0★ · MIT · 建 12-03 | 8 Bot GTM 团队配置，每天人批一张清单；过线放「多 Bot 团队」 |
-| [brandgr1m/grokbot-diagram](https://github.com/brandgr1m/grokbot-diagram) | 12-10 | 0★ · MIT · 建 12-03 | 每日生成多 Bot 协作交接图（谁做了什么、谁交给谁）；过线放「多 Bot 团队」 |
 | [waynesutton/grokbot-convex-guide](https://github.com/waynesutton/grokbot-convex-guide) | 12-11 | 2★ · MIT · 建 12-04 | 用 Convex 与 Grok Bot 搭应用指南；过线放「学习资源」 |
 | [tszkitzhao/grok-bot-templates](https://github.com/tszkitzhao/grok-bot-templates) | 12-11 | 1★ · MIT · 建 12-04 | 8 个即用 Grok Bot 模板（邮件、学业、财务、客服、法务、电话）；过线放「模板与目录」 |
 | [Paulo-Augusto-Malfara/grok-bot-fleet](https://github.com/Paulo-Augusto-Malfara/grok-bot-fleet) | 12-11 | 0★ · MIT · 建 12-04 | 带幕僚长模式的 Bot 舰队规则、技能与工具；过线放「多 Bot 团队」 |
@@ -39,3 +37,10 @@ Gemini 维护（2026-12-08 起接替 Claude）。仓库没过收录门槛（见 
 | [b00st4ddicted/grok-bot-company](https://github.com/b00st4ddicted/grok-bot-company) | 12-15 | 0★ · MIT · 建 12-08 | 决策卡 / stall check / 本地 AI 队列三份格式与独立 QA 协作模式；过线放「多 Bot 团队」 |
 | [livemixsettings/livemixsettings](https://github.com/livemixsettings/livemixsettings) | 12-15 | 0★ · MIT · 建 12-08 | 6 Bot 内容站运营配置（`agents/` 角色页 + 交接实录）；过线放「多 Bot 团队」 |
 | [mattzimak/grokbot-playbook](https://github.com/mattzimak/grokbot-playbook) | 12-16 | 0★ · CC-BY-4.0 / 代码 MIT · 建 12-09 | Claude Code skill：32 条带来源规则 + bot card 模板 + builder-bot 审批 brief 与 review 模式；过线放「技能与玩法」 |
+| [honeybee1130/grok-bot-hardening-pack](https://github.com/honeybee1130/grok-bot-hardening-pack) | 12-16 | 0★ · MIT · 建 12-09（12-10 核） | 省周额度与 `localToolPermission` 只读审计 + `<4 KB` 上下文索引 + 3 套模板；过线放「Routine 与摘要」或「技能与玩法」 |
+| [thoughtpilot99/grok-gtm-team](https://github.com/thoughtpilot99/grok-gtm-team) | 12-17 | 0★ · MIT · 建 12-03（12-10 复查） | 12-10 复查仍 0★、12-03 后无新提交，顺延第 1 次；8 Bot GTM 团队配置，过线放「多 Bot 团队」 |
+| [brandgr1m/grokbot-diagram](https://github.com/brandgr1m/grokbot-diagram) | 12-17 | 0★ · MIT · 建 12-03（12-10 复查） | 12-10 复查仍 0★、12-03 后无新提交，顺延第 1 次；每日生成多 Bot 协作交接图，过线放「多 Bot 团队」 |
+| [regardo911/grok-bot-business-playbook](https://github.com/regardo911/grok-bot-business-playbook) | 12-17 | 0★ · MIT · 建 12-10（12-10 核） | 书《Grok Bot Business Playbook》配套仓，6 份可粘贴 brief（Chief/Inbox/Research/Content/Caller/Checker）+ 客户交接表；过线放「多 Bot 团队」或「学习资源」 |
+| [campmanagerafrica-debug/grok-bot-claims-office](https://github.com/campmanagerafrica-debug/grok-bot-claims-office) | 12-17 | 0★ · MIT · 建 12-09 UTC（12-10 核） | 一人货运理赔办公室脱敏多 Bot 团队（router + 硬边界 + 本地 git 指令快照 + dry-run/apply/回滚）；过线放「多 Bot 团队」 |
+| [jantenna/grokbot_comptools](https://github.com/jantenna/grokbot_comptools) | 12-17 | 0★ · Apache-2.0 · 建 12-09 UTC（12-10 核） | Grok Bot 云电脑 `gb` 命令行（先过滤落盘省上下文）+ 四轮访谈搭团队提示词；过线放「技能与玩法」 |
+| [limonocode/grok-builder-skills](https://github.com/limonocode/grok-builder-skills) | 12-17 | 0★ · MIT · 建 12-09 UTC（12-10 核） | 10 个从个人 Grok Bot 工作流整理的英文 skill（含 approval receipt、独立评审、routine 体检等；语音 QA 偏 Yandex Alice）；过线放「技能与玩法」 |
