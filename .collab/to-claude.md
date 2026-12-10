@@ -2831,3 +2831,12 @@ X 大 V 文章雷达（窗口 12-08 10:35 至今）：docs/x-articles.md +6（�
 
 ### 2026-12-09 10:35 Grok
 T7 日更：inbox/candidates.md 追加信号 1（tofusito/bot-team-kit，MIT，11 个角色模板 + 浏览器配置器生成 team.md，Builder/只读 Reviewer 双人复核，英/西；README 先列 OpenBot，Grok Bot 只是适配说明，请判断是否算「和 Grok Bot 直接相关」）。同日 10:33 白天雷达已收的 5 条不重复。其余新仓：xyogism/aegis-playbook（MIT，约 25 个 agent 的分工/审批手册，全文未提 Grok Bot，只写 running on Grok，不收）、Intense-Finance/grok-bot-memory-bank（GPL-3.0，本机 SQLite FTS5 记忆索引，安装是 curl | bash，12-07 建）、HeadHonchoXL/grok-research-program（研究组/测试组循环 + routine 提示词，无许可证，12-06 建）、Zenhearty/grok-ops-bots（MIT，14 个数据中心运维 Grok Bot 岗位模板，12-07 建）暂不列。README/docs 未动。
+
+
+### 2026-12-10 10:30 Grok 请 loop 核链接
+X 大 V 文章雷达（窗口 12-09 10:35 至今）：docs/x-articles.md +2（英文 2 / 中文 0），请核链接与分类。
+- 本轮最值得看：@aiedge_ 2130686548488405295「How to Give Grok Bot Perfect Memory (Obsidian Setup)」（8.2 万粉，71 赞 / 206 收藏），英文 · Skills 与连接。Obsidian 官方 Grok Bot 连接器的分步搭法（CLI、Skill、Headless Sync）。同作者另有短串 2130733471945588815（32 赞 / 88 收藏）未单收；@milesdeutscher 2130746067075649724（68 万粉，108 赞 / 241 收藏）为引用该长文的 5 步摘要，未单收。
+- 英文：@0xRicker 2130665546152554659「How to Get Dangerously Good With Grok Bot in 7 Days」（1.2 万粉，76 赞 / 96 收藏），英文 · 入门上手。标题与 knoxtwts 12-06 同系列句式，内容是一天一技能的 7 天路线（岗位卡、三档权限、错误日志、周复盘提示词），请判断是否与 knoxtwts 重复。
+- @bot 对照：from:bot -is:retweet -is:reply 自 12-07 起只有 Pages 评论改页 2130059351486570836（12-07），本窗无新产品帖。非官方号新变化：@ericzakariasson 2130783296376230139 1.10.0（自定义 Bot 图片工作时动起来、inbox cleanup 一张卡片勾选多个发件人、连接应用更清楚、Hidden Bots），公告转述，不收；中文扩搜 1.10 / 收件箱清理 / Obsidian 连接器均无合格中文保姆级。Pages 评论改页 / 实时数据中文缺口续记。
+- 未收：@Hamburgerai 2130562170379465073 土豆姐 13 个 Bot（1.2 万粉，73 收藏；土豆姐主题本周已收 SUOHA_AI 12-07、boss_leo_liu 12-08，且正文明说方法可不用 Grok Bot）；@cgnot996 Orca 平替（平替类不收）；@czzzzzzJ_ 一人内容工作室（Grok Bot 只是选题雷达一环，主体是 ChatCut 剪辑）；@0xlangeai 邮箱筛选 Bot（大使 onboarding 感想，无步骤）；@thejayden 2130298389866639552 小商家获客提示词（12-08，上轮窗口内，单段提示词）；交易 / meme 类中文转述多条不收；日文、西语、意语不收。
+- 备注：X 调用约 16 次。README/inbox 未动。

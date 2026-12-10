@@ -281,6 +281,7 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [10 posts by Lauren Tan on prompting agents, in one list](https://x.com/0xCodez/status/2130044964402856097) — @0xCodez · 2026-12-07 · 把 @poteto 关于提示词的 10 条原帖按主题列成索引（敢提高目标、复述目标、AGENTS.md 变测试、实证验证、Bot 搭建指南等），每条附原链接，适合整份发给自己的 Bot。约 5.6 万粉 · 英文
 - [How to AI-fy your life with Grok Bot](https://x.com/aashatwt/status/2130344843503419413) — @aashatwt · 2026-12-09 · X 长文：从每周都在做的一件事开始（作者是把零散笔记写成 X 帖），给 Bot 笔记、几篇满意的旧帖和一条必须核实的规则，用旧帖整理出 voice.md，改过的地方存成修正下周再验；附 Grok Bot 能力清单。约 1.7 万粉、70 赞 / 53 收藏 · 英文
 - [How to Fix Your Entire Life in 1 Day with Grok Bot](https://x.com/0xcodard/status/2130292923791278131) — @0xcodard · 2026-12-08 · X 长文：借 Dan Koe 同名文章的思路，搭 5 个分工 Bot（晨间邮件、三餐与购物车、睡眠与训练、账单与电话、总管只在需要你点头时找你），文章可整篇贴给 Bot 照做。约 53 赞 / 210 收藏 · 英文
+- [How to Get Dangerously Good With Grok Bot in 7 Days (Full Guide)](https://x.com/0xRicker/status/2130665546152554659) — @0xRicker · 2026-12-09 · X 长文按天排 7 步：第一天只雇一只 Bot 干一件无聊的重复活并写五行岗位卡（含 never / ask me），第二天给工具划「直接做 / 先问我 / 绝不做」三档权限，之后依次讲主动开工、把每次纠正写成规则、按活分派模型、组团队和每周让总管 Bot 复盘；约 1.2 万粉、约 96 收藏 · 英文
 
 ### 多 Agent 作战室
 
@@ -424,6 +425,7 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [Doctor Visit Prep: turn your Apple Watch data into a 60-second report](https://x.com/BrianRoemmele/status/2129066043775803619) — @BrianRoemmele · 2026-12-05 · 只读接入 Apple Health（自选类别），回答几个就诊问题，生成医生 60 秒能看完的临床 PDF 和一页提问清单，按设备告警、超参考范围、偏离个人基线排序。约 104 赞 / 135 收藏 · 英文
 - [Grok Bot on iPhone can now connect to Apple Health](https://x.com/joehansen/status/2129291213425573924) — @joehansen · 2026-12-06 · 讲清入口和边界：更新 iOS 应用后在 Connect apps → iPhone → Health；只读、只读你允许的数据；需要时在对话里请求授权；Garmin / Oura / Withings 同步进健康的数据也能用。约 2.3 万粉 · 英文
 - [My X Bookmarks Were a Graveyard. So I Built a Bot to Bring Them Back.](https://x.com/shubhh_hum/status/2129966810967797780) — @shubhh_hum · 2026-12-07 · X 长文：在 X 上用 @bot 回复或引用想留的帖，Bot 定时去查这些标记，存进 Notion 收藏库并写明为什么好用和两三条行动点；讲清了 X 上 @ 不会直接唤醒 routine、用帖子 ID 去重、每周一列出七天没处理的条目。约 6.1k 粉 · 英文
+- [How to Give Grok Bot Perfect Memory (Obsidian Setup)](https://x.com/aiedge_/status/2130686548488405295) — @aiedge_ · 2026-12-09 · X 长文：用 Obsidian 官方 Grok Bot 连接器把笔记库接给 Bot，讲清开启命令行接口、让 Bot 读写测试笔记、把整理流程存成 Skill、在 X 帖下回复 @bot 把帖子存进研究库，以及用 Headless Sync 让云电脑在合上笔记本后继续更新 vault；约 8.2 万粉、约 206 收藏 · 英文
 
 ### 出海一人公司
 
