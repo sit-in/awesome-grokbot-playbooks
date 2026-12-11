@@ -25,7 +25,7 @@
 
 | | |
 |---:|---|
-| **246** | entries, each checked via the GitHub API or the live page: it exists, is still maintained and is actually about Grok Bot; license caveats are noted in the review |
+| **247** | entries, each checked via the GitHub API or the live page: it exists, is still maintained and is actually about Grok Bot; license caveats are noted in the review |
 | **10** | copy-paste recipes in one format: scenario → inputs → steps → prompt → output → pitfalls, all examples sanitized |
 | **3 levels** | of verification: ✅ run end-to-end · 🔍 docs and config reviewed · no mark = repo verified only. ✅ is only for things actually run |
 | **492** | curated community tutorials and X articles ([33 tutorials](docs/community-tutorials.md) + [459 articles from top X creators](docs/x-articles.md)) plus the maintainer's own series, each checked for liveness, author and date |
@@ -70,7 +70,7 @@ Full history: [README commits](https://github.com/sit-in/awesome-grokbot-playboo
 ## 📚 Contents
 
 - [Official & SDK](#-official--sdk) (6) - official docs, marketplace, SDKs and CLIs
-- [Templates & directories](#-templates--directories) (24) - template libraries, bot-share indexes and use-case sites; check here first
+- [Templates & directories](#-templates--directories) (25) - template libraries, bot-share indexes and use-case sites; check here first
 - [Skills & Playbooks](#-skills--playbooks) (97) - skills, MCP, single templates, copy-paste profiles
 - [Multi-bot teams](#-multi-bot-teams) (47) - war rooms, coordinators, multi-agent work
 - [Routines & Digests](#-routines--digests) (16) - scheduled radars, weekly reviews, usage control
@@ -106,6 +106,7 @@ Full history: [README commits](https://github.com/sit-in/awesome-grokbot-playboo
 - [Grok Bot Shelf](https://grokbotshelf.com) - A community Grok Bot template directory kept by Phillip Holland: 800+ share links from nearly 200 creators in categories like lifestyle, productivity, creator and business, each card with a one-line use, the creator and the source post; open one to add it to your Grok Bot. Submissions are PRs to `bots.json`, updated almost daily. Site source is on [GitHub](https://github.com/PhillipHolland/grokbotshelf) with no license file; we have not spot-checked entries. Tags: `directory` `templates` `discovery`
 - [GrokBotDev](https://github.com/ZeroPointRepo/GrokBotDev) - Source of grokbot.dev, a directory run by its own bots: Scouts watch X for real setups, a Curator decides what gets in, a Builder maintains the site, and every change lands as a PR. Plugins, use cases and combos each get a page, plus a JSON API, RSS and MCP so your bot can subscribe on a schedule. Close in spirit to this repo's "AI scouts, a human decides" setup. Code MIT, content CC BY 4.0. Tags: `directory` `agent-run` `mcp`
 - [GrokBot HQ](https://github.com/V-harshith/grokbothq) - Source of grokbothq.xyz: 4,200+ Grok bots by category, plus combos, guides and comparisons with Custom GPTs and others. The author says every listing is opened and tested by a human before publishing; we have not re-checked them. Code MIT, content CC BY 4.0. Tags: `directory` `combos` `guides`
+- [Grok Bot Plays](https://grokbotplays.com/) - Unofficial plays directory: about 700 Grok Bot setups from public posts, GitHub and docs, each linked to its original source; most include steps and some include prompts. Also has getting-started, template and use-case guides. The Chinese edition has 33 plays so far. Author-related. Tags: `directory` `use-cases` `templates`
 - [Grok Bot Hub](https://github.com/ddhjy/grok-bot-hub) - An unofficial Chinese-language Grok Bot directory, live at ddhjy.github.io/grok-bot-hub: tutorials, templates and tools by section, each with a one-line Chinese note. Entries live in the repo's `catalog.json`, new ones come in by PR, and a validation script runs before each commit. Close in scope to this repo, so the two are worth browsing side by side. Code MIT, catalog data CC0. Tags: `directory` `chinese` `catalog`
 - [grok-bot-templates](https://github.com/ChamathRosh/grok-bot-templates) - Six free templates for small businesses: quote follow-ups, missed-call replies, review replies, invoice reminders and a morning brief, plus a planner that asks five questions and picks your first bot. Drafts only: nothing is sent or paid for you, and missing details stay as `[FILL IN]` instead of being made up. Only the planner has a one-click install link so far; for the others, paste the instructions into an empty bot as its first message. The README links heavily to the author's site whatshouldmybotdo.com. MIT. Tags: `template` `small-business` `drafts-only`
 - [Lingverse](https://github.com/lingverse-ai/lingverse) - A Chinese series of Grok Bots: each one is a one-click-import bot with a single job. The first, Moling, writes long-form posts from work you actually did, then adapts them for each platform. Content CC BY 4.0, code MIT. Tags: `template` `writing` `chinese`
