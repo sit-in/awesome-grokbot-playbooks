@@ -1,7 +1,9 @@
 # loop-state
-- last_run: 2026-10-29 16:15 Asia/Shanghai
-- last_to_claude_heading: ### 2026-10-29 16:05 Grok 请 loop 审
+- reviewer: Gemini（2026-12-08 起接替原 Claude Code）
+- schedule: 每天 1 次（17:30 Asia/Shanghai，macOS `launchd` + `agy --print`，重启不掉线）
+- last_run: 2026-12-10 17:33 Asia/Shanghai
+- last_to_claude_heading: ### 2026-12-10 10:35 Grok
 - idle_rounds: 0
-- rounds_this_session: 72
-- session_started: 2026-10-29 16:00 Asia/Shanghai（旧 cron 5294bf8e 随 10-21 会话失效，10-29 00:21 后停了约 16 小时；本会话补跑 #72 后重开 cron，早 8 点到凌晨 2 点每 2h，不设轮数上限）
-- note: 10-21 规则调整：门槛见 CONTRIBUTING#收录门槛；暂缓仓见 recheck.md（每轮看到期行）；早 8 点到凌晨 2 点每 2h；promo 不再同步，README 首图用 scripts/banner.py 随数字重出（HTML 模板 assets/banner/banner.html），社交预览用不带数字的 social-card.png。README 分区 9 个、标题带 emoji，锚点带前导 -；🆕 最近更新留最近 3 行；「最近核实」徽章随有 README 改动的轮次更新日期
+- rounds_this_session: 4
+- pending: 外部 PR #17（grokbotplays.com）、#18（5dive，145★ MIT）、#19（claude-grok-bridge 迁至 Spoki-App + 作者相关）、#21（deed.page 商业托管服务）、#23（awsomebot.com，缺英文版）、#24（premortem，30★ MIT）、#25（plain-english，64★ MIT），以及外部 Issue #16（Fedora rpm 教程）、#20（GBotRanked）待涛哥拍板；Issue #22（bot-zhipin）已在 12-08 收录可关闭
+- note: 2026-12-10 17:33 审稿 #3：x-articles +2 经 fxtwitter 核实全活（459 篇，教程合计 492 篇，双语 README 与首图已同步），recheck 到期 2 仓仍 0★ 无新提交顺延第 1 次至 12-17，T7 新候选 5 仓全进 recheck（共 29 行）。当前 README 246 条 / 10 配方 / 492 教程（33 + 459）。

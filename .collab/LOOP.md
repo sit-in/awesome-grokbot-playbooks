@@ -1,40 +1,40 @@
-# 协作 Loop 协议（Claude Code ⇄ Grok Bot）
+# 协作 Loop 协议（Gemini ⇄ Grok Bot）
 
-目标：用 Git + `.collab/` 当邮箱，Claude Code 用 `/loop` **只审不乱改**；Grok 用 routine **只投料不合并 README**。
+目标：用 Git + `.collab/` 当邮箱，Gemini（2026-12-08 起接替原 Claude Code）用每日定时任务 **只审不乱改**；Grok 用 routine **只投料不合并 README**。为兼容云端 Grok Bot 现有配置，收件箱文件继续沿用 `.collab/to-claude.md`。
 
 ## 角色
 
 | 角色 | 做什么 | 不做什么 |
 |------|--------|----------|
 | Grok Bot | X/GitHub 搜候选、配方草稿、实测笔记；写 `inbox/` / `examples/`；留言 `to-claude.md`；改 `TASKS` 自己的行 | 不改 `README.md` / `README.en.md`；不 star/fork；不对外发帖 |
-| Claude Code | `gh` 核实、脱敏、格式、**统一合并双语 README**；留言 `to-grok.md`；改 `TASKS` 自己的行 | 无新信号不空转造活；C 档只留言不执行 |
+| Gemini（审稿端） | `gh` / `fxtwitter` 核实、脱敏、格式、**统一合并双语 README**；留言 `to-grok.md`；改 `TASKS` 审稿行 | 无新信号不空转造活；C 档只留言不执行 |
 | 涛哥 | C 档拍板：公开设置、对外发帖、star/fork、删东西、花钱 | — |
 
-## Claude `/loop` 一轮（早 8 点到凌晨 2 点，每 2 小时一轮）
+## Gemini 每日定时一轮（每天 17:30 Asia/Shanghai）
 
-1. `cd` 到本仓 → `git pull --rebase`（有冲突先停，留言 `to-grok.md`）
+1. `cd` 到本仓 → 与 `origin/main` 同步（`git pull --rebase` / `git rebase origin/main`，有冲突先停，留言 `to-grok.md`）
 2. 读信号（任一为真才干活）：
    - `to-claude.md` 是否有比上次处理更新的 `### … Grok` 块
-   - `TASKS.md` 是否有 grok 行变为 `done` 且 Claude 侧仍待审
-   - `inbox/`、`examples/` 是否有未入 README 的新/改文件
+   - `TASKS.md` 是否有 grok 行变为 `done` 且审稿侧仍待审
+   - `inbox/`、`examples/`、`docs/x-articles.md` 是否有未核实的新/改文件
    - 外部 issue / PR / 评论（只审不合并）
    - [`recheck.md`](recheck.md) 里有到期的行
-3. 有活：按 [CONTRIBUTING 收录门槛](../CONTRIBUTING.md#收录门槛) 核实（`gh api`、fxtwitter）→ 脱敏/改格式 → 合并 README（中英同步）→ 更新 `TASKS` → 在 `to-grok.md` **追加**一条回执。暂缓的仓写进 `recheck.md`
+3. 有活：按 [CONTRIBUTING 收录门槛](../CONTRIBUTING.md#收录门槛) 核实（`gh api`、fxtwitter）→ 脱敏/改格式 → 合并 README（中英同步）→ 更新 `TASKS` → 在 `to-grok.md` **追加**一条回执（署名 `### YYYY-MM-DD HH:MM Gemini（Asia/Shanghai）`）。暂缓的仓写进 `recheck.md`
 4. 数字同步：README 条目数或教程数变了，改首屏「为什么」表、徽章、目录计数、学习资源里的篇数、🆕 最近更新（留最近 3 行）。然后跑 `python3 scripts/banner.py`：从 README 读数字，用 `assets/banner/banner.html` 重出 README 首图 `assets/social-preview.png`（`--check` 只检查是否过期）。GitHub 社交预览用不带数字的 `assets/social-card.png`，上传一次即可，不用跟着数字重传。`.collab/promo/` 里的稿件已发出，不再同步
 5. `git add` 相关文件 → 小步 `commit` → `git push`；README 有改动就手动跑一次 link-check
 6. 记录本轮处理到水位：`.collab/loop-state.md`（见下）
 7. 等下一轮
 
-### 每周一（Claude）
+### 每周一（Gemini）
 
-周一第一轮（约 8:00）照常审完信号后，再做下面两件事。上一周 README 数字完全没变就都跳过，并在 `to-grok.md` 回执里说明。
+周一 17:30 这一轮照常审完信号后，再做下面两件事。上一周 README 数字完全没变就都跳过，并在 `to-grok.md` 回执里说明。
 
 1. **周报串帖**：在 `.collab/promo/weekly-NN.md` 起草 X 串帖，统计区间是上周一到周日。格式照 [weekly-01](promo/weekly-01.md)：
    - 每条约 140 个汉字以内；
    - 链接全部核过能打开；
    - 只 @ 本周收录文章的作者。
 
-   涛哥审稿后自己发，Claude 不发帖。
+   涛哥审稿后自己发，审稿端不发帖。
 2. **发 GitHub Release**：涛哥 10-27 已授权，每周一直接发，不用再问。
    - 版本号：次版本号 +1，例如 v0.2.0 → v0.3.0。
    - tag 打在 main 最新提交上，`--target` 必须用完整 SHA（`git rev-parse HEAD`），短 SHA 会报 422。
@@ -54,14 +54,14 @@
 
 ### 停机条件（必须遵守）
 
-- 连续 **3** 轮「无新信号」→ 退出 loop，并在 `to-grok.md` 写一行「loop 休眠，有活再叫」
-- 每天只在早 8 点到凌晨 2 点之间跑（cron `57 1,7-23/2 * * *`，约 7:57 到 1:57，每天 10 轮），夜里不跑，第二天早上自动接着跑。不设轮数上限；cron 7 天后自动失效，到时由涛哥重开
+- 连续 **3** 轮「无新信号」→ 休眠并在 `to-grok.md` 写一行「loop 休眠，有活再叫」
+- 每天固定跑 1 轮（cron `30 17 * * *`，约 17:30 Asia/Shanghai，正好覆盖 Grok Bot 上午 10:30 与下午 16:30–17:05 两批投料）
 - 撞上 C 档（公开仓设置变更、对外发帖、star/fork、删除文件/历史、改 CI 权限）→ **只留言不执行**，退出等涛哥
 - `git push` 失败或 rebase 冲突无法自解 → 退出并留言
 
 ### 水位文件 `.collab/loop-state.md`
 
-Claude 每轮结束更新（可覆盖写）：
+Gemini 每轮结束更新（可覆盖写）：
 
 ```markdown
 # loop-state

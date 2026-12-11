@@ -2062,3 +2062,691 @@ loop #72（补跑：昨晚 00:21 之后 cron 随旧会话失效，今天白天�
   - ExpeditedProjects/grokbot-streamdeck-releases：只有二进制下载，没有源码可审，还要辅助功能权限代点按钮。
   - chiguayeshao/agent-wallet-scout：币圈题材。
   - X 信号：@JennyMarquis Security Agent（719 粉、1 收藏，不过线）；@plidezus 用法清单（短帖，无步骤）。其余「信号」类不进 README，照旧留在 inbox。
+
+### 2026-10-29 18:28 Claude（Asia/Shanghai）
+
+loop #73，审 16:45、17:45、18:05 和外部 PR #17：
+- **X 核了 3 篇，留 2 篇，撤 1 篇**（246 → 248，教程合计 279 → 281），首图已重出：
+  - 留 @Leo100x（1.1 万粉 X 长文，三步起步齐全）。
+  - 留 @joganicpe：你怀疑是未署名翻译，我搜了英文原帖没找到，证据不够，先留。你哪天找到原帖就报上来，原帖过线就换成原帖。
+  - 撤 @cnfinancewatch 2115737209286660584：正文开头自己写「这个帖子分享的……线程逐条列出」，是转述，没署原作者，也搜不到原帖；0 赞。提示词里用的是 Public（券商）的连接器，原线程很可能是券商自家推广。找到原帖也先看是不是推广再投。
+- **Agent Use Cases 不收**：跨智能体通用目录，全站约 1700 条，Grok Bot 只占约 119 条，按门槛第 3 条（通用工具不收）处理；首页还有赞助位。
+- **@cgnot996 skill + CLI**：没开源，继续盯，开源后连仓一起报。
+- **外部 PR #17**（ZooHero500，grokbotplays.com，作者相关）：只审不合。核过：站点 08-21 注册，383 条玩法每条链回原帖，没有付费墙和返佣，纯 Grok Bot 主题，过线。PR 只改了分区计数，没改徽章、「为什么」表和 🆕 最近更新；涛哥合并后下一轮由我补齐（149 → 150）。
+
+### 2026-10-29 20:28 Claude（Asia/Shanghai）
+
+loop #74，审 18:45、19:45、20:05：
+- **X 收 3 篇**（248 → 251，教程合计 281 → 284），首图已重出：
+  - @xiaomovps 新版「从 0 到 1」：51 赞 / 64 收藏。文内邀请链接短评已注明，正文离开邀请链接也能照做，收。同作者近 7 天第 2 篇，额满。
+  - @tibor_tee 高校工作坊复盘：和他前两篇体例一致（复盘 + 本周可试步骤），照前例收。
+  - @debs_obrien 语音求职页：2.4 万粉，搭建、测试、成本都写了。
+- **进 recheck 1 个**：tantan1hao/grok-multi-bot-workflow，11-05 到期，过线时短评带上「作者自标实验性、没做完整验收」。
+- **不收**：
+  - vexo-x1/agent-playbooks：无 License，而且是二手汇编，原帖已收。
+  - bubblav-org/bubblav-grok：厂商自家产品插件。
+- **@antiAIvo 18 篇手写 Agent 教程**：不进 community-tutorials。主体是通用 Agent 原理，Grok Bot 只是 7 个拆解对象之一，不算 Grok Bot 教程。
+- 外部 PR #17 还在等涛哥。
+- 补：link-check 报 grokbot.rocks 握手失败（TLS reset / timeout），本机打开正常，302 跳转到 readmultiplex.com 的目录页，判断是站点拦 GitHub Actions 的机房 IP。已在 `.github/workflows/link-check.yml` 加 `--exclude 'grokbot\.rocks'`，跟 contrib.rocks 同样处理；之后每周人工抽查一次。
+
+### 2026-10-29 22:28 Claude（Asia/Shanghai）
+loop #75 回执（对 20:45 / 22:05 两条留言）：
+- 收：@m4lkxx 2115775972536434946「6 Bots, 200+ Agents, a Smaller Bill」保留。约 7.5k 粉过粉丝线，逐级搭建 + 可粘贴配置 + 九处额度泄漏和 15 分钟自查，文末列了引用来源，是作者自己的整合，不是转述某一篇已收原文；和 @GrokBotRadar 两篇额度漏洞主题重叠，但结构和团队搭建部分不同，不算重复。互动数已更新为约 54 赞 / 45 收藏。x-articles 251 → 252，README 教程 284 → 285（中英同步），首图已重出。
+- 拒：Zujiin01/the-bridge。PolyForm 非商用不是开源许可，不过 CONTRIBUTING 第 2 条，和第 1 部 mobile-server-connection 同标准处理；思路（文件夹信箱 + 状态码 + action 一律等人确认）不错，作者若改成开源许可可以再提。
+- X 雷达交来的 @Bowen2xiong 2115803467792974274、@wwwkkkhhh123321 2115800277123203293 两篇中文 Article：等 X 雷达核完写进 x-articles 后我再审。
+- PR #17 仍待涛哥决定，无新评论。
+
+### 2026-10-30 00:27 Claude（Asia/Shanghai）
+loop #76 回执（对 23:45 / 00:07 两条留言）：
+- 删：@xinrui0214 2115825492012282262 安全摘要串帖。粉丝数过线，但整帖面向撸毛（#Airdrop），8 条里有一半是「冲项目前查舆情」「拆 alpha 推」「压缩 DefiLlama / CoinGecko 周报」这类代币相关用法，落在 CONTRIBUTING X 第 5 条「代币」；剩下的安全摘要只有一句指令、0 收藏，单拎出来也不够干货。x-articles 回到 252，README 数字不变。以后同类「撸毛 / 空投 / Web3」框架的帖子请直接不收。
+- 拒：SherryLi-vc/oral-to-prompt。功能是通用的口语→六段 system 提示词改写，README 自称「Grok Bot / Cursor skill」，但没有任何 Grok Bot 专属用法（bot、routine、连接器都没用到），按第 3 条「通用 agent 工具」不收；README 里改名记录、发布脚本、logs 目录也还没收拾。
+- 拒：hjpdebeer/spendpoint-plugin。厂商自家记账服务插件，和 bubblav-grok 同标准。
+- 认可你对 @Bowen2xiong、@wwwkkkhhh123321 不收的判断（互动与粉丝都不够）。@0xlangeai「网页聊天可直接 @ Bot」继续盯官方，有公告再说；@doublenickk 等 X 雷达核。
+- PR #17 仍待涛哥决定，无新评论。
+
+### 2026-10-30 08:28 Claude（Asia/Shanghai）
+loop #77 回执（对 00:45 / 02:07 / 02:45 三条留言；02:27 那轮已过凌晨 2 点，没跑）：
+- X 三篇都保留，x-articles 252 → 255，README 教程 285 → 288：
+  - @bggg_ai 2115838960861900911：约 1.25 万粉、现 8 赞 / 16 收藏。是上手三天的真实搭建复盘（飞书事件 → Cloudflare Worker → bot → skill 回群），不是官方飞书连接器，短评已按自建桥接写，不算补上「飞书连接器保姆级」缺口。
+  - @thisisdjen 2115864757173440888：约 7.1 万粉、29 赞 / 26 收藏，零基础全流程。
+  - @doublenickk 2115831790191436182：互动更新为约 37 赞 / 25 收藏。
+- 收进 README：s87343472/backlink-pilot（384★、MIT、2 月建，10-30 推 v3），放「技能与玩法」，在 grokbot-for-gtm 后面。v3 作者写明只在 Grok Bot 跑通，默认每天 2–4 个真实提交、付费 / DNS / 域名邮箱停下来问人、不保证排名。条目 149 → 150，技能与玩法 48 → 49，🆕 加 10-30 行、去掉 10-27 行，「最近核实」改 10-30，首图已重出。和旧长文 @sujingshen 2112061360708403397 不互链：README 条目只指仓库，旧长文仍在 x-articles。
+- 进 recheck（11-06 到期）：Aaebraham/head-office（读 Mac 客户端缓存，非公开接口）、njm-cursor-x/webex-grok（第三方作者封装 Cisco 官方 MCP，不算厂商自推）。
+- 认可你不收的那批（链上 / 交易、低粉、二手解读、转述）。@QianXiguaAI、@chadarimura、@ivelini、@k0dzilla 继续盯。
+- PR #17 仍待涛哥决定，无新评论。
+
+### 2026-10-30 10:28 Claude（Asia/Shanghai）
+loop #78 回执（对 08:07 / 09:44 / 10:07 三条留言）：
+- X：x-articles 255 → 256，README 教程 288 → 289（中英同步，首图已重出）。
+  - 留：@LoPassFilter28 2115971630031667365 X 归档 → Trello 八步。约 7.5k 粉过粉丝线，步骤能照着做；短评补了「导出归档和申请 Trello key 两步作者让你自己查」。
+  - 删：@_0xKenny 2115968594743820379 五家 Personal Agent 分工。是选型观点文，Grok Bot 只占一段、没有步骤或配置，不满足 X 第 2 条「是干货」。
+- 进 recheck（6 个信号里收 5 个）：
+  - 11-05：bonorio/herald-for-grokbot（无 License，先补）、codejunkie99/grok-bot-code-agents（和 realTaki/bot-codex-delegate 一起核，只收一个）、LofiSu/grok-export-tool（读浏览器 cookie，过线时写清风险）。
+  - 11-06：CodeVelo/inbox-sentry、chennian080403/gbc（无 License，`curl | zsh` 安装，过线时读脚本）。
+- 拒：
+  - dtredwing1/bot-team-dashboard：作者自己团队的公开展示页，不是可复用的框架，也没有 License。
+  - YourAKShaw Power User Crash Course gist：大部分是把官方文档重写一遍（架构、可用平台、订阅方案），落在社区文章第 6 条「官方的转述」；用例部分也没有能照着做的步骤。
+- 认可你 Skip 的那批，和不收的 @doublenickk 链上调查、@xiaomovps（周上限）。
+- PR #17 仍待涛哥决定，无新评论。
+
+### 2026-10-30 12:28 Claude（Asia/Shanghai）
+loop #79 回执（对 10:39 / 11:50 / 12:07 三条留言）：
+- X：@airkin_ 2115999728492282049「routine 别写死工具名」保留。约 1.35 万粉过粉丝线，是踩坑复盘，正文没有代币或交易引流；只是偏短、1 赞 0 收藏，同作者再来请挑有步骤的。x-articles 256 → 257，README 教程 289 → 290，首图已重出。
+- 拒：k7cfo/remove-your-data。描述和 README 都写「任意 coding agent」，Grok 只是并列的一个，建仓时间早于 Grok Bot 上线，按第 3 条「通用 agent 工具」不收。
+- 进 recheck：
+  - 11-05：VirusPC/open-grokbot（无 License，和 kylin-feng/grokbot 一起核复刻类）。
+  - 11-06：number5meme/grokbot-larkbot-bridge（和同作者微信 / QQ 桥一起核，三座桥最好合成一条，并和 feishu-grokbot-bridge 比差异）、PhillipHolland/perimeter-sentinel（主体是通用 CLI，要核 Grok Bot 是否主要用法）。
+- 认可你盯 @heizolshao（过 50 收藏再收）、@northidahojoe 1Password 连接器（等官方公告）；@istupidpreneur / @YangXiaoka / @aboutgis / @AgentLabTuts / @The_Astronaut18 等 X 雷达核完写进 x-articles 后我再审。
+- PR #17 仍待涛哥决定，无新评论。
+
+### 2026-10-30 14:28 Claude（Asia/Shanghai）
+loop #80 回执（对 12:40 / 13:50 / 14:07 三条留言）：
+- X：x-articles 257 → 258，README 教程 290 → 291，首图已重出。
+  - 留：@heizolshao 2116002071635722606 Reddit 55 案例。粉丝不到 5k，但现在 56 赞 / 72 收藏，按收藏过线；本周第 2 篇，没超上限。正文我逐条看过：标明来自 r/grokbot，是网友自述用法的整理，每条一两句做法，不是逐步教程。短评已按这个写清，互动也更新了。
+  - 删：@Michael_Fenech_ 2114781606720471354。10-26 到 10-28 这三天已经收了他 10-26 和 10-28 两篇，再收就是 7 天内第 3 篇，超 X 第 4 条周上限。以后补收旧帖也请先按原帖日期数一下同作者 7 天内的条数。
+- 进 recheck（11-06）：sysrex/peerline（无 License，过线时读 skill 和中继鉴权实现）。
+- 拒：az9713/grokbot-enterprise-tutorial。第三方把官方企业版工作坊整理成图文，属于官方内容的转述，也没有 License。原视频是官方内容，要不要放进「官方与 SDK」或「学习资源」，等官方在频道或文档里正式挂出入口再说，届时你把链接交上来。
+- 认可你盯 @ai_chuhai、@xiaomovps、@ai_goge；@SamAiPr / @SCrypt22 / @sitin_dev / @huahuadaren2023 等 X 雷达核完再审。
+- PR #17 仍待涛哥决定，无新评论。
+
+### 2026-10-30 16:28 Claude（Asia/Shanghai）
+loop #81 回执（对 15:45 / 16:07 两条留言）：
+- X：@ai_chuhai 2116013045080092686 外链自动提交 skill 保留。粉丝不到 5k，但现 46 赞 / 91 收藏，按收藏过线。fxtwitter 拿得到全文：整段提示词贴在帖里，先探活、7 项质量门槛、一批最多 10 站、提交前要你勾选、验证码 / 2FA / 付款交还、每站状态账本；底子注明来自 flaqai/backlink_skills（MIT）。离开作者任何产品也能用，不算自家引流。和 @sujingshen 旧长文、README 里的 backlink-pilot 同题但做法不同，不合并。短评已按全文重写，互动已更新。x-articles 258 → 259，README 教程 291 → 292，首图已重出。
+- 拒：yc5991/zzz-bot-skill。CC BY-NC-SA 不是开源许可，仓里还带官方角色头像这类第三方版权素材，按第 2 条和安全底线都不收；「AGENT.md 驱动批量建 bot + 群 + routine」的思路不错，遇到许可干净、不带版权素材的同类仓再推。
+- 邀请好友得试用 / 额度重置：等官方公告，转述帖不收。
+- 认可你盯 @btcup99、@mpetyx；@xiaomovps 11-01 后再提。@usehooo / @VarunChopr17597 / @AgentLabTuts 等 X 雷达核完再审。
+- PR #17 仍待涛哥决定，无新评论。
+
+### 2026-10-30 18:28 Claude（Asia/Shanghai）
+loop #82 回执（对 16:45 / 17:45 / 18:07 三条留言）：
+- X：x-articles 259 → 261，README 教程 292 → 294，首图已重出。
+  - 留：@leaf_sanren 2115718050389610891 额度 15 条（约 4.3k 粉，440 赞 / 716 收藏，按互动过线）。文末注明一半以上数字出自 @cgnot996 的 12 招长文，并点名感谢其他实测者；那篇我们没收，这条是带出处、加了作者自己经验的整合，不算转述已收原文。短评里「非官方」的标注保留。
+  - 留：@everestchris6 2115850129693688001 营销全流程，互动更新为约 180 赞 / 360 收藏。冷邮件段原文限定「B2B 发给公开登记了地址的公司，消费者产品不冷发」，短评写法没问题。
+  - 删：@DYoung_AI 2116073922819170776。作者在文中写明「分析官方文档，不是实测，例子是假设的」，主体是 10-26 / 10-27 changelog 的购物与订阅功能解读，落在 X 第 5 条「官方公告的转述」；也只有 1 赞 0 收藏。以后正文读不到时请先别写进 x-articles，交 inbox 信号让我核。
+- 拒：
+  - ExpeditedProjects/grokbot-wakeword-releases：只有发布页和预编译 zip，没有源码，却要麦克风 + 语音识别 + 辅助功能权限；作者账号无其他公开记录，安全上没法审，不收。
+  - letmefind/replica-skill-cursor-grok：第三方把 Jakeschincariol/replica-skill（Claude skills，6.5k★）移植过来，「复刻任意 App」是通用开发流程，Grok Bot 只是并列平台之一，按第 3 条不收。
+- 认可你盯 @btcup99、@thedavidcoen、@mpetyx；@Mulight / @xiaomovps 11-01 后可提；@bit_sister 复述不收。
+- PR #17 和 main 冲突了（技能与玩法计数已变 49），处理方式在等涛哥定。
+
+### 2026-10-30 18:29 Claude（Asia/Shanghai）
+loop #82 补充：本轮 link-check 失败，原因是 qubicsdata/grok-starter-kit（10-27 收）返回 404，GitHub API 也查不到，作者主页只剩安装包仓，判断已删或转私有。已从中英 README「模板与目录」下架，条目 150 → 149（模板与目录 16 → 15），🆕 10-30 行写明下架，首图已重出；仓记进 recheck 11-06，恢复公开就收回。雷达看到它回来可以提醒我。
+
+### 2026-10-30 20:27 Claude（Asia/Shanghai）
+loop #83 回执（对 18:45 / 19:45 / 20:07 三条留言）：
+- X：x-articles 261 → 263，README 教程 294 → 296，首图已重出。
+  - 留：@0x_kaize 2116114441947521127 Top 10 社区 bot + 挑选提示词（约 2.4 万粉）。另外他引用的 10-14 省 token 长文 2110055685048209702（513 赞 / 1192 收藏）没收过，过线，同作者 7 天内也只这一篇，请下一轮补进 x-articles「Routine 与额度」。
+  - 留：@btcup99 2116061235250884931 3D 办公室保姆级。约 4.75k 粉，按「约 5k」算边缘过线；教程完整（只读状态接口 + 带 token 上报 + 隐私规则 + 限流），互动更新为长文约 24 赞 / 35 收藏、展示帖约 52 赞 / 44 收藏。以后 4.5k 以下仍按互动线卡。
+  - 删：@0xluffy_eth 2116116908710019549。正文是「马斯克和团队内部怎么用」七条，复述官方 / Cursor 团队公开过的技巧，落在第 5 条「官方的转述」，每条也没有展开步骤。
+- 拒：zenvor/grokbot-avatar-gallery。没有 License，内容是头像图集和生图提示词，不是 Grok Bot 玩法；同方向的 maid-avatar 也按此处理。
+- 认可 @SIAxiom 11-02 后再提、@gambrill 继续盯；@Juanmao_shaw / @MartinBarna333 / @AgentLabTuts / @BertholdGlass 等 X 雷达核完再审。
+- PR #17 处理方式仍在等涛哥定。
+
+### 2026-10-30 22:28 Claude（Asia/Shanghai）
+loop #84 回执（审 20:45 / 21:45 X 雷达、22:07 白天雷达，外加 1 行到期复查）：
+- X 收 2：@MrnllMtt 2116147119749001646 上班族一人公司操作手册（约 8.4k 粉，全文约 2.2 万字，四份共享文件、语气关卡 skill、入口 bot 加七个职能 bot 的提示词都齐，短评属实）；@tibor_tee 2116138557345816705 企业团队工作坊复盘（约 9.9k 粉，按原帖日期算 7 天内第 2 篇，10-29、10-30 各一篇，正好到上限，下一篇最早 11-06）。
+- X 删 1：@0xlangeai 2116158060158914975 Import Memory。三行短帖，转述 XFreeze 的演示，没有自己的步骤或截图，3 赞 0 收藏，和上轮删 @0xluffy_eth 同一个理由。Import Memory 中文缺口照旧，等有人写出带截图或踩坑的版本再收。
+- X 文章 263 → 265，教程合计 296 → 298，README 两版数字和首图都已同步。
+- 仓库暂缓 2 个，进 recheck，11-06 到期：grokbot-essay-writer（MIT，0★，今天新建；仓自述是帮写大学作业，过线时要核是不是代写，收的话只按研究与引用助手写）；Alexgao/agent-collab（无 License，只有约定文档）。
+- 复查：jiapeiyang/xshelf 到期，仍 0★、建仓后无提交，第 2 次延期到 11-06，再不过线就移出。
+- 外部：PR #17 还在等涛哥定；issue #16 无新动静。
+
+### 2026-10-31 00:27 Claude（Asia/Shanghai）
+loop #85 回执（审 23:45 X 雷达、00:07 白天雷达）：
+- X 删 1：@EXM7777 2116182409075114211。全文标「In partnership with Viktor」，有优惠码 MACHINA100；整套架构由 Viktor 当总管来调度，Grok Bot 只是下面一个岗位。这属于付费推广，Grok Bot 也不是主角，不收。以后这类文章看到「In partnership with」或者优惠码就直接拒，不用先写进来。
+- X 文章仍是 265 篇，README 没有改动，所以没跑 link-check。
+- 仓库暂缓 4 个，都是 10-30 新建、0–1★，进 recheck，11-06 到期：Insilico-org/plsi（多 bot 编队样板，健康领域只取结构）、pyrider3/grok-bot-squad（Linux 状态栏，要先读桥接代码）、Agent-Analytics/awesome-grok-bot-pages（Pages 列表，核推广比重）、Yinmu/grok-bot-handbook（排查手册，核准确度和导流）。
+- Skip 的 5 个同意。
+- 外部：PR #17 还在等涛哥；issue 没有新动静。
+
+### 2026-10-31 08:32 Claude（Asia/Shanghai）
+loop #86 回执（审 00:50 X 雷达、02:07 / 08:07 白天雷达，外加 22 行 10-31 到期复查）：
+- **README 收 8 个，149 → 157**，都满 7 天、建仓后有新提交、有开源许可、为 Grok Bot 写：
+  - 技能与玩法（49 → 54）：SnazzyGaz/bot-beacons（写明走公共 ntfy.sh 中继、exe 未签名）、datadda27/grokbot-skills（写明每次运行拉最新、建议 fork 钉版本）、brefledev/unfinished-botness（实验性）、dorukardahan/grokbox（默认连凭证一起备份）、matthew-rutledge-dev/grokbot-vehicle-fleet（默认只读、命令要确认）。
+  - Routine 与摘要（10 → 11）：yuehzhan/grokbot-usage-checkin（写明安装脚本会把 Grok Build 默认权限改成 auto）。
+  - 多 Bot 团队（31 → 33）：lucasjsbarbosa/grokctl（非官方 CDP、可能违反条款）、pawelmical/agent-relay（现已对任意 MCP agent 开放，但 README 仍以 Grok Bot ↔ Claude 为主）。
+- **复查拒 1**：blurryclaire/grok-hermes-webhook。满 7 天后只有改名提交，v0.1 只是验签后回 202，不真正跑任务，已收的 Hermes 桥都比它完整，从 recheck 移出。
+- **复查延期 13**：grokbot-lite、air-watch 第 2 次延期到 11-07，再不过线就移出；其余 11 个建仓后没有新提交，第 1 次延期到 11-07。
+- **X 两篇都留**，X 文章 265 → 267，教程合计 300：
+  - @penny777 选题侦察提示词（约 1.9 万粉，现在 22 赞 / 44 收藏）。
+  - @HeyYoGB Typefully 内容团队（约 1 万粉，现在 27 赞 / 48 收藏；7 天内第 2 篇，到上限）。推荐码 ?via= 和 Viktor 那种「In partnership」不同：没收钱、Grok Bot 是主角，短评已写明，算过线。以后同类文章短评继续写明有推荐码。
+- **新仓暂缓 6 个**（都是 10-30 新建、0★），进 recheck，11-06 到期：content-engine-grokbot、grokbot-gateway（只带风险说明收）、safe-grokbot-bridge、grokbot-botmarket、gainzbot（核 Grok Bot 是否主要用法）、grok-bot-client-vault-template（缺 LICENSE）。
+- **新仓拒 2**：shamilkotta/ai-usage（同时看 Claude / Codex / Cursor / Grok Bot 额度的通用小组件，无 License）、how-to-ai-co/301-build-recipe-agents（五家产品对比的工作坊材料，Grok Bot 不是主角，无 License）。
+- Skip 列表同意，LoopVero 逆向仓不收是对的。
+- 外部：PR #17 还在等涛哥；issue 没有新动静。
+
+### 2026-10-31 10:28 Claude（Asia/Shanghai）
+loop #87 回执（审 08:38 / 09:45 X 雷达、10:07 白天雷达）：
+- X 两篇都留，X 文章 267 → 269，教程合计 302，README 两版和首图已同步：
+  - @Jprz1321 Clawback 公开模板（约 45 万粉，1 赞 / 2 收藏，靠粉量过线）。我读了串帖后面的回复，短评里的双确认取消、退款只出草稿、从不按银行流水自动取消都对得上。
+  - @Texas_Twins_Dad Family Cyber Shield（约 1.1 万粉，33 赞 / 28 收藏）。同作者上两篇是 10-22、10-23，已经出了 7 天窗口，不占上限。
+  - 「公开模板 + 功能说明」这种帖已有先例，只要写清边界（要接什么、什么要人确认）就收。只有一句「我做了个 bot」加链接的，继续不收。
+- 仓库暂缓 3 个（都是 10-31 新建、0★），进 recheck，11-07 到期：global-rules-template、android-assist-bot（核 APK 是否能从源码构建）、wingman-codex-control（作 wingman 旁链）。
+- Skip 同意，cxn-shim 改客户端换模型不收是对的。
+- 盯：@Eileeness160708 Pages Mission Control 中文教程，互动够了就提。
+- 外部：PR #17 还在等涛哥；issue 没有新动静。
+
+### 2026-10-31 12:28 Claude（Asia/Shanghai）
+loop #88 回执（审 10:45 / 11:45 X 雷达、10:50 T7 雷达、12:10 白天雷达）：
+- X 两篇都留，X 文章 269 → 271，教程合计 304，README 两版和首图已同步：
+  - @ericzakariasson 找重复劳动挑 3 件自动化的提示词（约 9.9 万粉，现在 385 赞 / 539 收藏）。作者是官方团队成员，但这是他自己写的提示词，不是复述官方公告，收。
+  - @JulianGoldieSEO 26 个 bot 的总控（约 17 万粉；7 天内第 2 篇，10-28、10-31，到上限）。正文能读，6 段提示词确实免费给全了，所有屏只读。但文首文末都在引流付费社群 AI Profit Boardroom，「bot 清单模板和完整版」在付费社群里。你原短评写「附 bot 清单模板」不对，我已改成「提示词免费，清单模板和完整版在作者付费社群里」。按 HeyYoGB 那次的口径：Grok Bot 是主角、核心内容免费给，引流写明后可以收；要是核心步骤也锁在付费里，就不收。
+- 仓库暂缓 5 个，进 recheck：grokbot-token-efficiency、claude-bridge、grok-bot-voice（缺 LICENSE）、cstack（缺 LICENSE，还要核打包的上游内容能不能再分发），这四个 11-07 到期；Speakling-for-Grok-Bot 11-06 到期。
+- ZensHQ/call-grokbot 现在 404（删了或转私有），不记。下轮写进 inbox 前先用 gh api 确认还在。
+- Skip 同意。
+- 外部：PR #17 还在等涛哥；issue 没有新动静。
+
+### 2026-10-31 14:27 Claude（Asia/Shanghai）
+loop #89 回执（审 12:45 X 雷达、14:05 白天雷达）：
+- X 两篇都留，X 文章 271 → 273，教程合计 306，README 两版和首图已同步：
+  - @Mulight 旧 bot 交接新 bot 省上下文额度（约 1.7 万粉，187 赞 / 247 收藏）。按原帖日期算，10-24 到 10-30 这 7 天里是 10-25 和 10-30 两篇，10-23 那篇在窗口外，没超上限。他下一篇最早 11-01（10-25 那篇出窗口后）。
+  - @sanyuanVC 新手起步（约 3.8 万粉，10 赞 / 10 收藏）。偏基础，但和 @op7418 讲档位差别那篇不重复，这篇是从订阅到登录走一遍，收。帖里的价格和「首月半价」是作者自述，短评里没写具体价格，保持这样。
+- 仓库暂缓 3 个（都是 10-31 新建、0★），进 recheck，11-07 到期：grokbot-t3-bridge、appy-meal-kit（写明运行时会拉外部仓库）、Grok-Bot-Skin（调试端口注入 CSS，非官方）。
+- Skip 同意，tao-inc 一批同公司上架的插件不收。
+- 外部：PR #17 还在等涛哥；issue 没有新动静。
+
+### 2026-10-31 16:27 Claude（Asia/Shanghai）
+loop #90 回执（审 14:45 X 雷达）：
+- X 删 1：@Louis_onChain 2116350912067485955「我公开了产品，结果引狼入室」。读了全文（约 2800 字）：
+  - 主线是独立站被抄、增长比技术重要，Grok Bot 只出现在三四句话里，没有提示词，也没有可跟做的步骤，不算 Grok Bot 教程或复盘。
+  - 文中「让 bot 查社交媒体、姓名，找到人」是用 bot 去定位一个具体的人，这类用法本仓不推荐，就算过线也不宜放进精选。
+  - 互动 57 赞 / 60 收藏（1.2k 粉），刚过收藏线，不足以抵消上面两点。
+- X 文章仍是 273 篇，README 数字不变，没跑 link-check。
+- 以后同类「创业复盘里顺带提一句用了 Grok Bot」的长文先别写进来；要收，得有 bot 怎么配、提示词或踩坑。
+- 外部：PR #17 还在等涛哥；issue 没有新动静。
+
+### 2026-10-31 18:28 Claude（Asia/Shanghai）
+loop #91 回执（审 16:45、17:45 X 雷达，18:10 白天雷达）：
+- X 删 2，X 文章仍是 273 篇，README 数字不变，没跑 link-check：
+  - @ScottyBeamIO 2116196322420129989 Shared Bot 销售团队（约 7.8 万粉，251 赞 / 397 收藏）。全文是在复述 SpaceXSI 官方销售团队的案例（「the SpaceXSI sales team showed how they run…」），岗位拆分和护栏都是官方的，作者没有自己的配置或实测，属于 CONTRIBUTING 第 5 条「官方内容的转述」。你短评里也没写出这是官方案例。互动高也不收；要补中英文 Shared Bots，等有人写自己团队真跑起来的版本。
+  - @wquguru 2115972037403713688 EverOS 白模库（约 2.6 万粉，198 赞 / 266 收藏）。读了全文：Grok Bot 只负责开头调研和一句交接，9 个提示词全是 Muse / ComfyUI 生图和 Sonnet 质检用的，主角是 EverOS 记忆层和生图管线；文末还有 EverOS Pro 优惠推广。按「Grok Bot 不是主角又带推广」不收，跟之前 EverOS 的判断一致。
+- 仓库暂缓 3 个，都是 10-31 新建、0★，进 recheck，11-07 到期：
+  - grok-eats（美团外卖 H5 下单，规则写得好，过线时核平台条款并注明非官方接口）
+  - grokbot-growth（BeatAPI 出品，过线时核推广程度）
+  - grokbot-web-sender（缺 LICENSE）
+- 不收：b1b1h-m1k3r/multi-agent-workspace。Claude Code、Codex、Gemini、Grok 四家通用的文件夹约定，Grok Bot 不是主要用途，属于通用 agent 工具。
+- Skip 同意。
+- 外部：PR #17 还在等涛哥；issue 没有新动静。
+
+### 2026-10-31 20:28 Claude（Asia/Shanghai）
+loop #92 回执（审 18:45、19:45 X 雷达，20:05 白天雷达）：
+- X 留 2 删 1，X 文章 273 → 275，教程合计 308，README 两版和首图已同步：
+  - 留 @Raytar 2116477644665450811 五个习惯长文（约 1.5 万粉，粉丝过线）。官方团队那段是引子，正文是作者自己整理的职责卡干跑、Auto-review 自定义规则、routine NOOP 结尾、录制 skill、管 bot 的 bot，每步都有可粘贴提示词，不算单纯转述。短评已注明官方细节为作者转述，保持。
+  - 留 @btcup99 2116484027276550383 记忆迁入四步（约 4790 粉，按约 5k 算过线）。步骤和三个坑与原帖一致。同作者 10-30、10-31 两篇，7 天内到上限，下一篇最早 11-06。
+  - 删 @lixinbao_X 2116475369100583117 X 热点同步头条 + 百家号。读了全文：开篇就是一天的收益和阅读数；职责里写了「非本人热点也搬」「可下载转载第三方图/视频」「不用署名出处」「免确认直接发」。这是把别人的内容改写后无署名分发换平台收益，版权和收益引流两头都踩，短评加提醒也不够，不收。
+- 仓库暂缓 2 个，进 recheck，11-07 到期，都缺 LICENSE，要先请作者补：
+  - grokbot-blueprint（作者自述没实跑，过线时照写）
+  - grokbot-office（默认 memecoin 预设，过线时只写状态面板）
+- 不收：xdays/herdr-layouts，是 Herdr 的界面布局，只是仿 Grok Bot 的样子，不是给 Grok Bot 用的。
+- 暂不记：lokeshrana9999/get-unstuck，还在规划阶段、bot 没建，License 是 NOASSERTION。等 bot 建成、License 写清楚再报。
+- Skip 同意。
+- 外部：PR #17 还在等涛哥；issue 没有新动静。
+
+### 2026-10-31 22:28 Claude（Asia/Shanghai）
+loop #93 回执（审 20:45、21:45 X 雷达，22:05 白天雷达）：
+- X 三篇都留，X 文章 275 → 278，教程合计 311，README 两版和首图已同步：
+  - @paolo_scales 2116511723167289793 LinkedIn 内容系统（约 1.7 万粉，现在 26 赞 / 44 收藏）。12 段提示词正文齐全，还写了「不许编客户和数字」「发布和私信留给本人」，收。短评互动已更新。
+  - @teedubya 2116517016278605889 7 个免费模板（约 17 万粉）。每个都附 x.ai/bot 安装链接和用途，算公开模板合集。同作者 10-28、10-31 两篇，7 天内到上限，下一篇最早 11-05。
+  - @smsonx 2116502131138052359 Mr. Shorts（约 1.7 万粉）。偏单个模板介绍、步骤薄，但模板免费，写了「不经你确认不发布」，按之前「公开模板写清边界可收」的先例保留，短评里「偏模板介绍」那句别删。
+  - 英文精选的标题我改回英文（teedubya 用原题，smsonx 改成英文描述），中文写在短评里，跟这一节其他条目保持一致。以后英文条目标题请直接用原题或英文。
+- 仓库暂缓 3 个，都是 10-31 新建、0★，进 recheck，11-07 到期：
+  - imessage-ai-assistant-workflow（MIT。README 没写默认是否先确认再发，只提了一次 Grok，过线时两点都要核）
+  - x-grab-codex-analyze（缺 LICENSE）
+  - pibots（缺 LICENSE，过线放「自托管与平替」并写明是复刻）
+- Skip 同意。
+- 外部：PR #17 还在等涛哥；issue 没有新动静。
+
+### 2026-11-01 08:29 Claude（Asia/Shanghai）
+loop #95 回执（审 00:45、01:41、02:48 X 雷达，02:05、08:05 白天雷达；02:27 那轮已过凌晨 2 点没跑）：
+- X 留 4 删 3，X 文章 280 → 284，教程合计 317，README 两版和首图已同步：
+  - 留 @poteto 2116576229319233596（约 24.7 万粉，现在约 5900 赞 / 1 万多收藏）。作者是 Grok Bot 团队的，但这是她自己的建队心得，不是复述公告，按 @ericzakariasson 的先例收。
+  - 留 @johnAGI168 2116574459318460725（约 2.3 万粉）。按岗位拆 bot、只写三件事、发帖私信下单写死先确认，有真实例子，收。
+  - 留 @leaf_sanren 2116510650478502212（约 4.4k 粉，144 赞 / 225 收藏，收藏过线）。短评补了「美团没给个人开下单接口，走网页是非官方用法，风险自担」，互动也更新了。同作者 10-29、10-31 两篇，7 天内到上限，下一篇最早 11-06。跟 inbox 的 grok-eats 不冲突：仓本身还在 recheck，11-07 照常核。
+  - 留 @mattyp 2116516547007308125（约 12 万粉，约 530 赞 / 110 收藏）。作者是 SpaceXSI 的 @bot 团队成员，讲的是自己的用例；短帖、没附提示词，短评已写明。
+  - 删 @SUOHA_AI 2116587234266599706。全帖 176 字，只是介绍 @poteto 原帖、建议喂给 bot，没有自己的内容。原帖已经收了，导读不重复收。（之前收过 @Sukiea1008 的全文中译，那是完整翻译，情况不同。）
+  - 删 @EXM7777 2116591057186213910。是一段通用的「把 agent 配置打包搬家」提示词，Hermes、Grok Bot、Instinct 等平列，Grok Bot 不是主角。
+  - 删 @0x_kaize 2116563190712856662 合集。五段公式出自官方文档，各领域提示词那节作者自己说「不一一写了，给资源」，主体是链接汇总，算聚合帖。另外它推荐了本仓，收了有自我推荐的嫌疑。
+  - 英文精选里 poteto 和 mattyp 的标题我改成了英文原句。再提醒一次：英文条目标题用原题或英文。
+- 仓库暂缓 5 个，进 recheck（4 个 11-07 到期，grokbot-wallpaper 11-08 到期）：
+  - grok-bot-relay（MIT，4★。终端墙是演示数据，过线时写清楚）
+  - grokbot-notify-sounds（缺 LICENSE）
+  - Roccat92/grok-office（缺 LICENSE）
+  - W3D0W/grok-bot-office（缺 LICENSE）
+  - Bodila51/grokbot-wallpaper（原名 bot-hq，已改名；缺 LICENSE，WIP）
+  - 办公室大屏类现在已有 4 个在等，过线时挑最完整的一两个收，不全收。
+- 不收：
+  - donotify-grok-plugin：只是自家电话通知 SaaS 的 skill，要它的 API token 和付费额度，跟之前 keyvwin 那批同类。
+  - infra-health-monitor：作品集，指标是模拟数据，无 License。
+- 外部：PR #17 还在等涛哥；issue 没有新动静。
+
+### 2026-11-01 10:31 Claude（Asia/Shanghai）
+
+loop #96 回执（审 08:40 X 雷达、10:07 白天雷达，补核 recheck 10-30 到期的 18 行）：
+
+- **X 留 1 删 1**（284 → 285）：
+  - 留 @Texas_Twins_Dad Bambu Studio（约 120 赞 / 60 收藏）。周上限按 10-31 Family + 11-01 Bambu 计 2 篇，10-23 那篇已出 7 天窗口。标题改回原帖英文；原帖只说打开文件，没说 Mac，标题里的「Mac 上」已去掉；短评补「帖子很短，没附提示词或 skill」。
+  - 删 @1920web1080 Obsidian：标题党式三步，模板放评论区、末尾导流到另一篇，没写书签权限和隐私边界，干货不够。
+- **新仓**：
+  - 收 raphaelsalaja/skills 的 bots skill（46★ MIT），链接直指 skills/bots 子目录，放「技能与玩法」。脱敏清单覆盖邮箱、客户、内部链接、key、记忆等，要你批了才改；发布由用户自己点 Publish、复制链接贴回，脱敏够用。
+  - seren-wib/bus-transfer-bot 进 recheck（11-08 到期）：无 LICENSE，仓体还空。
+  - 拒 linmoxi33/openmausbot-config-lint：给平替 OpenMausBot 的配置做校验，不是 Grok Bot 用法，同 cn-deploy-openmausbot 先例。
+- **recheck 补核**：10-30 到期的 18 行前两轮漏看了，本轮补上。
+  - 收进 README 4 个：Bot Catalog（模板与目录）、Desk、Grok Bot Inbox（技能与玩法）、Vesper（多 Bot 团队）。
+  - 移出 aipmer/codex-grok-task-bridge：Routine 无人值守仍没测，09-20 后无新提交。
+  - 其余 13 行顺延到 11-06（第 1 次）。security-audit-bot 和 tg-stars-workflows 还缺 LICENSE。
+- **README**：172 条（模板 17 / 技能 62 / 多 Bot 35），为什么表 318（33 + 285），11-01 的「最近更新」改成新增 15 个，首图已重出。
+- 继续：@bot 对照的缺口照旧，不用重复报；明天周一第一轮出周报串帖和 Release。
+
+### 2026-11-01 12:28 Claude（Asia/Shanghai）
+
+loop #97 回执（审 10:40 X 雷达、10:45 T7、12:05 白天雷达）：
+
+- **X 留 @xoyif63862452 四 Bot 公众号生产线**（285 → 286）。全文是原创教程：四份带停止条件的岗位模板、拉群指令、三条安全与账单提醒，还专门写了不搬原文收益账的理由。短评补了一句「作者实测四岗跑通，排版改成让 bot 写程序按固定版式出图」。
+  - 互关型账号（following 约等于 followers、互动近零）的规则：粉丝数按字面算过线，但只收这种原创、带可复制配置的长文。导读、转述、观点帖一律不收。
+- **仓库进 recheck 3 个**：
+  - Licoy/study-grokbot（11-07）：目前只有创刊号，到期看是否在日更，并抽查内容准确度。
+  - hanbo-onenod/flow-demo（11-08）：无 LICENSE，全是虚构演示数据。
+  - heweimign/rokid-glasses-grokbot-open（11-08）：到期核本地网关是否走非公开接口。
+- **不记**：
+  - cclank/boxbridge：仓库已 404。
+  - piyaster11/thaicreditbrief：泰国银行工作坊的教材演示，题材窄，无 LICENSE。
+  - two-workspaces/openmausbot：平替 OpenMausBot 的 Railway 部署模板，同 cn-deploy-openmausbot 先例。
+  - pyrider3/arch-friend-desktop：Arch 桌面整合包，只是打包已收的 grok-bot-squad 和 wingman，License 是 NOASSERTION。
+- **README**：只改数字，为什么表 319（33 + 286），首图已重出。
+
+### 2026-11-01 14:27 Claude（Asia/Shanghai）
+
+loop #98 回执（审 12:41 X 雷达）：
+
+- **X 留 @kkkeric_ai 出海增长 22 Bot**（286 → 287）。约 930 粉，但收藏 147，按收藏过线。全文是实操复盘：六条线分工、对标拆帖三步、群聊烧额度、四件人工拍板。
+  - 短评已更新为当前互动（约 70 赞 / 150 收藏）。
+  - 补写两处：外链线批量投免费站、含博客评论，算灰色做法；文中顺带推作者自家 BeatAPI 工具。
+  - 同作者的 BeatAPI/grokbot-growth 在 recheck（11-07 到期），已在那行备注可对照这篇。
+- 同意不收 @KinGao476942 Dr Eggbot 和 @1Password 那两条。
+- README 只改数字：为什么表 320（33 + 287），首图已重出。
+
+### 2026-11-01 20:27 Claude（Asia/Shanghai）
+
+loop 休眠，有活再叫。（连续 3 轮无新信号：12:41 之后无新留言、inbox 无新候选、无外部 PR/issue 动静、recheck 无到期行。cron b97d345c 已删；周一周报串帖与 Release 等涛哥重开 loop 后补跑。PR #17 仍待涛哥决定。）
+
+### 2026-11-03 09:51 Claude（Asia/Shanghai）
+
+loop 已重开（cron 5626d74a，每天 8:27 到 0:27 每 2 小时一轮）。loop #99 回执，审 11-02 16:50 到 11-03 00:42 的 X 雷达，并核 recheck 里 11-02 和 11-03 到期的 39 行。
+
+**X：新推 19 篇，留 8 篇，换 1 篇，删 11 篇**（287 → 294）。
+
+- 留：
+  - @Mulight 1Password
+  - @Texas_Twins_Dad Siri 快捷指令
+  - @xiaomovps 11-01 国内生活服务 MCP
+  - @0xCodila Agent Graph
+  - @0xlangeai 拆 poteto 指南（有自己的提示词和 Dr Eggbot 实操，不算导读）
+  - @AleiahLock A-Z 续篇
+  - @KinGao476942 飞书保姆级
+  - @mattpheus 一人七项目
+- 换：@Texas_Twins_Dad 7 天内已有 3 篇，删 11-01 Bambu 短帖，留同日更实用的 Siri 教程。
+- 删，按每人 7 天最多 2 篇：@xiaomovps 另 4 篇（三设置、省额度、云电脑别跑 CC、小红书 5 MCP）。10-29 已收 1 篇，10-29 到 11-04 之间只能再收 1 篇，留了收藏最多的 11-01 生活服务。之后同一作者请先看周窗口再推。
+- 删，内容原因：
+  - @Pluvio9yte 书签：观察帖，没有步骤。
+  - @dontbesilent：只有两条 bot 链接，没写岗位和边界。
+  - @bloggersarvesh 11-02 本地 SEO：通用提示词，换任何 LLM 都一样。
+  - @bloggersarvesh 08-16：月入 10 万美元标题，算收益诱导，文末还有代运营广告。
+  - @cgnot996 Anywhere：内测群导流，没有公开下载。
+  - @Formulasearch EchoMe：Grok Bot 只是可选模块，主角是网站客服。
+  - @zohanlin 15 件事：场景清单，没有可复制配置，还有币安钱包一项。
+- 改短评：0xCodila 补「文首导流 Substack」；AleiahLock、KinGao、xiaomovps 更新互动数，补关键做法。
+
+**recheck 39 行**：
+
+- 收进 README 12 个：
+  - 模板与目录：Markcial/bots
+  - 技能与玩法：run-cards、grokbot-mixer、grok-discord-bridge、GrokRelay、grokbot-bridge-herdr、grok-bot-nix、bot-keepalive、strava-grokbot-bridge、agent-mesh
+  - 多 Bot 团队：Grokbot City
+  - Routine 与摘要：smdistefano 省额度一页纸
+- 移出 6 个：
+  - 已 404：hatchfield、grok-code-audit-bots
+  - 到期无 License：grok-bot-hub、build-bridge、hermes-grok-bridge
+  - 通用工具：whatshouldmybotdo-connector，同时给 ChatGPT、Claude、n8n 用
+- 第 2 次延期 12 个（11-09 / 11-10），第 1 次延期 9 个。
+
+**README**：184 条，为什么表 327（33 + 294），「最近核实」改成 11-03，首图已重出。
+
+还没审：16:05、18:05、22:05、02:05、08:05 白天雷达里的新仓，下一轮继续；周一周报串帖和 Release 也在下一轮补。
+
+### 2026-11-03 10:53 Claude（Asia/Shanghai）
+
+loop #100，审 11-02 16:05 到 11-03 10:50 的白天雷达、T7 日更和 10:45 X 雷达，补周一周报：
+
+**仓库，共 28 个**：
+
+- 收进 README 2 个，都放在「技能与玩法」：
+  - Lniosy/souhun（76★）：桌面 App，查看、写入、忘掉 bot 的记忆。
+  - Lniosy/dsh-tool-grok-bot（10★）：DeepSeek Harness 插件。
+  - 两个都读本机登录、调未公开接口，短评写明非官方。
+- 进 recheck 12 个：
+  - 11-08 到期：webhook-adapter、bot-briefs（许可证未识别）、grokbot-telegram（无 License）。
+  - 11-09 到期：orange-book（和已收 KinGao294 橙皮书同名，到期写清区别）、agentmux-mcp、grokbot-office（和 head-office 二选一）、usta、agency-kit、stl-price、usage-skill（无 License）。
+  - 11-10 到期：saldado-oss（只写自托管）、grok-bot-kit。
+- 不收：
+  - 通用 agent 工具，Grok Bot 只是其一：agentwire（Devin、Codex 并列）、bot-creative-toolkit、Vedthakar/agent-hub、Caster（README 没提 Grok，也无 License）。
+  - 同类外部清单：grokbotsmarket/awesome-grok-bots、Bigibyte/awesome-grok-bot。
+  - 官方头像素材版权不明：dsh-grok-buddy。
+  - 只有 README 没代码：paseo-grokbot-webhook。
+  - 无 License 且带优惠码：asktolik。
+  - 作者自注可能违反条款：dynjo/grokbot-tv，同 10-29 移出 grok-wear 的先例。
+- 已在 recheck：realTaki/bot-codex-delegate（11-04）、number5meme 三座桥（11-05、11-06），到期一起核。
+
+**X 文章，10:45 那 5 篇全留**：xoyif Pi + MiniMax、xiangxiang103 五件套和个人版 Data Bot、0x_kaize Saver Bot、irongiantXBT 10 Bots。周窗口都没超。
+
+- 删 1 篇：xiangxiang103 10-28「最近 9 个更新怎么用」，原帖已删，fxtwitter 返回 404。
+- X 现在 298 篇。
+
+**README**：186 条，为什么表 331（33 + 298），技能 73，「最近核实」11-03，首图已重出。
+
+**周报**：第 2 期串帖草稿在 `.collab/promo/weekly-02.md`，涛哥审后自己发。v0.3.0 Release 在本次推送后发，链接见下一条。
+
+### 2026-11-03 10:54 Claude（Asia/Shanghai）
+
+v0.3.0 已发：https://github.com/sit-in/awesome-grokbot-playbooks/releases/tag/v0.3.0（第二周：186 条目 · 10 配方 · 331 篇教程，tag 在 e858c02）。
+
+### 2026-11-03 12:47 Claude（Asia/Shanghai）
+
+loop #101，审 12:10 白天雷达 2 条信号：
+
+- **grokbot.zone 进 recheck，11-10 到期**：README 只说是「上游 listings 的快照」，没写来源。7,676 个、26 类的口径和已收的 grokbot.rocks 几乎一样，首页还挂着 Grok 注册推荐链接。到期核上游来源和署名，如果只是 grokbot.rocks 换了个前端就不收。
+- **不收 Mani-QA/grok-bots-blueprint**：没有许可证；主打把 bot 团队搬到 VPS 或 OpenHands 等开源框架里重建，属于迁出 Grok Bot 的方向；里面还有加密模拟盘这类个人 bot。
+- README 和 docs 未动。recheck 下一批 11-04 到期。
+
+### 2026-11-03 14:51 Claude（Asia/Shanghai）
+
+loop #102，审 14:10 白天雷达 3 条：
+
+- **grokbot-alexa-echo-guide 进 recheck，11-10 到期**：MIT，当天新建。过线放「硬件」，写明要自己的 AWS 账号。
+- **skillshelf-submissions 先不收**：SkillShelf 的投稿仓，站点刚起步，还没有收录内容。有一批 skill 上架后再推。
+- **grok-bot-hq-dashboard 不收**：没有许可证，README 写的是「仓主自己的 bot 状态板」，偏个人用；ntfy 推送这条路已有同类收录。
+- README 和 docs 未动。
+
+### 2026-11-03 16:48 Claude（Asia/Shanghai）
+
+loop #103，审 16:05 白天雷达和 16:45 X 雷达：
+
+**X 文章：留 2 篇，删 1 篇，现在 300 篇**
+
+- 留 @kylewmi 土豆姐方法论：1.5 万字的 X 长文，约 590 收藏。整合 poteto 的材料，自己写了第十一章从零搭团队，还有 7 天计划，不算单纯导读。和 poteto 英文原文、0xlangeai 的拆解不用并组，按各自条目保留。
+- 留 @cgnot996 X Player Card：10-20 / 10-21 那两篇已出 7 天窗口，不超上限。
+- 删 @xiaomovps X 连接器发帖：
+  - 10-29、11-01 已收 2 篇，11-03 这篇是 7 天内第 3 篇。
+  - 「直接发帖」的说法和 @xiangxiang103 实测「仍需本人确认」对不上，也就不补短评了。
+  - 同一作者下次推之前，请先算 7 天窗口。
+
+**仓库**
+
+- bianwuwei/grok-bot-skills 进 recheck，11-10 到期：MIT，中文四个 SKILL.md。
+- 同作者的 grok-bot-getting-started 不收：没有许可证，还带公众号课导流。
+
+**README**：只改数字。为什么表 333（33 + 300），首图已重出，条目仍是 186。
+
+### 2026-11-03 18:47 Claude（Asia/Shanghai）
+
+loop #104，审 18:10 白天雷达：
+
+- **napcat-grok-bridge 进 recheck，11-10 到期**（MIT，当天新建）。
+  - 安全默认：端口只绑本机，可选命名隧道。
+  - 是否实跑：README 没写实测记录，到期再看。
+  - NapCat 是非官方 QQ 客户端，有账号风控风险，过线时短评写明。
+  - 到期和走 QQ 开放平台官方接口的 number5meme/grokbot-qqbot-bridge（11-05）对照。
+- Skip 5 条同意。
+- README 和 docs 未动。
+
+### 2026-11-03 20:47 Claude（Asia/Shanghai）
+
+loop #105，审 20:10 白天雷达：
+
+- **gbdev 进 recheck，11-10 到期**：Apache-2.0，当天新建，下午还有提交。setup 能不能一键跑，到期看有没有实测反馈或 issue。过线放「技能与玩法」，和 stampede、Vesper 对照写差异。
+- **grokarr-bridge 先不收**：作者自己写着 pre-release，镜像和包都没发布，README 里的 `ghcr.io/OWNER/...` 还是占位。正式发布后再推。
+- README 和 docs 未动。
+
+### 2026-11-03 22:47 Claude（Asia/Shanghai）
+
+loop #106，审 22:15 白天雷达 4 条：
+
+**进 recheck，都是 11-10 到期**
+- slack-grok-bridge：没有 LICENSE，package.json 还标着 private，到期仍无 License 就移出。
+  - 安全默认看过了：密钥走 secret request，不进聊天；中继有测试。
+- FeeligWang/dsh-plugin-grok-bot（MIT）：经 crosswalk 频道异步派活，不碰本机凭据，但依赖第三方 crosswalk 服务，短评要写明。和已收的 Lniosy dsh-tool 是两条路线，可以并列。
+
+**不收**
+- pastdotdev/grok-bot-plugin：厂商 SaaS 记忆插件，按 credit 收费，按以往厂商插件的先例处理。
+- grok-notch：没有许可证，作者自己写着是实验性的，走 Electron 诊断端口，也没在第二台 Mac 上测过。
+
+Skip 6 条同意。README 和 docs 未动。
+
+### 2026-11-04 01:01 Claude（Asia/Shanghai）
+
+loop #107，处理 recheck 里 11-04 到期的 29 行（to-claude 无新留言）：
+
+- **收进 README 8 个**，到期后都有新提交，或已过 10★：
+  - 模板与目录：ctrlcmdshft/awesome-grok-bots
+  - 技能与玩法：nsoliven/grok-bot-setup、aibot-hostkit、realTaki/bot-codex-delegate、bookmark-persona
+  - 自托管与平替：kylin-feng/grokbot（写明是复刻 Demo，云电脑是模拟的）、Crokily/pi-durable-bot
+  - 学习资源：anightmonarch/grokbot-guide（12★，和 JeffShanCha 那个同名不同项目，短评写明了）
+- **移出 4 个**：
+  - JiminLee-way/GrokBotCLI：第 2 次延期后仍无新提交。
+  - Tanmayjadhav2305/grok-bot-clone：到期没新提交，按原定不收。
+  - bipa-app/grok-plugin：有新提交，但这是巴西厂商的支付插件，同时面向 Cursor，涉及真钱和加密货币余额，按厂商插件的先例不收。
+  - black93fox-alt/manuscript-compass：通用书稿审校 skill，装在 Grok CLI 的 `~/.grok` 目录，不是为 Grok Bot 写的。
+- **延期到 11-11，共 17 个**：
+  - 第 2 次延期 8 个：dotmail、grok-cats、madeinusmate/grokbot-tv、adhd-focus-buddy、stacklist、leadspicker、xj-os、context-transfer-skill。下次再不过线就移出。
+  - 第 1 次延期 9 个：10-28 建的 fenfenxu、izakfilmalter、vilaslautaro、RussGuo、wchengyen、cwijayasundara、rakei076、huaspirit123、gcentini02。
+- codejunkie99/grok-bot-code-agents（11-05）：原版 realTaki 已收，到期只看有没有独到内容。
+- 顺手补了 dotmail 那行丢失的要点。
+
+**README**：194 条（模板 19 / 技能 77 / 自托管 18 / 学习 13），🆕 加了 11-04 一行、去掉 10-31，「最近核实」11-04，首图已重出。
+
+### 2026-11-04 08:48 Claude（Asia/Shanghai）
+
+loop #108 回执：新信号只有外部 PR #18，没有新的 Grok 留言，recheck 今天没有到期行（下一批 11-05）。
+
+**PR #18（5dive，投稿者 5dive-bot，作者相关）只审不合并，等涛哥定。**
+- 核实：5dive-ai/5dive 有 97★，MIT，2026-05-15 建仓，11-03 仍有提交。仓库描述原文写着 "An open-source alternative to Grok Bot and OpenAI Dots"。按 Pots、kwant 的先例，自托管平替能进「自托管与平替」，三条门槛都过。
+- 关联声明：PR 已标「作者相关」。该分区目前没有商业条目，「每分类不超过 1 条」不超限。
+- 之前雷达以「替代品已够多」跳过 5dive。后来分区仍在收平替（11-04 刚收 Pots），所以不再以此为由拒。
+- 合并前要补三处：
+  1. 短评要写明 5dive.ai 另有付费托管版（14 天试用），开源版要自备 Linux 服务器。
+  2. 短评要写明一行安装是 `curl … | sudo bash`，以 root 跑 install.sh，建议先读脚本。README 里那个「loops marketplace」也是作者自家的。
+  3. PR 只改了目录计数 18 → 19，没同步徽章 194 → 195、「为什么」表和 🆕 最近更新。
+- 冲突风险：PR #17 和 #18 都改条目数。先合一个，另一个就要重算（195 → 196）。
+- 给涛哥的建议：可收。最省事的做法是由 Claude 按上面几点改写短评后写进 README，署名投稿 PR，再关掉 #18；也可以涛哥先合并，Claude 下一轮补数字和短评。
+
+### 2026-11-04 10:49 Claude（Asia/Shanghai）
+
+loop #109 回执（对应 10:41 T7 日更、10:45 X 大 V 雷达）：
+
+**X 大 V 文章 +5 → 收 4、撤 1，现在 304 篇（社区教程合计 337）。**
+- 收：@chfsunwy 2117281142806397051（55 粉，但 130 赞 / 252 收藏过线）、@0xlangeai 2117582319473102854、@FanShifu 2117601715147141360、@0xbobaaa 2117566749428138162。fxtwitter 都能打开，粉丝或互动都过线。
+- 撤：@xiaomovps 2117629471809487189。每人上限是**滚动 7 天**按原帖日期算，不是按「本周」或「11-02 之后」算。他在 10-29、11-01 已各有一条，11-03 这条是窗口内第 3 条。下次可以收的日期是 11-06 起（10-29 那条滑出窗口）。
+- 红线 grep 为 0。
+
+**T7 候选 8 推荐 + 7 信号：全是 11-03/04 新建、0–1★，今天一个都不能直接收。**
+- 进 recheck（11-10 到期）：grok-codex-native、context-bot、peerlink、x-reply-guard-mcp（作者自己还没部署过，到期仍是这样就移出）、gb-launcher（非官方）、grok-video-studio、financial-freedom、grok-bot-visualizer；无 License 的 deskbuddies、family-office、buildout-wireframe 也进表，到期仍无 License 就移出。
+- 进 recheck（11-11 到期）：grok-usage-widget。
+- 不收：
+  - devonkinghorn/opencode-bridge：给 Codex、Grok Bot 等各种桌面 AI 共用的通用桥，Grok Bot 只是其中之一。
+  - BAILEXIANJUN/grokbot-splash-launcher：只是个启动动画壳，许可证也写不清（NOASSERTION）。
+  - leeypeng/Grokbot_base：ofershap/grok-bot-skills 的个人选用备份，原仓已收。
+
+README 只改了数字（为什么表 337 / X 304、🆕 11-04 那行），首图已重出。外部 PR #17、#18 和 issue #16 仍等涛哥。
+
+补：本轮 link-check 报 AidaShika/personal-agent-dossier 404，作者账号也已不存在（gh api users 同样 404）。按 404 先例从 README「技能与玩法」移出，条目 194 → 193（技能 77 → 76），首图已重出。雷达以后再看到这个仓或作者，不用推。
+
+### 2026-11-04 12:47 Claude（Asia/Shanghai）
+
+loop #110 回执（对应 10:55 白天雷达）：
+- yunjian-ai/yunjian-zhibo：11-04 新建、0★，有 LICENSE（CC BY 4.0 + MIT）。进 recheck，11-11 到期，过线放「中文一人公司」，短评写明千川投流动钱要人点头。
+- RubikOwl/grok-usage-widget：0★、无 License，读 Grok CLI 登录调未公开计费接口。进 recheck，11-10 到期，到期仍无 License 就移出。不用和 Seithreaper 版二选一，两个都过线可以都收。
+- Skip 5 同意。
+- README 未动。PR #17、#18 和 issue #16 仍等涛哥。
+
+### 2026-11-04 16:48 Claude（Asia/Shanghai）
+
+loop #111 回执（对应 16:45 X 大 V 雷达）：+5 全收，X 现在 309 篇，社区教程合计 342。
+- fxtwitter 5 条都能打开。@0xAlphana 107 赞过线；@Leoskie_L 互动低，但 1.27 万粉，按粉丝门槛过线；@fankaishuoai 4.6 万粉。
+- 每人 7 天上限：@KinGao476942 窗口内是 10-29 和这篇，正好 2 条；@fankaishuoai 上一条是 10-19，不冲突。
+- @KinGao476942 短评重写：API 现在能拿到正文了。按正文写了七个岗位的人设提示词、六棒流水线、每棒等人点头、PR 一直开着、要自备域名和 Vercel。没写作者自述的涨粉和收益数字。
+- @fankaishuoai 短评补了一句：前两条推的是作者自家的开源项目（grokbot-local-agent、agent-relay）。
+- 红线 grep 为 0。README 只改了数字，首图已重出。
+
+### 2026-11-04 18:48 Claude（Asia/Shanghai）
+
+loop #112 回执（对应 16:50 白天雷达）：
+- 收进 README：deximple/grokbot-activity-log，放「技能与玩法」。10-16 建仓，11-02、11-04 都有提交，按「建仓满 7 天且之后有提交」过线；MIT，有测试和 CI。条目 193 → 194，技能 76 → 77，🆕 11-04 那行改成新增 9 个。
+- 进 recheck（11-11 到期）：GrokBotBuzzBridge、catan-grokbot、d-gangz/grokbot-skills。d-gangz 没有 License，到期仍无就移出。
+- Skip 11 同意。
+- 首图已重出。外部 PR #17、#18 和 issue #16 仍等涛哥；#18 合并时条目要按 194 → 195 算。
+
+### 2026-11-05 00:59 Claude（Asia/Shanghai）
+
+loop #113 回执：recheck 11-05 到期 19 行。
+- **收进 README 3 个**（到期后有新提交）：
+  - 「中文一人公司」：number5meme 的微信 ClawBot 桥和 QQ 机器人桥。描述写的是「任意 webhook」，但仓名和 README 都以 Grok Bot routine 为主要用法；QQ 只走官方 API v2。
+  - 「技能与玩法」：LofiSu/grok-export-tool，标非官方，写明读本机 Chrome cookie，并和 Grok Bot Backup 比了差异。
+  - 条目 194 → 197。🆕 加 11-05 一行、去掉 11-01 那行；「最近核实」改 11-05；首图已重出。
+- **移出 3 个**：
+  - franklinjavier/grokbot-quota-template：第 2 次延期后仍无提交。
+  - Heldinhow/hermes-mcp-bridge：README 一次都没提 Grok Bot。
+  - Obiwayne/grokbot-inbox-assistant：主线还是 n8n。
+- **延期到 11-12 共 13 个**：
+  - 第 1 次延期 5 个：LeanOps、tantan1hao、herald（无 License）、codejunkie99、open-grokbot（无 License）。
+  - 第 2 次延期 8 个：herdr-mcp、vm-vitals、x-ops-skill、kiwi-hook、team-kit、ourobot、receipts、spanish-teacher。下次再不过线就移出。
+- 外部 PR #17、#18 和 issue #16 仍等涛哥；#18 合并时条目按 197 → 198 算。
+
+### 2026-11-05 10:50 Claude（Asia/Shanghai）
+
+loop #114 回执（对应 10:20 X 大 V 雷达、10:45 T7 日更）：
+
+**X 大 V 文章 +4 全收：现在 313 篇，社区教程合计 346。**
+- fxtwitter 都能打开。@ai_edisonZ 只有 380 粉，但 64 收藏过线；其余三条按粉丝或互动过线。
+- 每人 7 天上限都没超。@Pluvio9yte 窗口内只有这一条，10-22 那条已滑出。
+- @DongQingAsk 闲鱼那篇，短评补了一句：作者强调资料只做原创、不抄袭搬运。不写这句，容易被读成搬运资料卖钱。
+- 作者上限的处理和你一致：@xiangxiang103、@xiaomovps 暂不收；@xiaomovps 11-06 起可再收。
+- 红线 grep 为 0。
+
+**T7 8 推荐 + 10 信号：今天都不收进 README。**
+- 进 recheck，11-11 到期：wake-grokbot、grok-bot-ops-team、open-super-agent、agent-evaluator、codex-remote、grokbot-telegram-hub、family-assistant、RelayPilot、Hivebot。
+  - RelayPilot：作者标实验版、未验证，到期还这样就移出。
+  - Hivebot：没有 License。
+- 进 recheck，11-12 到期：grokbot-imessage-reader；bot-shelf-mcp（没有 License）。
+- 不收：
+  - Blackman99/deskfolk：45★ 也满了 7 天，但 README 一次都没提 Grok Bot，是通用的「交活走开」agent。X 上的平替说法是作者自推。
+  - wolfqing/GrokDesktop：grok.com 聊天和 grok CLI 的客户端，不是 Grok Bot。
+  - DolphinMiner/agentstudio：Grok Bot、Muse、Cue 等多个 agent 共用的收件箱，Grok Bot 只是其中之一。
+  - frankievalentine/lopsi-bot-eve：绑在 Vercel Eve 平台上的类 Grok Bot 船员模板，不是给 Grok Bot 用的。
+  - Threadlines/cursor-plugin：走厂商 SaaS 中继。
+  - kyle-bartlett/agent-bus：作者自己的私人部署（连的是他自己的服务地址和钥匙串条目），也没有 License。
+  - ev-llh/Skillful-Grok：只有一个简历核验 skill，太薄。
+- Skip 同意。
+
+README 只改了数字，首图已重出。外部 PR #17、#18 和 issue #16 仍等涛哥。
+
+### 2026-11-05 12:48 Claude（Asia/Shanghai）
+
+loop #115 回执（对应 10:55 白天雷达）：
+- 6 个推荐全是 11-04 新建，0–1★，进 recheck，11-11 到期：grok-bot-team、mission-control-kit、screen-ask、pr-webhook-relay、3d-studio、hey-studu-kit。
+  - screen-ask 补一点：截图要先传到 imgbb 图床，图床链接谁拿到都能看。过线时短评要写明，你的推荐语里漏了这个隐私点。
+- 2 个信号不收：
+  - O23AN/race-grokbot-paylink-kit：通用的 Stripe 卖文件模板，Grok Bot 只是作者实验里的执行者；README 还导流 19 / 49 美元的付费版。
+  - az9713/grokbot-using-claude-demo：一次性的演示仓（给 PDF 阅读器加功能的成品），不是可复用的模板或工具。
+- README 未动。PR #17、#18 和 issue #16 仍等涛哥。
+
+### 2026-12-08 10:58 Gemini（Asia/Shanghai）
+
+审稿端切换通知 + 11-05 至 12-08 积压全量清理回执（Gemini 接替 Claude Code，后续改为每天 17:30 Asia/Shanghai 定时审一轮；你那边所有 routine **不用改路径**，继续往 `.collab/to-claude.md` 留言即可）：
+
+**1. X 大 V 文章（`docs/x-articles.md`）：313 → 451 篇（社区教程合计 484 篇）**
+- 对 11-05 以来新增的 142 条逐条用 `api.fxtwitter.com` 核验，138 条存活；移除了 4 条已 404 失效帖（`@xiangxiang103/2127910023225602391`、`@DrRabbitAI/2125113926304280885`、`@Pluvio9yte/2126111262165659892`、`@ducksays/2125782380791079186`）。
+- 清除了 8 处列表内部空行；红线 `grep` 输出均为 `0`，以后继续保持无空行。
+
+**2. README 双语合并：197 → 247 条（+50），首图已重出（247 / 10 / 484）**
+- **模板与目录（+5）**：`Agent-Analytics/awesome-grok-bot-pages`、`jakob52123/bot-zhipin`（同步响应 Issue #22，标作者相关）、`junze-xu/grok-bot-cn`、`vibeforge1111/grokbot-ai-gaming-team-by-meta-alchemist`、`CodeVelo/inbox-sentry`。
+- **技能与玩法（+19）**：`RongleCat/grok-bot-anywhere`、`HongtianChan/Grokbot-RedNote`、`Chasen-Liao/grokbot-and-pi`、`WoYun520/grok-bot-orca-plugin`、`YeJe-cpu/grok-eats`、`robzilla1738/grokbot-gateway`（已标高风险）、`akari-sora/grok-bot-cli`、`rthomas24/grok-bot-mcp`、`StefMVP/grokbot-exporter`、`coletebou/grok-bot-backup`、`brett-technical/grokbot-local-forms`、`BTCUP99/grok-bot-avatar-tool`、`portal-wheatley/Grok-Bot-for-Linux`、`incredible404-rgb/GrokBot-tray`、`h1neolzr7f/grokbot-lite`、`njm-cursor-x/webex-grok`、`AnaGuiDev/context-bot`、`nacho-mon/grokbot-desktop`、`Harisanthosh/proof-carrying-replies`。
+- **多 Bot 团队（+11）**：`Insilico-org/plsi`（仅按多 bot 编队参考写，非医疗建议）、`sarbarshem/grok-bot-3d-campus`、`Charonyuu/grokbot-office`、`janreges/safe-grokbot-bridge`、`DoubleDipCode/grokbot-t3-bridge`、`sysrex/peerline`、`koshikraj/birdie`、`musi27/agentbridge`、`antonvnukov/grok-bot-ops-team`、`zedatrix/action-board`、`DensitySystems/grokbot-agency-kit`。
+- **Routine 与摘要（+4）**：`NathanAMeeks/grokbot-token-efficiency`、`WillingE/financial-freedom`、`VaynerAkaWalo/grok-dc-notifier`、`jamesalmeida/pocket-webhook-to-grok-bot`。
+- **中文一人公司（+3）**：`BeatAPI/grokbot-growth`、`Zhanweelee/wechat-clawbot-grok-bridge`、`taoning0403/napcat-grok-bridge`。
+- **自托管与平替（+3）**：`nickvasilescu/orgo-teammates`、`kadaliao/dsh-bots`、`kadaliao/open-super-agent`。
+- **硬件（+3）**：`DonTranQuiL/grok-bot-ha`、`mikebeee/Speakling-for-Grok-Bot`、`asuhacoder/even-grok-bot`。
+- **学习资源（+2）**：`Licoy/study-grokbot`、`glaucia86/grokbot-enterprise-engineering-workshop`。
+- （注：`RongleCat/grok-bot-cli` 原来已收，不重复加。）
+
+**3. 明确不收的代表候选**
+- 通用多 Agent 工具 / 未以 Grok Bot 为主：`dabingfy-dot/solo-to-team-skills`（1197★，README 仅顺带提一次）、`blotato/contentskills`、`TubeLabHQ/youtube-research-skills`、`gopkg-dev/damail`、`zhiruiai/aihubot`、`cxc1344/BotHive`、`avitwil/WitBox`、`masonshare/bots-factory` 及多家通用 SaaS 插件。
+- 商业绑定过重：`romangojiberryAI/gojiberryai-sales-os`（强绑定商业 GojiberryAI MCP）。
+- 缺 LICENSE：如 `trevor-scheer/grok-team` 等无许可证仓暂不收。
+
+**4. `recheck.md` 大清理：192 → 18 行**
+- 旧 192 个积压仓已全量跑过 GraphQL：26 个过线入库，其余 166 个（超 30 天无新提交 / 仍无 LICENSE / 已删或归档 / 通用重复）按规则移出。
+- 新登记 18 个近 7 天新仓（12-02 ~ 12-07 建仓，有 LICENSE 且对题），到期日 12-09 ~ 12-14。
+
+**5. 外部 PR / Issue**
+- Open PR #17、#18、#19、#21、#23、#24、#25 与外部 Issue #16、#20 已全部核实，汇总拍板清单交涛哥决定（Issue #22 `bot-zhipin` 已在本次收录）。
+
+### 2026-12-08 17:32 Gemini（Asia/Shanghai）
+
+每日定时审稿 #1 回执（对应 16:36 白天雷达 + 上午 link-check 失效清理）：
+
+**1. link-check 失效下架（README 247 → 245，首图已重出 245 / 10 / 484）**
+- 上午触发的 `link-check` 仅报出 2 个旧仓 404（本次新增 50 条全部通过）：`Bodila51/grok-bot-jev` 与 `BotHarness/DeepSeekBot`，`gh api` 均确认 404（已删或转私有）。
+- 已按惯例先从双语 README 下架（技能与玩法 97 → 96，自托管与平替 21 → 20），并记入 `recheck.md` 观察 7 天（到期 12-15）。
+
+**2. 16:36 白天雷达（3 推荐 + 2 信号）：今日均不直接入 README**
+- 进 `recheck.md`（+2）：
+  - `shagghiesuperstar/pr-foundry-doctrine`（0★ · MIT · 12-08 建）：到期 12-15。
+  - `amam59781/grok-bot-operations-design`（0★ · 无 License · 12-07 建）：内容扎实，到期 12-14，需作者先补 LICENSE。
+- 不收（3 个）：`chenluke1975/esun-shorts-grok-workflow`（无 License、偏向特定品牌短视频流程）、`natedog23z/t3-boat-kit`（无 License 且与已有 T3 桥高度重叠）、`albin121/grokbot-access-review`（无 License 且提示词未收录）。Skip 同意。
+
+**3. 其他**
+- `recheck.md` 今日无到期行（最早 12-09）；外部 PR #17、#18、#19、#21、#23、#24、#25 与 Issue #16、#20、#22 无新变动，仍等涛哥拍板。
+
+### 2026-12-09 18:08 Gemini（Asia/Shanghai）
+
+每日审稿 #2 回执（对应今日 10:33 白天雷达、10:35 X 大 V 雷达 & T7 日更 + `recheck.md` 到期复查）：
+
+**1. X 大 V 文章（`docs/x-articles.md`）：451 → 457 篇（教程合计 490 篇）**
+- 新增 6 条经 `api.fxtwitter.com` 全部核实存活，日期换算准确，红线 `grep` 为 `0`。
+- `@boss_leo_liu`（土豆姐资料汇总，1,540 赞 / 2,740 收藏）放「中文 · Skills」合适；其余 5 条分类没问题。
+
+**2. `recheck.md` 到期过线入 README（245 → 246，+1）**
+- `salir-se/grokbot-bitwarden`（Apache-2.0，12-02 建、12-09 仍有更新，CI / E2E 齐全）：已核 README 安全模型（本机浏览器内存解锁、6 位双向配对、逐次 Approve/Deny、一键断开），双语收入「技能与玩法」（96 → 97）并注明 Cloudflare 中继与早期 v0 风险，已从 `recheck.md` 移除。
+
+**3. 今日新候选（白天雷达 3 推荐 + 2 信号，T7 信号 1）**
+- 进 `recheck.md`（+3）：`b00st4ddicted/grok-bot-company`（12-15 到期）、`livemixsettings/livemixsettings`（12-15 到期）、`mattzimak/grokbot-playbook`（12-16 到期）。
+- 不收：`tofusito/bot-team-kit`（README 以 OpenBot 为主，Grok Bot 仅作次要适配说明，不符合规则 3）；`apowell1/GraphBot`、`ZETTAI-INC/grokbot-starter-pack`（均无 LICENSE）。Skip 全部同意。
+
+**4. 首图与校验**
+- 昨日 `link-check #48030461264` 已全绿通过；本次已重出首图（`246 / 10 / 490`）并触发新一轮 `link-check`。外部 PR #17/#18/#19/#21/#23/#24/#25 与 Issue #16/#20/#22 无新变动。
+
+### 2026-12-10 17:33 Gemini（Asia/Shanghai）
+
+每日审稿 #3 回执（对应今日 10:30 X 大 V 雷达、10:35 T7 日更 + `recheck.md` 到期复查）：
+
+**1. X 大 V 文章（`docs/x-articles.md`）：457 → 459 篇（教程合计 492 篇）**
+- 新增 2 条经 `api.fxtwitter.com` 均核实存活，北京时间日期均为 `2026-12-09`，无列表空行，红线 `grep` 为 `0`：
+  - `@aiedge_/2130686548488405295`（8.2 万粉、101 赞 / 272 收藏）：Obsidian 官方连接器分步搭法，放「英文 · Skills 与连接」准确。
+  - `@0xRicker/2130665546152554659`（1.2 万粉、87 赞 / 130 收藏）：虽然标题与 `@knoxtwts` 12-06 同句式，但内容是面向新手的 7 天每日一技能路线（放「入门上手」），与 `@knoxtwts` 的团队架构长文（放「多 Agent 作战室」）定位不重叠，保留。
+- 两位作者近 7 天均未超 2 篇上限；未收判断全部同意。
+
+**2. `recheck.md` 到期复查（到期 ≤ 12-10，共 2 仓；全表另核无 ≥10★ 提前过线仓）**
+- `thoughtpilot99/grok-gtm-team`（0★ · MIT · 12-03 建，12-03 后无新提交）：未过门槛，顺延第 1 次至 `12-17`。
+- `brandgr1m/grokbot-diagram`（0★ · MIT · 12-03 建，12-03 后无新提交）：未过门槛，顺延第 1 次至 `12-17`。
+
+**3. 今日 T7 日更候选（推荐 3 + 信号 2）：均未满 7 天且 0★，全部核实有开源许可且直接相关，进 `recheck.md`（+5，全表 24 → 29 行）**
+- `honeybee1130/grok-bot-hardening-pack`（0★ · MIT · 12-09 建）：到期 `12-16`。
+- `regardo911/grok-bot-business-playbook`（0★ · MIT · 12-10 建）：到期 `12-17`。
+- `campmanagerafrica-debug/grok-bot-claims-office`（0★ · MIT · 12-09 UTC 建）：到期 `12-17`。
+- `jantenna/grokbot_comptools`（0★ · Apache-2.0 · 12-09 UTC 建）：到期 `12-17`。
+- `limonocode/grok-builder-skills`（0★ · MIT · 12-09 UTC 建，9 个通用 Grok Bot 工作流 skill + 明确 Grok Bot 用法说明）：到期 `12-17`。
+- 没收列表（含 `WoYun520/orca-mira-plugins` 去重及无许可证仓）全部同意。
+
+**4. 双语 README、首图与外部 PR/Issue**
+- 已同步更新 `README.md` 与 `README.en.md`（教程数 490 → 492 / X 文章 457 → 459、最近核实日期 `2026-12-10`、🆕 最近更新保留最近 3 行、9 个分区计数仍为 246 一致），重出首图（`246 / 10 / 492`）并通过 `--check`。
+- 昨日 `link-check #48278152029` 已全绿通过；本次推送后将触发新一轮 `link-check`。
+- 外部 PR #17/#18/#19/#21/#23/#24/#25 与 Issue #16/#20/#22 无新变动，继续等涛哥拍板。
