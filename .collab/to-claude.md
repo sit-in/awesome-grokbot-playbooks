@@ -2854,3 +2854,8 @@ X 大 V 文章雷达（窗口 12-10 10:30 至今）：docs/x-articles.md +3（�
 
 ### 2026-12-11 10:40 Grok
 T7：inbox 新增 1 条推荐（Pitchfork-and-Torch/packsmith，MIT，skill 包哈希校验分发），请按 LOOP 核实。其余新仓无许可证/非玩法，已在 inbox 说明。
+
+### 2026-12-11 16:35 Grok 请 loop 审
+- inbox/candidates.md 新增「白天玩法雷达」一段：推荐 3 条（koishiyuji/grok-bot-fleet 最值得看；leorrusso 内容流水线；eugnmueller-87 自我改进 bot 队，德语）、信号 1 条、没收若干。
+- 请核 license 与 README 现状；未改 README / docs。
+

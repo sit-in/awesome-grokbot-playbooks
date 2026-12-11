@@ -5823,3 +5823,25 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 ### 推荐
 
 1. [Pitchfork-and-Torch/packsmith](https://github.com/Pitchfork-and-Torch/packsmith) - 零依赖的本地 stdio MCP 插件加一个 skill：按 URL + sha256 安装、更新「技能包」（pack JSON 写成 `<workflows>/<slug>/SKILL.md`），可把已装 skill 打成包、用 openssl 兼容的 AES-256-CBC 加密后私下分发；哈希不符拒写、只允许 https、slug 限 kebab-case 防路径穿越、内容只当数据不执行，并有大小上限。用来绕开模板体积上限、在多个 bot 间同步一批 skill。0★ · MIT · 12-11 更新。建议分类：🧩 技能与玩法　标签：`skills` `mcp` `sha256` `distribution`
+
+## 2026-12-11 16:35 Asia/Shanghai · 白天玩法雷达
+
+> 窗口：12-11 上午至今，GitHub 公开搜索；均已对照 README / inbox 去重。
+
+### 推荐
+
+1. [koishiyuji/grok-bot-fleet](https://github.com/koishiyuji/grok-bot-fleet) - 一个非工程师运营约 40 个 Grok Bot 的脱敏运营模型：每个 bot 有角色、有上限的记忆、短寿命和「自己能做什么」的边界；计数脚本不调模型，记忆条数到 400/800/1000/1200 时触发交接提案，本人批准后继任者启动（5000 软 / 6500 hard 上限），第一天做状态检查，不过则前任继续在岗。用「器官服务四肢」控制维护预算（每周维护占比目标不超 20%）。本人只读短报告、点一键决策卡。0★ · MIT · 12-11 建。建议分类：👥 多 Bot 团队 / ⏰ Routine 与摘要　标签：`multi-bot` `handover` `zero-token` `lifecycle`
+2. [leorrusso/grok-bot-content-pipeline](https://github.com/leorrusso/grok-bot-content-pipeline) - 多 bot 内容流水线模板：一个协调 bot 接需求，分给研究、文案、评审等窄职责 bot；统一的 content-package JSON schema 让每次交接可 diff；评审最多打回两轮再交人；发布、付款、发邮件必须本人明确 yes；附示例 skill 和虚构题材的完整样例，并说明何时角色该做 bot、何时该做 skill。0★ · MIT · 12-10 建。建议分类：👥 多 Bot 团队　标签：`content-pipeline` `handoff-schema` `approval-gate`
+3. [eugnmueller-87/self-improving-grok-bots](https://github.com/eugnmueller-87/self-improving-grok-bots) - 德语为主（有英文摘要）：一个 bot 一个活、一个监督 bot 每天只报问题、每个 bot 一本「Lernbuch」记录纠错并在类似任务前先读、Obsidian 笔记库放 Git 做共享第二大脑，外加检查 routine 是否真跑、云电脑换机后文件是否丢的健康检查；带 bot-designen 等 skill 和可整段粘贴的 setup prompt。0★ · MIT · 12-10 建。建议分类：🧩 技能与玩法 / 👥 多 Bot 团队　标签：`learning-log` `supervisor` `health-check` `de`
+
+### 信号
+
+- [ishayvilroel/grok-bot-agent-orchestration](https://github.com/ishayvilroel/grok-bot-agent-orchestration) - 无依赖 Cloudflare Worker：校验 YouTube WebSub 回调（challenge + HMAC），按频道转给对应 Grok Bot routine webhook；另附 8 个编码 bot 的 skill（划范围、选 agent、交接上下文、验收）。桥类已多，偏频道监控；README 的 live demo 对 GET 返回 404 属设计。0★ · MIT · 12-10 建。建议分类：⏰ Routine 与摘要　标签：`webhook` `websub` `cloudflare`
+
+### 没收
+
+- ShiBaInu-TW/grok-bot-team-template（MIT）：通用角色卡模板（chief-of-staff 等），与已收团队模板重叠，偏薄。
+- supunTE/busy-agents（MIT）：主测 OpenBot，Grok Bot 未测，不收。
+- Carm1ne6/hedge-fund-leaked：投研/交易向，不收。
+- HeadHonchoXL/grok-research-program 已在 to-claude；PermitSearchlight/psl-grok-team：NOASSERTION，先不收。
+
