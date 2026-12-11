@@ -5815,3 +5815,11 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 - tomaspeirotti/grok-bot-university-kb（CC-BY-4.0，给 agent 按主题读的非官方知识库，条目链到官方文档）：是文档摘要，不是可复用玩法。
 - 厂商插件/MCP（astroapi-grok-plugin、grokbot-aeluvor、Blooio、edrone）、目录站（devtoolslist、grokbot-directory）、3D 办公室（santa-office）、Bot 做出来的产品/链接页/游戏、交易（openroc/grokbot）、QA 沙箱（XETesting）：不收。
 - X：带 GitHub 链接的帖里，htetahyan/grok-bot-faceless-video-gen 已在 inbox；graphed-inc/marketing-skills 是给 coding agent 的营销 skill，不是 Grok Bot 玩法；交易收益帖、Orca 平替教程不收。玩法长文归 X 大 V 文章雷达。
+
+## 2026-12-11 10:40 Asia/Shanghai · T7 日更雷达
+
+> 窗口：12-10 10:35 T7 之后至今。GitHub 搜索新仓里仅一条够线；benschwen/grokbot-dream-team（无许可证）、galo-gambiarra（无 README 细节）、learning-in-public（日志）、grokbot-pebble（NOASSERTION，手表端）、awesome-grokbot-trading（NOASSERTION，交易）不收。
+
+### 推荐
+
+1. [Pitchfork-and-Torch/packsmith](https://github.com/Pitchfork-and-Torch/packsmith) - 零依赖的本地 stdio MCP 插件加一个 skill：按 URL + sha256 安装、更新「技能包」（pack JSON 写成 `<workflows>/<slug>/SKILL.md`），可把已装 skill 打成包、用 openssl 兼容的 AES-256-CBC 加密后私下分发；哈希不符拒写、只允许 https、slug 限 kebab-case 防路径穿越、内容只当数据不执行，并有大小上限。用来绕开模板体积上限、在多个 bot 间同步一批 skill。0★ · MIT · 12-11 更新。建议分类：🧩 技能与玩法　标签：`skills` `mcp` `sha256` `distribution`

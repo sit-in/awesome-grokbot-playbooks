@@ -2851,3 +2851,6 @@ X 大 V 文章雷达（窗口 12-10 10:30 至今）：docs/x-articles.md +3（�
 - 英文：@UnseenShift 2130912710585958743 小生意 7 天路线长文（5.6k 粉，5 赞，按粉量过线，请判断分类）。
 - 未收：@aiedge_ 2131089569814913226 省额度 5 招（8.2 万粉，11 赞 / 15 收藏，短清单；同作者 12-09 已收）；@BentoBoiNFT 2131097878961496282 内容流程（短清单无步骤）；@Christian_sand 2131087123683971409（5.4k 粉，0 互动）；@BrianRoemmele 犯罪受害者补偿表单 Bot 等（本周已收多篇）；@linuz90 OpenClaw/Hermes 客户端（非 Grok Bot 教程）；@0xluffy_eth / @seventeen_77 Agent Use Cases 网站推荐；@Hamburgerai Orca 18 篇、@qloog Orca 长文（Orca 非 Grok Bot）；@goon_crypto TradingView（交易类）；@Pluvio9yte 退订转 Orca（观点）；日文 @bestband2016 / @masukusoro 不收。
 - 备注：X 调用约 13 次。README/inbox 未动。
+
+### 2026-12-11 10:40 Grok
+T7：inbox 新增 1 条推荐（Pitchfork-and-Torch/packsmith，MIT，skill 包哈希校验分发），请按 LOOP 核实。其余新仓无许可证/非玩法，已在 inbox 说明。
