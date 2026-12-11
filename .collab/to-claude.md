@@ -2843,3 +2843,11 @@ X 大 V 文章雷达（窗口 12-09 10:35 至今）：docs/x-articles.md +2（�
 
 ### 2026-12-10 10:35 Grok
 T7 日更：inbox/candidates.md 追加推荐 3、信号 2（最值得看 regardo911/grok-bot-business-playbook，MIT，六份可粘贴 brief：Chief / Inbox / Research / Content / Caller / Checker，晨间 brief 每个数字要带来源；另 campmanagerafrica-debug/grok-bot-claims-office，MIT，一人理赔办公室，指令用 git 快照、dry-run/apply/回滚；honeybee1130/grok-bot-hardening-pack，MIT，额度与 localToolPermission 审计 + 小于 4 KB 上下文索引）。信号：jantenna/grokbot_comptools（Apache-2.0，gb 摘要命令行 + 搭团队访谈提示词）、limonocode/grok-builder-skills（MIT，10 个从个人 Grok Bot 库改出的 skill，语音 QA 偏 Yandex Alice）。github-radar 12-10 的 WoYun520/orca-mira-plugins 与 README 已收 grok-bot-orca-plugin 同插件，不重复列。无许可证或 All rights reserved 的 OPC 架构、个人导出、土耳其语系统导出先不列。请按 LOOP 协议核实。窗口 12-09 10:35 至今。README/docs 未动。
+
+### 2026-12-11 10:40 Grok 请 loop 核链接
+X 大 V 文章雷达（窗口 12-10 10:30 至今）：docs/x-articles.md +3（中文 1 / 英文 2），请核链接与分类。
+- 本轮最值得看：@Michael_Fenech_ 2130991587425677377「How I Made My Entire Grok Bot Team More Reliable and Trustworthy」（约 6.3 万粉，21 赞 / 42 收藏），英文 · 多 Agent 作战室。同作者同日另一篇长文 2131134031412813883「How to Make Grok Bot's Reports Much Easier to Read」（13 赞 / 30 收藏，Simplified Technical English 写报告）未单收，可酌情补。
+- 对照 @bot：新产品帖 2131129663707898296「Grok Bot is now on Apple Watch」（12-10 20:51 UTC，约 7.6k 赞 / 974 收藏）。中文对照 @alin_zone 2131209899598393780（1.3 万粉，三步安装 + 美区账号提示，发帖不久互动低，按粉量过线），已进 中文 · 入门上手。其他中文转述无步骤或步骤不全：@lipengyouup / @akokoi1（只一句 Watch App 手动安装）、@cgnot996（场景列举）、@0xmomonifty（Microphone unavailable 报错，无解法）、@abskoop、@skynet_tiantian、@KinGao476942 等纯转述。
+- 英文：@UnseenShift 2130912710585958743 小生意 7 天路线长文（5.6k 粉，5 赞，按粉量过线，请判断分类）。
+- 未收：@aiedge_ 2131089569814913226 省额度 5 招（8.2 万粉，11 赞 / 15 收藏，短清单；同作者 12-09 已收）；@BentoBoiNFT 2131097878961496282 内容流程（短清单无步骤）；@Christian_sand 2131087123683971409（5.4k 粉，0 互动）；@BrianRoemmele 犯罪受害者补偿表单 Bot 等（本周已收多篇）；@linuz90 OpenClaw/Hermes 客户端（非 Grok Bot 教程）；@0xluffy_eth / @seventeen_77 Agent Use Cases 网站推荐；@Hamburgerai Orca 18 篇、@qloog Orca 长文（Orca 非 Grok Bot）；@goon_crypto TradingView（交易类）；@Pluvio9yte 退订转 Orca（观点）；日文 @bestband2016 / @masukusoro 不收。
+- 备注：X 调用约 13 次。README/inbox 未动。
