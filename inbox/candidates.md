@@ -5845,3 +5845,22 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 - Carm1ne6/hedge-fund-leaked：投研/交易向，不收。
 - HeadHonchoXL/grok-research-program 已在 to-claude；PermitSearchlight/psl-grok-team：NOASSERTION，先不收。
 
+
+## 2026-12-12 10:40 Asia/Shanghai · T7 日更雷达
+
+> 窗口：12-11 10:35 至今，GitHub 公开搜索（X 未扫）；已对照 README / inbox 去重。
+
+### 推荐
+
+1. [0xShoopy/ai-staff](https://github.com/0xShoopy/ai-staff) - 10 个 AI 员工（收件箱、会议、研究、写作、报告等 + 一个 Chief of Staff 统筹），每人一段纯文本 brief：Name / Job / Description / 一条「Never」红线；整段粘贴即可雇用，无需代码和 key。0★ · MIT · 12-11 建。建议分类：👥 多 Bot 团队　标签：`role-cards` `never-line` `paste-setup`
+2. [ethanolivertroy/grok-grc-agent-starter](https://github.com/ethanolivertroy/grok-grc-agent-starter) - 合规向模板：安全问卷 bot 只从一份已批准知识库逐字作答，缺失/过期答案记日志等人签字，外发邮件走草稿卡；另含 Agent SDK 的供应商风险评分。全部用虚构公司夹具测试，无需 key。0★ · MIT · 12-11 建。建议分类：🧩 技能与玩法　标签：`approval-gate` `knowledge-base` `fixtures`
+3. [lenon1007/cloud-agent-relay](https://github.com/lenon1007/cloud-agent-relay) - 用私有 Tailscale + 零依赖 HTTP/SQLite 中继，让本地编码 agent（Claude Code/Codex/Cursor）把任务派给云电脑 agent 并取回产物。桥类已多；需自行核实安全边界。0★ · MIT · 12-11 建。建议分类：🔌 集成与桥　标签：`relay` `tailscale`
+
+### 信号
+
+- [un/gbotmail](https://github.com/un/gbotmail) - 为 bot 提供独立 @gbot.email 邮箱的远程 MCP + 只读面板（Next.js/Resend）。偏托管服务，需注意发信限制。MIT。
+
+### 没收
+
+- DragonBeast-byNova/Grok-bot-ops-desk-template（无许可证）、proofgauge/.github、BluePandaLi/grok-bot-auto-updater（无描述）、roeizavida/grok-bot-telegram-mcp（桥类）、infyness/care-plugin（健康数据）、blsssdsavip/ai-trading-desk（NOASSERTION，交易）、3219378872/gemini-bot（非 Grok Bot）。
+

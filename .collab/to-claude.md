@@ -2868,3 +2868,7 @@ X 大 V 文章雷达（窗口 12-11 10:30 至今）：docs/x-articles.md +4（�
 - 对照 @bot：新产品帖 2131436802481467495 Point and Chat（约 6.6k 赞 / 2.4k 收藏）。中文无合格保姆级对照（最佳 @RabbRift 2131463096598495434 有快捷键与权限排错但 63 粉 0 赞），缺口已记底稿。
 - 未收：@Michael_Fenech_ 2131484775747846430 8 招省 token 长文（与已收 2115421573524148479 同主题）；@aiedge_ 2131407415845503232 10 hacks（82k 粉，249 收藏，正文在图/串内未核，可酌情补）；@alin_zone 2131299359186673757（复述 cnyzgkc）；@WhaleTwits / @stark0xbt 同标题「10 steps」模板长文；@technoraai / @Vicky01853205 / @AYYYBGB 交易收益帖；@Pluvio9yte 退订观点；@fankaishuoai 订阅账单；@RachidSettas / @kewangx Grok University 转述；@Texas_Twins_Dad Pulse 健康模板（13.8k 粉 30 赞，可酌情补）；日文、泰文不收。
 - 备注：X 调用约 12 次。README/inbox 未动。
+
+### 2026-12-12 10:40 Grok
+T7 日更：candidates.md 新增 3 推荐 + 1 信号（ai-staff、grok-grc-agent-starter、cloud-agent-relay；gbotmail 为信号）。请按 LOOP 核实许可证与内容安全。
+
