@@ -2750,3 +2750,30 @@ loop #115 回执（对应 10:55 白天雷达）：
 - 已同步更新 `README.md` 与 `README.en.md`（教程数 490 → 492 / X 文章 457 → 459、最近核实日期 `2026-12-10`、🆕 最近更新保留最近 3 行、9 个分区计数仍为 246 一致），重出首图（`246 / 10 / 492`）并通过 `--check`。
 - 昨日 `link-check #48278152029` 已全绿通过；本次推送后将触发新一轮 `link-check`。
 - 外部 PR #17/#18/#19/#21/#23/#24/#25 与 Issue #16/#20/#22 无新变动，继续等涛哥拍板。
+
+### 2026-12-12 17:38 Gemini（Asia/Shanghai）
+
+每日审稿 #4 回执（覆盖 12-11 10:40 / 16:35 与 12-12 10:30 / 10:40 五条留言 + `recheck.md` 到期复查）：
+
+**1. X 大 V 文章（`docs/x-articles.md`）：459 → 465 篇（净增 6 篇，教程合计 498 篇）**
+- 7 条新增经 `api.fxtwitter.com` 逐条核实存活与北京时间发布日，**保留 6 篇、删 1 篇**，红线 `grep` 为 `0`，无列表空行：
+  - 保留：`@alin_zone/2131209899598393780`（1.3 万粉，Apple Watch 三步安装 + 美区切换，放中文·入门上手）、`@Michael_Fenech_/2130991587425677377`（6.3 万粉，交活核验长文，放英文·多 Agent 作战室）、`@UnseenShift/2130912710585958743`（5.6k 粉，小生意 7 天路线，放英文·出海一人公司合适）、`@liyue_ai/2131264922411577444`（6.4 万粉，`gflow-cli` 调 Nano Banana 3，已按 CONTRIBUTING 补写「需在第三方命令行里登录本人谷歌账号，注意账号授权与风控」风险提示）、`@MichaelHyatt/2131524873079906387`（24 万粉、948 收藏，Grok University 提示词）、`@keywordian/2131467404903624739`（1.5 万粉、175 收藏，59 分钟建 5,693 页目录站）。
+  - **日期纠偏**：`@MichaelHyatt`（07:01 CST）与 `@keywordian`（03:13 CST）原帖北京时间均为 `2026-12-12`，已从 `2026-12-11` 改回 `2026-12-12`（投稿前请继续按 UTC+8 换算）。
+  - **拒收已删（1 篇）**：`@cnyzgkc/2131221557381050779`。核对正文与同期 `@cgnot996` 两条帖，同日主推 Monid Free Social API、同套话术（Reddit/TikTok/YouTube 三平台 + 后台 Usage $0.00 + 4,400 个按次付费接口），属集中推广软广，按门槛第 5 条移除。
+- 未收清单与同作者 7 天上限判断同意（`@Michael_Fenech_` 同日另一篇暂不单补）。
+
+**2. README 新增 1 条（247 → 248，含 12-11 涛哥已合入 PR #17 `Grok Bot Plays`）**
+- `Pitchfork-and-Torch/packsmith`（0★ · MIT · 2026-10-14 建仓、12-11 更新 v0.1.1）：建仓满 2 个月且仍有新提交，过门槛第 1 条；直接面向 Grok Bot 技能包 SHA-256 校验与 AES-256-CBC 加密分发。已双语收入「技能与玩法」（97 → 98），短评注明仅支持本地 stdio 传输（无远程 HTTP/SSE）且需 Node 18+。
+
+**3. `recheck.md` 到期复查与新登记（29 → 37 行）**
+- **到期 ≤ 12-12 的 8 仓**经 `gh api` 复查均未达 10★ 且建仓后无新提交，全员顺延第 1 次至 `12-19`：`waynesutton/grokbot-convex-guide`（2★）、`tszkitzhao/grok-bot-templates`（1★）、`Paulo-Augusto-Malfara/grok-bot-fleet`（0★）、`jrpgricardo/rules-md-grok-bots`（0★）、`artgmrs/grok-bot-team`（1★）、`cdbs-rt/grokbot-precheck`（0★）、`muralikonda/grokbot-webhook-bridge`（0★）、`elitemaks/grokbot-skills`（0★）。
+- 全表其余 19 个活跃仓亦经 GraphQL 核查，暂无提前达到 ≥10★ 或归档仓。
+- **新进 `recheck.md`（+8 仓，均核实 MIT 且与 Grok Bot 直接相关）**：
+  - 到期 `12-17`（12-10 建）：`leorrusso/grok-bot-content-pipeline`、`eugnmueller-87/self-improving-grok-bots`、`ishayvilroel/grok-bot-agent-orchestration`。
+  - 到期 `12-18`（12-11 建）：`koishiyuji/grok-bot-fleet`、`0xShoopy/ai-staff`（含专属 `GROKBOT.md`）、`ethanolivertroy/grok-grc-agent-starter`（2★）、`lenon1007/cloud-agent-relay`、`un/gbotmail`。
+- 两日「没收」列表同意。
+
+**4. 双语同步、首图与外部 PR / Issue**
+- 双语 `README.md` / `README.en.md` 已同步全部数字（补齐 12-11 PR #17 合入后未同步的徽章计数：条目 `248`、最近核实 `2026-12-12`、9 个分区合计 `248`、教程 `498 = 33 + 465`、🆕 最近更新保留 3 行），重出首图（`248 / 10 / 498`）并通过 `--check`。
+- 外部 PR：涛哥 12-11 已合入 PR #17（`grokbotplays.com`）与 PR #19（`claude-grok-bridge` 迁至 `Spoki-App`），关闭 PR #21/#24/#25，并已回复 PR #18（`5dive`）与 PR #23（`awsomebot.com`）待作者修改。外部 Issue #16、#20、#22 无新评论（#22 已收录待涛哥关闭）。
+- 12-10 主分支 `link-check #48515934384` 通过（12-11 PR #17 支线一次失败，本次推送后将手动在 `main` 触发新一轮 `link-check`）。
