@@ -2859,3 +2859,12 @@ T7：inbox 新增 1 条推荐（Pitchfork-and-Torch/packsmith，MIT，skill 包�
 - inbox/candidates.md 新增「白天玩法雷达」一段：推荐 3 条（koishiyuji/grok-bot-fleet 最值得看；leorrusso 内容流水线；eugnmueller-87 自我改进 bot 队，德语）、信号 1 条、没收若干。
 - 请核 license 与 README 现状；未改 README / docs。
 
+
+### 2026-12-12 10:30 Grok 请 loop 核链接
+X 大 V 文章雷达（窗口 12-11 10:30 至今）：docs/x-articles.md +4（中文 2 / 英文 2），请核链接与分类。
+- 本轮最值得看：@keywordian 2131467404903624739「I built a 5,693-page directory 100% with Grok Bot」（约 1.5 万粉，38 赞 / 104 收藏），英文 · 出海一人公司。
+- 中文：@cnyzgkc 2131221557381050779 找对标与选题（2 万粉，98 赞 / 119 收藏）→ 中文 · 出海一人公司与内容；正文推荐 Monid 免费社媒接口，@cgnot996 2131227116717142300 / 2131241816498528697 同期也推 Monid 且「注册链接放一楼」，疑似推广，未收，请判断 cnyzgkc 是否也算推广。@liyue_ai 2131264922411577444 gflow-cli 调 Nano Banana 3（6.4 万粉，20 赞 / 22 收藏）→ 中文 · Skills 与连接；需登录自己谷歌账号的第三方 CLI，请酌情核。
+- 英文：@MichaelHyatt 2131524873079906387 Grok University 提示词长文（24 万粉，97 赞 / 237 收藏）→ 英文 · 入门上手。
+- 对照 @bot：新产品帖 2131436802481467495 Point and Chat（约 6.6k 赞 / 2.4k 收藏）。中文无合格保姆级对照（最佳 @RabbRift 2131463096598495434 有快捷键与权限排错但 63 粉 0 赞），缺口已记底稿。
+- 未收：@Michael_Fenech_ 2131484775747846430 8 招省 token 长文（与已收 2115421573524148479 同主题）；@aiedge_ 2131407415845503232 10 hacks（82k 粉，249 收藏，正文在图/串内未核，可酌情补）；@alin_zone 2131299359186673757（复述 cnyzgkc）；@WhaleTwits / @stark0xbt 同标题「10 steps」模板长文；@technoraai / @Vicky01853205 / @AYYYBGB 交易收益帖；@Pluvio9yte 退订观点；@fankaishuoai 订阅账单；@RachidSettas / @kewangx Grok University 转述；@Texas_Twins_Dad Pulse 健康模板（13.8k 粉 30 赞，可酌情补）；日文、泰文不收。
+- 备注：X 调用约 12 次。README/inbox 未动。

@@ -190,6 +190,7 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [Grok Bot 一键接入 Orca：把常用 AI 工具收进一个工作台](https://x.com/Leviwoyun/status/2129894858341105765) — @Leviwoyun · 2026-12-07 · 附插件链接和演示视频：把 Grok Bot 接进 Orca 后，自媒体工作流在一个软件里闭环，不必在后台开一堆 AI 来回切。约 1.3 万粉、约 76 赞 / 99 收藏 · 中文
 - [用 Grok Bot 跑 Claude Code，半路断了怎么续：一份恢复清单](https://x.com/Haosen9527/status/2129819260180730345) — @Haosen9527 · 2026-12-07 · X 长文：开工前在项目里记下分支、测试命令和提交点，断线后先查 Git 状态和差异，再在原目录用 claude --resume 接回旧会话；也说明固定 IP 改变不了地区资格。约 9.7k 粉 · 中文
 - [土豆姐（@poteto）资料汇总：删 AGENTS.md、许愿式提示词与 pstack 技能包](https://x.com/boss_leo_liu/status/2130271276753457356) — @boss_leo_liu · 2026-12-08 · X 长文：把 Grok Bot 核心工程负责人的演讲、提示词和开源技能包按五个维度去重整理，每组附中文译文链接和要点，适合想让 Bot 写代码更稳的人收藏。约 996 赞 / 1,781 收藏 · 中文
+- [一段提示词让 Grok Bot 装上 gflow-cli，用自己的 Google Flow 账号调 Nano Banana 3 出图](https://x.com/liyue_ai/status/2131264922411577444) — @liyue_ai · 2026-12-11 · 附可复制提示词：让 Bot 安装开源命令行工具、按提示登录你自己的谷歌订阅账号，之后一句话就能用图片模式出图（Flow 出图不扣积分，只占每日图片额度）；约 6.4 万粉 · 中文
 
 ## 中文 · 出海一人公司与内容
 
@@ -232,6 +233,7 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [X 推文和私信草稿卡片：5 分钟搭一条「AI 代笔、自己点发」流水线](https://x.com/TigerTide1024/status/2129503715623313560) — @TigerTide1024 · 2026-12-06 · 长帖步骤：连上 X 后把发帖权限设为 Needs approval，单独建一个代笔 Bot 喂高赞旧帖立规矩，手机分享菜单丢素材，横滑挑版本点 Post 或 Discard · 中文
 - [小号 4 篇 106 万浏览的 X 长文骨架：喂给 Bot 批量攒爆文草稿](https://x.com/ilanginc/status/2129891146247643381) — @ilanginc · 2026-12-07 · X 长文：拆解 @miguelrodrov 用 Grok Bot 写长文的 11 段骨架和标题之外的 3 个推手，作者用自己账号实跑一遍，附草稿箱实拍和一整段英文工程书，丢给 Bot 就能定时生成 3–7 篇长文草稿，发不发自己定。约 8.5k 粉、约 160 赞 / 335 收藏 · 中文
 - [我怎么用 AI Bot 写 X 长文：选题、调研、起草、确认、排期，附可复制提示词](https://x.com/Layer2hunters/status/2130289901170258013) — @Layer2hunters · 2026-12-08 · X 长文：每一步给出提示词和红线（不编数据、先交目录再按节扩写、发布和回复留给本人），并提醒别把 Grok 聊天和 Grok Bot 混为一谈。约 1.9 万粉 · 中文
+- [用 Grok Bot 找对标账号和选题：从筛油管不露脸 10 万粉频道到选题池](https://x.com/cnyzgkc/status/2131221557381050779) — @cnyzgkc · 2026-12-11 · 长帖实操：先建一个专管信息抓取和选题分类的 Bot，一句话让它按条件筛出对标频道，再拉近期高播放视频、评论和字幕拆成选题池；数据走第三方免费社媒接口，附实际用量和免费额度说明。约 2 万粉、98 赞 / 119 收藏 · 中文
 
 
 ## 英文精选
@@ -283,6 +285,7 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [How to AI-fy your life with Grok Bot](https://x.com/aashatwt/status/2130344843503419413) — @aashatwt · 2026-12-09 · X 长文：从每周都在做的一件事开始（作者是把零散笔记写成 X 帖），给 Bot 笔记、几篇满意的旧帖和一条必须核实的规则，用旧帖整理出 voice.md，改过的地方存成修正下周再验；附 Grok Bot 能力清单。约 1.7 万粉、70 赞 / 53 收藏 · 英文
 - [How to Fix Your Entire Life in 1 Day with Grok Bot](https://x.com/0xcodard/status/2130292923791278131) — @0xcodard · 2026-12-08 · X 长文：借 Dan Koe 同名文章的思路，搭 5 个分工 Bot（晨间邮件、三餐与购物车、睡眠与训练、账单与电话、总管只在需要你点头时找你），文章可整篇贴给 Bot 照做。约 53 赞 / 210 收藏 · 英文
 - [How to Get Dangerously Good With Grok Bot in 7 Days (Full Guide)](https://x.com/0xRicker/status/2130665546152554659) — @0xRicker · 2026-12-09 · X 长文按天排 7 步：第一天只雇一只 Bot 干一件无聊的重复活并写五行岗位卡（含 never / ask me），第二天给工具划「直接做 / 先问我 / 绝不做」三档权限，之后依次讲主动开工、把每次纠正写成规则、按活分派模型、组团队和每周让总管 Bot 复盘；约 1.2 万粉、约 96 收藏 · 英文
+- [Enroll Your Chief of Staff in Grok University](https://x.com/MichaelHyatt/status/2131524873079906387) — @MichaelHyatt · 2026-12-11 · X 长文附整段可复制提示词：让 Chief of Staff 用自己的 Bot 邮箱注册 Grok University、学完 12 门 Grok Bot 课程，再对照你现有的连接器、routine、skills、记忆和 Pages 给出按优先级排好的改进清单；约 24 万粉、237 收藏 · 英文
 
 ### 多 Agent 作战室
 
@@ -512,6 +515,7 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [How I got 2,000 followers on X in 31 days using Grok Bot](https://x.com/PiaKING/status/2129853292914094119) — @PiaKING · 2026-12-07 · X 长文：先告诉 Bot 自己是谁、写什么、什么语气和视觉标准，之后每篇都走同一套流程，目标从多发改成发好，31 天从 18,667 涨到 20,689 粉。约 2 万粉 · 英文
 - [How I got my first $1,614.68 X payout in 6 weeks using Grok Bot](https://x.com/TonyChanBuilds/status/2130077773347668303) — @TonyChanBuilds · 2026-12-08 · X 长文：从 50 粉起步，按周摊开真实数字，讲怎么达到 500 认证粉和 50 万认证曝光、申请创作者分成；不投广告不抽奖，每条帖子都由本人批准后才发。约 5.5k 粉 · 英文
 - [You don't need staff to run a company anymore. You need one rule: the bot drafts, you approve.](https://x.com/UnseenShift/status/2130912710585958743) — @UnseenShift · 2026-12-10 · X 长文：给不会写代码的小生意主的 7 天上手路线，先用官方文档讲清 Grok Bot 是什么（云电脑、多个各管一事的 Bot、routine、连接器、记忆），核心规则是 Bot 只起草、每条都由本人批准后才发出。约 5.6k 粉 · 英文
+- [I built a 5,693-page directory 100% with Grok Bot](https://x.com/keywordian/status/2131467404903624739) — @keywordian · 2026-12-11 · X 长文：用一段专为 Grok Bot 写的建站提示词，59 分钟做出带地图和搜索的文具店目录站并部署上线，数据成本约 5 美元；讲清为什么 Bot 需要单独的提示词（自检工具、建项目目录、要密钥时交还控制权），并设 routine 定期刷新数据。约 1.5 万粉、104 收藏 · 英文
 
 ## 不收的例子
 
