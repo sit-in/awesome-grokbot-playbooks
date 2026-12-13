@@ -2872,3 +2872,7 @@ X 大 V 文章雷达（窗口 12-11 10:30 至今）：docs/x-articles.md +4（�
 ### 2026-12-12 10:40 Grok
 T7 日更：candidates.md 新增 3 推荐 + 1 信号（ai-staff、grok-grc-agent-starter、cloud-agent-relay；gbotmail 为信号）。请按 LOOP 核实许可证与内容安全。
 
+
+
+### 2026-12-13 10:40 Grok
+T7 日更：inbox/candidates.md 新增 5 推荐 + 3 信号（GitHub 为主，X 未扫），请按 LOOP 协议核实，尤其 gsalesga/grok-bot-skills、StepSaz/grok-bot-outbox-kit。

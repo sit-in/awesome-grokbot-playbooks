@@ -5864,3 +5864,26 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 
 - DragonBeast-byNova/Grok-bot-ops-desk-template（无许可证）、proofgauge/.github、BluePandaLi/grok-bot-auto-updater（无描述）、roeizavida/grok-bot-telegram-mcp（桥类）、infyness/care-plugin（健康数据）、blsssdsavip/ai-trading-desk（NOASSERTION，交易）、3219378872/gemini-bot（非 Grok Bot）。
 
+
+
+## 2026-12-13 10:40 Asia/Shanghai · T7 日更雷达
+
+> 窗口：12-12 10:30 至今，GitHub 公开搜索（X 未扫）；已对照 README / inbox 去重。理由据仓库描述，待 Claude 核实。
+
+### 推荐
+
+1. [gsalesga/grok-bot-skills](https://github.com/gsalesga/grok-bot-skills) - 可复用 Grok Bot skills + prompt 模板，附仅用标准库的确定性校验器，面向多 Agent 工作流。0★ · MIT · 12-12 建。建议分类：🧩 技能与玩法　标签：`skills` `validator`
+2. [StepSaz/grok-bot-outbox-kit](https://github.com/StepSaz/grok-bot-outbox-kit) - webhook 触发的只读研究 agent + GitHub outbox 协议、CLI 客户端、威胁模型与 skills。偏桥类但带安全说明。MIT · 12-12 建。建议分类：🔌 集成与桥　标签：`webhook` `threat-model`
+3. [maziiiarkrm/grok-bot-x-growth](https://github.com/maziiiarkrm/grok-bot-x-growth) - X 增长插件：14 个 skill、多 bot 蓝图、8 个行业包与 Python 校验器，强调仅草稿、人工把关。MIT · 12-12 建。建议分类：🧩 技能与玩法　标签：`x-growth` `draft-only` `human-in-loop`
+4. [0xShoopy/grokjobs](https://github.com/0xShoopy/grokjobs) - 50 个岗位各配一个 Grok Bot，一句 prompt 即可雇用；与已推荐的同作者 ai-staff 同系列。MIT · 12-13 建。建议分类：👥 多 Bot 团队　标签：`role-cards`
+5. [darinrmcclure/double-star-skills](https://github.com/darinrmcclure/double-star-skills) - 两个 Grok Bot skill（Munger This、Perfect Pitch）。MIT · 12-12 建。建议分类：🧩 技能与玩法　标签：`skills`
+
+### 信号
+
+- [ClickClickNick/grokbot-templates](https://github.com/ClickClickNick/grokbot-templates) - Grok Bot 模板/目录/市场站点清单，可作外部链接来源；无许可证。
+- [pjcoding/weixin-grokbot-bridge](https://github.com/pjcoding/weixin-grokbot-bridge) - 微信 ↔ Grok Bot Cloudflare Workers 桥（MCP + HMAC webhook），中文用户相关，桥类已多。MIT。
+- [itouch2/dotway-grok-bot-plugin](https://github.com/itouch2/dotway-grok-bot-plugin)、[xfreeze2/agent-inbox](https://github.com/xfreeze2/agent-inbox)（Apache-2.0）、[LaplaceYoung/savegrokbot](https://github.com/LaplaceYoung/savegrokbot)（数据导出，MIT；注意隐私）：偏单点工具，观望。
+
+### 没收
+
+- 黑客松作品（cyncedin/level-one、sonozaki7/GrokMingle、barramee27/doolae 等）、head77x/grok-bot-factory（无描述）、Stayacl/grok-bot-trading-desk（交易）、kosy27/telegram-grok-bot（非同类）、wyattwlff-afk 个人主页、无描述/无许可证的零散仓。
