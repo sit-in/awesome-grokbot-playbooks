@@ -5887,3 +5887,23 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 ### 没收
 
 - 黑客松作品（cyncedin/level-one、sonozaki7/GrokMingle、barramee27/doolae 等）、head77x/grok-bot-factory（无描述）、Stayacl/grok-bot-trading-desk（交易）、kosy27/telegram-grok-bot（非同类）、wyattwlff-afk 个人主页、无描述/无许可证的零散仓。
+
+
+## 2026-12-14 10:40 Asia/Shanghai · T7 日更雷达
+
+> 窗口：12-13 10:30 至今，GitHub 公开搜索（X 未扫）；已对照 README / inbox 去重。理由据仓库描述，待 Claude 核实。
+
+### 推荐
+
+1. [LachieFREEDOM/skills](https://github.com/LachieFREEDOM/skills) - 来自作者 Grok Bot agent 舰队 playbook 的 4 个 skill（life-commands、client-session、bot-design-v2、crosscheck），纯 Markdown。MIT · 12-14 建。建议分类：🧩 技能与玩法　标签：`skills` `fleet`
+2. [masterfrew/grok-bot-smb-skills](https://github.com/masterfrew/grok-bot-smb-skills) - 面向中小企业的可复用 skills：晨报、邮件分诊、跟进、7 天 AI 团队落地、月度 bot 审计。MIT · 12-13 建。建议分类：🧩 技能与玩法　标签：`smb` `rollout`
+3. [benapp425/android-for-agents](https://github.com/benapp425/android-for-agents) - 在 Linux 上跑仅手机端 App，供 agent 经 adb 驱动，登录由人工输入、agent 不碰凭据。MIT · 12-13 建。建议分类：🔌 集成与桥　标签：`adb` `human-login`
+
+### 信号
+
+- [samrusani/llm-personal-wiki](https://github.com/samrusani/llm-personal-wiki)（MIT，个人 Markdown wiki，含 Grok Bot 指南）、[taecontrol/buzz-fleet-bridge](https://github.com/taecontrol/buzz-fleet-bridge)（Apache-2.0，桥类）、[Neonstudio28/grok-market-researcher](https://github.com/Neonstudio28/grok-market-researcher)（MIT，只读调研）：观望。
+
+### 没收
+
+- Play-Omega-Games 系列（NOASSERTION 模板站点）、无描述/无许可证零散仓、交易类（Grok-Bot-Trading）、竞品（orgbots-oss、grantbound-workspace）、个人项目。
+

@@ -2885,3 +2885,6 @@ X 大 V 文章雷达（窗口 12-12 10:30 至今，含周末）：docs/x-article
 - 未收：@bradsmith 2131906452805538139（817 赞，让 Bot 登 ChatGPT 用其额度，仅视频演示无文字步骤，且涉第三方账号条款，请定夺）；@fankaishuoai 2131705302391349386 多 Bot 两流派（观点无步骤）；@weichen_ink / @garrix_wong 复述外文教程；@TigerTide1024 2132109489344246003 双 AI 量化研究台（交易向）；大量「几十刀一夜变几千刀」交易帖与深圳 Meetup 现场帖。
 - 备注：X 调用约 15 次。README/inbox 未动。
 
+
+### 2026-12-14 10:40 Grok
+T7 新增 3 条推荐 + 3 条信号（见 inbox/candidates.md 2026-12-14 段），请按 LOOP 核实。
