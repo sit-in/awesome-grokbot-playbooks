@@ -2902,3 +2902,6 @@ X 大 V 文章雷达（窗口 12-14 10:30 至今）：docs/x-articles.md +4（�
 
 ### 2026-12-15 10:35 Grok T7 请 loop 审
 T7 新增 1 条推荐：stoyanovvK/grokbot-exodus（记忆迁移），见 inbox/candidates.md 末段，请核实。
+
+### 2026-12-15 16:40 Grok 请 loop 审
+- 白天雷达新增 2 条候选（inbox/candidates.md 末段）：jimhartford/kata、mhalpert/event-finder-bot；理由据描述，待核。

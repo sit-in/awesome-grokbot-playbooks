@@ -5938,3 +5938,17 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 ### 没收
 
 - CardOffers、vending 模拟、Robinhood 终端、android 预览、bot-mascot 等非同类或无描述仓；aidonerightcorp 目录类沿用前述判断。
+
+
+## 2026-12-15 16:40 Asia/Shanghai · 白天玩法雷达
+
+> 窗口：12-15 起新建仓，GitHub 公开搜索（X 未扫）；已对照 README / inbox 去重。理由据仓库描述，待 Claude 核实。
+
+### 推荐
+
+1. [jimhartford/kata](https://github.com/jimhartford/kata) - 跨 Cursor / Claude Code / Codex / Grok Build 等的可移植 skills 插件，7 个 skills 覆盖 agent loop、harness、crew、bot 与安全自治设计。MIT · 12-15 建。建议分类：🧩 技能与玩法　标签：`skills` `agent-loop`
+2. [mhalpert/event-finder-bot](https://github.com/mhalpert/event-finder-bot) - 可分享的 Grok Bot 模板：查找、规划、跟踪本地活动，规则全是可见文件，无个人数据。MIT · 12-15 建。建议分类：🧩 技能与玩法　标签：`template` `routine`
+
+### 没收
+
+- grok-motion-kit（许可证不明）、cloudia、archie-bot、grokbotscribe、flagship-coach-ops（演示）、specialized-grok-bot-agents（无许可证）、monetizacion-desde-argentina（非同类）。
