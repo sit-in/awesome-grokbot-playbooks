@@ -5907,3 +5907,21 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 
 - Play-Omega-Games 系列（NOASSERTION 模板站点）、无描述/无许可证零散仓、交易类（Grok-Bot-Trading）、竞品（orgbots-oss、grantbound-workspace）、个人项目。
 
+
+## 2026-12-15 10:29 Asia/Shanghai · 白天玩法雷达
+
+> 窗口：12-14 起新建仓，GitHub 公开搜索（X 未扫）；已对照 README / inbox 去重。理由据仓库描述，待 Claude 核实。
+
+### 推荐
+
+1. [prive8/grokbot-slip-public](https://github.com/prive8/grokbot-slip-public) - 经 Agent Client Protocol 让 Grok Build、Grok Bot、Hermes、OpenClaw 互相交接任务（跨 harness 多 agent）。MIT · 12-14 建。建议分类：🔌 集成与桥　标签：`acp` `multi-agent`
+2. [Chatbase-co/cx-engineering-skills](https://github.com/Chatbase-co/cx-engineering-skills) - 45 个客服类 skills，用于审计 AI 客服 agent、修复知识库等，兼容 Claude Code / Codex / Grok Bot。MIT · 12-14 建。建议分类：🧩 技能与玩法　标签：`skills` `support`
+3. [jdstr86/ai-team-hub](https://github.com/jdstr86/ai-team-hub) - 在一个 Telegram 群里管理多 bot 团队（Grok/Gemini/Claude），带本地面板。MIT · 12-14 建。建议分类：🤝 多 Agent 协作　标签：`telegram` `multi-bot`
+
+### 信号
+
+- [guate6/grok-bot-team-playbook](https://github.com/guate6/grok-bot-team-playbook)（CC-BY-4.0，无描述，疑似团队 playbook，需看内容）、[ismael-joffroy-chandoutis/always-on-agents-lock-in-2026](https://github.com/ismael-joffroy-chandoutis/always-on-agents-lock-in-2026)（CC-BY-SA，常驻 agent 可迁移性对比）、[windrose-ai/remote](https://github.com/windrose-ai/remote)（agent 画像+规则+skills 定义，无许可证）：观望。
+
+### 没收
+
+- aidonerightcorp 目录类、monalisaalesa 加密、无描述/无许可证零散仓、个人展示/非同类项目。

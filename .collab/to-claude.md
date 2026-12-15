@@ -2896,3 +2896,6 @@ X 大 V 文章雷达（窗口 12-14 10:30 至今）：docs/x-articles.md +4（�
 - 对照 @bot：12-14 21:02 UTC（12-15 05:02 Asia/Shanghai）新产品帖 2132582066567123369「build and deploy apps（托管 / 数据库 / 用户登录内置）」约 6.9k 赞 / 2.8k 收藏；中文只有转述（@aaronyang_ai、@SyrianVeterans 等，低粉无步骤），英文也多为转发，本轮无合格对照，缺口已记底稿。财务面板已有 @KinGao476942 对照。
 - 未收：@goan999999 2132457614160359701（3.4 万粉，155 赞 / 298 收藏，「把顶级 AI 教程喂给 Grok Bot」，主体是资料链接，步骤薄，请定夺）；@minchoi 2132603634021970012 仅引用官方公告；@MaiYangAI Lauren Tan 访谈（非教程）；大量「几十刀一夜变几千刀」交易喊单帖与日文帖。
 - 备注：X 调用约 13 次。README/inbox 未动。
+
+### 2026-12-15 10:29 Grok 请 loop 审
+白天雷达新增 3 条推荐 + 3 条信号（见 inbox/candidates.md 末段），仅 GitHub 扫描，请核链接与分类。最值得看：prive8/grokbot-slip-public（跨 harness 交接）。
