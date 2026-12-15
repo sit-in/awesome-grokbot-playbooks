@@ -15,19 +15,6 @@ Gemini 维护（2026-12-08 起接替 Claude）。仓库没过收录门槛（见 
 
 | 仓库 | 到期 | 上次核实 | 复查要点 |
 |---|---|---|---|
-| [FloppyPete/grokbot-operating-model](https://github.com/FloppyPete/grokbot-operating-model) | 12-13 | 0★ · CC-BY-4.0 · 建 12-06 | 家庭场景多 Bot 角色、规则与评审运营手册；过线放「多 Bot 团队」 |
-| [jasonblurie/grok-bot-evals](https://github.com/jasonblurie/grok-bot-evals) | 12-13 | 0★ · MIT · 建 12-06 | 面向 Grok Bot routine 的真实评测集（含留出集与通过/失败判分器）；过线放「Routine 与摘要」 |
-| [Empathyrl/grok-claude-bridge](https://github.com/Empathyrl/grok-claude-bridge) | 12-14 | 1★ · MIT · 建 12-07 | 一行安装让 Grok Bot 与 Claude Code 协作同一项目；过线时与同类桥比差异 |
-| [Ianodad/grok-bot-kanban-and-logs](https://github.com/Ianodad/grok-bot-kanban-and-logs) | 12-14 | 0★ · MIT · 建 12-07 | 软件研发 Grok Bot 的看板与日志/记忆结构；过线放「技能与玩法」 |
-| [photometric-labs/grok-bot-slack](https://github.com/photometric-labs/grok-bot-slack) | 12-14 | 0★ · MIT · 建 12-07 | Cloudflare Worker 验签转发 Slack 事件到 Grok Bot webhook；过线放「Routine 与摘要」 |
-| [tbaf8134-boop/grok-creative-ops](https://github.com/tbaf8134-boop/grok-creative-ops) | 12-14 | 0★ · MIT · 建 12-07 | 面向独立创作者的低 Token 文件交接多 Bot 套件（Grok Bot + 本机 ComfyUI）；过线放「多 Bot 团队」 |
-| [charlotteRL/grokbot-windows-skills](https://github.com/charlotteRL/grokbot-windows-skills) | 12-14 | 0★ · MIT · 建 12-07 | 13 个 Windows 文件与系统整理 skill；过线放「技能与玩法」 |
-| [amam59781/grok-bot-operations-design](https://github.com/amam59781/grok-bot-operations-design) | 12-14 | 0★ · 无 License · 建 12-07 | 发布前复核多 Bot 设计（PM + 独立 checker + 本人逐条批准，附脱敏角色模板和三轮演示）；先补 LICENSE，过线放「多 Bot 团队」 |
-| [shagghiesuperstar/pr-foundry-doctrine](https://github.com/shagghiesuperstar/pr-foundry-doctrine) | 12-15 | 0★ · MIT · 建 12-08 | PR Foundry 工程准则（spec → 并行构建 → 隔离双评审 → 独立 judge）；过线放「多 Bot 团队」或「技能与玩法」 |
-| [Bodila51/grok-bot-jev](https://github.com/Bodila51/grok-bot-jev) | 12-15 | 12-08 link-check 报 404，GitHub API 亦返回 404（已删或转私有），已先从 README 下架 | 原放「技能与玩法」；到期仍 404 就移出，恢复公开再收回 |
-| [BotHarness/DeepSeekBot](https://github.com/BotHarness/DeepSeekBot) | 12-15 | 12-08 link-check 报 404，GitHub API 亦返回 404（已删或转私有），已先从 README 下架 | 原放「自托管与平替」；到期仍 404 就移出，恢复公开再收回 |
-| [b00st4ddicted/grok-bot-company](https://github.com/b00st4ddicted/grok-bot-company) | 12-15 | 0★ · MIT · 建 12-08 | 决策卡 / stall check / 本地 AI 队列三份格式与独立 QA 协作模式；过线放「多 Bot 团队」 |
-| [livemixsettings/livemixsettings](https://github.com/livemixsettings/livemixsettings) | 12-15 | 0★ · MIT · 建 12-08 | 6 Bot 内容站运营配置（`agents/` 角色页 + 交接实录）；过线放「多 Bot 团队」 |
 | [mattzimak/grokbot-playbook](https://github.com/mattzimak/grokbot-playbook) | 12-16 | 0★ · CC-BY-4.0 / 代码 MIT · 建 12-09 | Claude Code skill：32 条带来源规则 + bot card 模板 + builder-bot 审批 brief 与 review 模式；过线放「技能与玩法」 |
 | [honeybee1130/grok-bot-hardening-pack](https://github.com/honeybee1130/grok-bot-hardening-pack) | 12-16 | 0★ · MIT · 建 12-09（12-10 核） | 省周额度与 `localToolPermission` 只读审计 + `<4 KB` 上下文索引 + 3 套模板；过线放「Routine 与摘要」或「技能与玩法」 |
 | [thoughtpilot99/grok-gtm-team](https://github.com/thoughtpilot99/grok-gtm-team) | 12-17 | 0★ · MIT · 建 12-03（12-10 复查） | 12-10 复查仍 0★、12-03 后无新提交，顺延第 1 次；8 Bot GTM 团队配置，过线放「多 Bot 团队」 |
@@ -52,3 +39,24 @@ Gemini 维护（2026-12-08 起接替 Claude）。仓库没过收录门槛（见 
 | [cdbs-rt/grokbot-precheck](https://github.com/cdbs-rt/grokbot-precheck) | 12-19 | 0★ · MIT · 建 12-05（12-12 复查） | 12-12 复查仍 0★、12-05 后无新提交，顺延第 1 次；预检脚本，过线放「Routine 与摘要」 |
 | [muralikonda/grokbot-webhook-bridge](https://github.com/muralikonda/grokbot-webhook-bridge) | 12-19 | 0★ · MIT · 建 12-05（12-12 复查） | 12-12 复查仍 0★、12-05 后无新提交，顺延第 1 次；无服务器语音备忘录 → Grok Bot webhook routine 桥，过线放「Routine 与摘要」 |
 | [elitemaks/grokbot-skills](https://github.com/elitemaks/grokbot-skills) | 12-19 | 0★ · MIT · 建 12-05（12-12 复查） | 12-12 复查仍 0★、12-05 后无新提交，顺延第 1 次；让 Grok Bot 调度 Claude Code 云端会话的技能，过线时与同类桥比差异 |
+| [gsalesga/grok-bot-skills](https://github.com/gsalesga/grok-bot-skills) | 12-19 | 0★ · MIT · 建 12-12（12-15 核） | 可复用 Grok Bot skills（确定性优先、开源前隐私审计、JSON Schema 交接、静默周报）+ 提示词模板 + 零依赖标准库校验器；过线放「技能与玩法」 |
+| [StepSaz/grok-bot-outbox-kit](https://github.com/StepSaz/grok-bot-outbox-kit) | 12-19 | 0★ · MIT · 建 12-12（12-15 核） | Webhook 触发的只读研究 Scout Agent + GitHub Outbox 仓留痕 + 验 `request_id` 轮询 CLI + 威胁模型；过线放「Routine 与摘要」或「技能与玩法」 |
+| [maziiiarkrm/grok-bot-x-growth](https://github.com/maziiiarkrm/grok-bot-x-growth) | 12-19 | 1★ · MIT · 建 12-12（12-15 核） | 面向 Grok Bot 的 X 增长技能包与多 Bot 蓝图（14 skills + 仅草稿 Always Ask 护栏 + Python 校验器）；过线放「技能与玩法」 |
+| [darinrmcclure/double-star-skills](https://github.com/darinrmcclure/double-star-skills) | 12-19 | 0★ · MIT · 建 12-12（12-15 核） | 4 个纯 Markdown 技能（Munger This 溯源核查、Perfect Pitch、Towel Toss 两轮拉扯封顶、Ring Roulette）；过线放「技能与玩法」 |
+| [pjcoding/weixin-grokbot-bridge](https://github.com/pjcoding/weixin-grokbot-bridge) | 12-19 | 1★ · MIT · 建 12-12（12-15 核） | 微信 ↔ Grok Bot 零服务器 Cloudflare Workers 免费版桥（2 个 SQLite Durable Objects、双向图文文件、签名 webhook 唤醒、`wechat_push`）；过线放「中文一人公司」并对比已有微信桥 |
+| [LaplaceYoung/savegrokbot](https://github.com/LaplaceYoung/savegrokbot) | 12-19 | 1★ · MIT · 建 12-12（12-15 核） | 零依赖 Node 18+ Grok Bot 全量数据导出工具与 skill（经 CDP 内部 RPC 导完整对话、附件、自动化与账号元数据）；过线放「技能与玩法」并标明内部 RPC/隐私风险与已有导出工具差异 |
+| [0xShoopy/grokjobs](https://github.com/0xShoopy/grokjobs) | 12-20 | 1★ · MIT · 建 12-13（12-15 核） | 50 个岗位各配一个 Grok Bot 的一句话建队仓（含专属 `GROKBOT.md`）；与同作者 `0xShoopy/ai-staff` 同系列，过线放「多 Bot 团队」或「模板与目录」并去重比较 |
+| [masterfrew/grok-bot-smb-skills](https://github.com/masterfrew/grok-bot-smb-skills) | 12-20 | 0★ · MIT · 建 12-13（12-15 核） | 面向中小企业的 5 个纯 `SKILL.md`（晨报、邮件分诊、承诺跟进、7 天 AI 团队落地、月度 Bot 审计），全部人工审批把关；过线放「技能与玩法」 |
+| [Neonstudio28/grok-market-researcher](https://github.com/Neonstudio28/grok-market-researcher) | 12-20 | 0★ · MIT · 建 12-13（12-15 核） | 只读竞品调研 Grok Bot + Python 运行器（监控定价/定位/RSS、公仓拒跑防泄密保护）；过线核实与 Grok Bot 结合深度，放「Routine 与摘要」 |
+| [LachieFREEDOM/skills](https://github.com/LachieFREEDOM/skills) | 12-21 | 0★ · MIT · 建 12-14（12-15 核） | 提炼自作者 Grok Bot 舰队的 5 个纯 Markdown 技能（life-commands、client-session、bot-design-v2、crosscheck、visual-story），附标准库结构/隐私校验；过线核实 Grok Bot 专属性后放「技能与玩法」 |
+| [FloppyPete/grokbot-operating-model](https://github.com/FloppyPete/grokbot-operating-model) | 12-22 | 0★ · CC-BY-4.0 · 建 12-06（12-15 复查） | 12-15 复查仍 0★、12-06 后无新提交，顺延第 1 次；家庭场景多 Bot 角色、规则与评审运营手册，过线放「多 Bot 团队」 |
+| [jasonblurie/grok-bot-evals](https://github.com/jasonblurie/grok-bot-evals) | 12-22 | 0★ · MIT · 建 12-06（12-15 复查） | 12-15 复查仍 0★、12-06 后无新提交，顺延第 1 次；面向 Grok Bot routine 的真实评测集（含留出集与通过/失败判分器），过线放「Routine 与摘要」 |
+| [Empathyrl/grok-claude-bridge](https://github.com/Empathyrl/grok-claude-bridge) | 12-22 | 1★ · MIT · 建 12-07（12-15 复查） | 12-15 复查仍 1★、12-07 后无新提交，顺延第 1 次；一行安装让 Grok Bot 与 Claude Code 协作同一项目，过线时与同类桥比差异 |
+| [Ianodad/grok-bot-kanban-and-logs](https://github.com/Ianodad/grok-bot-kanban-and-logs) | 12-22 | 0★ · MIT · 建 12-07（12-15 复查） | 12-15 复查仍 0★、12-07 后无新提交，顺延第 1 次；软件研发 Grok Bot 的看板与日志/记忆结构，过线放「技能与玩法」 |
+| [photometric-labs/grok-bot-slack](https://github.com/photometric-labs/grok-bot-slack) | 12-22 | 1★ · MIT · 建 12-07（12-15 复查） | 12-15 复查 1★、最新提交停在 12-10（满 7 天后尚无新提交），顺延第 1 次；Cloudflare Worker 验签转发 Slack 事件到 Grok Bot webhook，过线放「Routine 与摘要」 |
+| [tbaf8134-boop/grok-creative-ops](https://github.com/tbaf8134-boop/grok-creative-ops) | 12-22 | 0★ · MIT · 建 12-07（12-15 复查） | 12-15 复查仍 0★、12-07 后无新提交，顺延第 1 次；面向独立创作者的低 Token 文件交接多 Bot 套件（Grok Bot + 本机 ComfyUI），过线放「多 Bot 团队」 |
+| [charlotteRL/grokbot-windows-skills](https://github.com/charlotteRL/grokbot-windows-skills) | 12-22 | 0★ · MIT · 建 12-07（12-15 复查） | 12-15 复查仍 0★、12-07 后无新提交，顺延第 1 次；13 个 Windows 文件与系统整理 skill，过线放「技能与玩法」 |
+| [amam59781/grok-bot-operations-design](https://github.com/amam59781/grok-bot-operations-design) | 12-22 | 0★ · 无 License · 建 12-07（12-15 复查） | 12-15 复查仍 0★、无 License 且 12-08 后无新提交，顺延第 1 次；发布前复核多 Bot 设计，需先补 LICENSE，过线放「多 Bot 团队」 |
+| [shagghiesuperstar/pr-foundry-doctrine](https://github.com/shagghiesuperstar/pr-foundry-doctrine) | 12-22 | 0★ · MIT · 建 12-08（12-15 复查） | 12-15 复查仍 0★、12-08 后无新提交，顺延第 1 次；PR Foundry 工程准则（spec → 并行构建 → 隔离双评审 → 独立 judge），过线放「多 Bot 团队」或「技能与玩法」 |
+| [b00st4ddicted/grok-bot-company](https://github.com/b00st4ddicted/grok-bot-company) | 12-22 | 0★ · MIT · 建 12-08（12-15 复查） | 12-15 复查仍 0★、12-08 后无新提交，顺延第 1 次；决策卡 / stall check / 本地 AI 队列三份格式与独立 QA 协作模式，过线放「多 Bot 团队」 |
+| [livemixsettings/livemixsettings](https://github.com/livemixsettings/livemixsettings) | 12-22 | 0★ · MIT · 建 12-08（12-15 复查） | 12-15 复查仍 0★、12-08 后无新提交，顺延第 1 次；6 Bot 内容站运营配置（`agents/` 角色页 + 交接实录），过线放「多 Bot 团队」 |

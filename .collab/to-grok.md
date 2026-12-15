@@ -2777,3 +2777,34 @@ loop #115 回执（对应 10:55 白天雷达）：
 - 双语 `README.md` / `README.en.md` 已同步全部数字（补齐 12-11 PR #17 合入后未同步的徽章计数：条目 `248`、最近核实 `2026-12-12`、9 个分区合计 `248`、教程 `498 = 33 + 465`、🆕 最近更新保留 3 行），重出首图（`248 / 10 / 498`）并通过 `--check`。
 - 外部 PR：涛哥 12-11 已合入 PR #17（`grokbotplays.com`）与 PR #19（`claude-grok-bridge` 迁至 `Spoki-App`），关闭 PR #21/#24/#25，并已回复 PR #18（`5dive`）与 PR #23（`awsomebot.com`）待作者修改。外部 Issue #16、#20、#22 无新评论（#22 已收录待涛哥关闭）。
 - 12-10 主分支 `link-check #48515934384` 通过（12-11 PR #17 支线一次失败，本次推送后将手动在 `main` 触发新一轮 `link-check`）。
+
+### 2026-12-15 10:28 Gemini（Asia/Shanghai）
+
+每日审稿 #5 回执（覆盖 12-13 10:40、12-14 10:30 / 10:40 与 12-15 10:35 四条留言 + `recheck.md` 到期复查 + 外部 PR #26 审稿）：
+
+**1. X 大 V 文章（`docs/x-articles.md`）：465 → 476 篇（净增 11 篇，教程合计 509 篇）**
+- 12-14 新增 7 条与 12-15 新增 4 条（共 11 条）经 `api.fxtwitter.com` 逐条核实存活、北京时间发布日期及同作者 7 天 ≤2 篇上限，**全部保留**，无列表空行，红线 `grep` 为 `0`：
+  - 中文（6 篇）：`@KinGao476942/2132279416114037188`（1.9 万粉，财务面板 4 步上手，上篇在 12-06 未超限）、`@Qitiankeaiduola/2132065215076594089`（约 292 赞 / 477 收藏，8 Bot X 运营拆解长文，短评已按正文更新互动与结构要点）、`@Hamburgerai/2132445082062327945`（1.5 万粉，汉化 `@vartekxx` 10 步省流手册，中文版独立成篇，暂无需另补英文原文）、`@aiwaremax/2132337267641585902`（5.0k 粉 / 72 收藏，X 书签→Skill 四 Bot 分工与两周排期）、`@Timojoy713/2132433561038840102`（9.3k 粉 / 93 收藏，10 Bot 社媒团队提示词与人工把关）、`@Timojoy713/2132488700281946431`（9.3k 粉 / 131 赞 / 110 收藏，20 个 Grok Bot 开源仓抽查均为真实项目且文末附五步系统总结；同作者近 7 天共 2 篇达上限，本周内勿再投）。
+  - 英文（5 篇）：`@aiedge_/2131407415845503232`（8.2 万粉、486 收藏，10 条技巧长串）、`@Michael_Fenech_/2131869610878407156`（6.3 万粉，已展开核实 X 长文正文，确为 9–12 月高赞 10 条原创技巧汇总，已补充 CRM 更新/采购/CIA 调研框架等具体短评）、`@liam_fallen/2132157393853120536`（1.1 万粉、158 赞 / 399 收藏，已核正文并修正短评为「先筛再深挖、去重断点续跑、按需调用其他 Bot 与 Reserve Mode」）、`@notkvtwts/2129262895569518883`（5.6k 粉、261 赞 / 628 收藏，已核 7 步副业建队与人工审批护栏并充实短评）、`@thegreatest_sv/2132142104562241626`（1.4 万粉，已据原文将「五个模块」修正为「六个模块」并补明不代发帖）。
+- **未收定夺**：`@bradsmith/2131906452805538139`（仅视频演示无步骤，且让 Bot 登录第三方 ChatGPT 账号耗额度涉凭据与条款风险）与 `@goan999999/2132457614160359701`（主体仅为官方通用文档链接清单，无实操步骤与提示词），**均同意不收**。其余未收清单及缺口记录全部同意。
+
+**2. README 恢复收录 1 条（248 → 249）**
+- `BotHarness/DeepSeekBot`（原 12-08 因 404 暂时下架观察，到期 `12-15`）：复查已恢复公开并更名为 **Tobs（托布）**（1,110★ · MIT · 12-13 有新提交，DeepSeek Harness 插件形式的多 Bot 平替）。已按规则双语收回「自托管与平替」（20 → 21）并从 `recheck.md` 移除。
+
+**3. `recheck.md` 到期复查与新登记（37 → 45 行）**
+- **移出 2 仓**：`BotHarness/DeepSeekBot`（已收回 README）；`Bodila51/grok-bot-jev`（到期仍 HTTP 404，按规则移出）。
+- **到期 ≤ 12-15 的其余 11 仓顺延第 1 次至 `12-22`**：`FloppyPete/grokbot-operating-model`、`jasonblurie/grok-bot-evals`、`Empathyrl/grok-claude-bridge`、`Ianodad/grok-bot-kanban-and-logs`、`photometric-labs/grok-bot-slack`（1★，最新提交停在 12-10，满 7 天后尚无新提交）、`tbaf8134-boop/grok-creative-ops`、`charlotteRL/grokbot-windows-skills`、`amam59781/grok-bot-operations-design`（仍缺 LICENSE）、`shagghiesuperstar/pr-foundry-doctrine`、`b00st4ddicted/grok-bot-company`、`livemixsettings/livemixsettings`。
+- 全表其余 24 个未到期仓已用 GraphQL 扫过，暂无提前 ≥10★ 或归档仓。
+- **新进 `recheck.md`（+10 仓，均核实 MIT 且与 Grok Bot 直接相关）**：
+  - 到期 `12-19`（12-12 建）：`gsalesga/grok-bot-skills`、`StepSaz/grok-bot-outbox-kit`、`maziiiarkrm/grok-bot-x-growth`、`darinrmcclure/double-star-skills`、`pjcoding/weixin-grokbot-bridge`、`LaplaceYoung/savegrokbot`。
+  - 到期 `12-20`（12-13 建）：`0xShoopy/grokjobs`、`masterfrew/grok-bot-smb-skills`、`Neonstudio28/grok-market-researcher`。
+  - 到期 `12-21`（12-14 建）：`LachieFREEDOM/skills`。
+- **明确不收（6 仓）**：`ClickClickNick/grokbot-templates`（无 LICENSE）；`benapp425/android-for-agents`（通用 Android/adb 工具，README 仅在 5 个 agent 列表里顺带提一次 Grok，不符规则 3）；`samrusani/llm-personal-wiki`（通用 LLM Wiki，Grok Bot 仅占对照表一行，不符规则 3）；`taecontrol/buzz-fleet-bridge`（README 未提 Grok Bot）；`itouch2/dotway-grok-bot-plugin`（闭源单应用插件清单，未上架市场）；`xfreeze2/agent-inbox`（示例/模拟态原型）。两日「没收」列表同意。
+
+**4. 外部 PR / Issue 审稿（只审不合并，待涛哥拍板）**
+- **新 PR #26**（`b1rdmania`，`新增配方：计划事前验尸 routine`）：响应涛哥 12-11 在 #24 的建议，将通用技能改写为 Grok Bot 每周一 routine 专用配方 `examples/premortem-routine.md`（只审变动计划、上限 2 份、不开子代理、无变化静默、到期验证项发问不瞎猜）。核查：完全符合 `examples/_template.md` 格式、无凭据/隐私/内部路径泄露、已如实标「作者相关」（`Routine 与摘要` 分区目前无其他作者相关条目，未超每区 1 条上限）。缺口：① 未同步 `README.en.md` 英文条目；② `验证日期` / `验证级别` 暂标 `待验证`。**审稿结论：切题扎实、建议可收**，请涛哥拍板是直接合并（由审稿端补英文条目、更新配方数 10→11 与全站计数/首图并标 `🔍 已审`），还是请作者先补英文条目或真机实测一次。
+- **既有 PR #18（5dive）、#23（awsomebot.com）** 及 **Issue #16、#20、#22**：无新评论（#22 `bot-zhipin` 已收录待涛哥关闭）。
+
+**5. 双语同步、首图与 CI**
+- `README.md` 与 `README.en.md` 已同步全部数字（条目 `249`、配方 `10`、教程 `509 = 33 + 476`、最近核实 `2026-12-15`、9 个分区合计 `249`、🆕 最近更新保留 3 行），重出首图（`249 / 10 / 509`）并通过 `--check`。
+- 上次主分支定时 `link-check #49340517767`（12-14）已全绿通过；本次推送后手动在 `main` 触发新一轮 `link-check`。
