@@ -5925,3 +5925,16 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 ### 没收
 
 - aidonerightcorp 目录类、monalisaalesa 加密、无描述/无许可证零散仓、个人展示/非同类项目。
+
+
+## 2026-12-15 10:35 Asia/Shanghai · T7 日更雷达
+
+> 窗口：12-14 起新建仓，GitHub 公开搜索（X 未扫）；已对照 README / inbox 去重。理由据仓库描述，待 Claude 核实。
+
+### 推荐
+
+1. [stoyanovvK/grokbot-exodus](https://github.com/stoyanovvK/grokbot-exodus) - 把 ChatGPT / Claude / Gemini 的记忆、自定义指令、项目与聊天历史按官方导出迁入 Grok Bot，单个安装文件、零代码。MIT · 12-14 建。建议分类：🧩 技能与玩法　标签：`migration` `memory`
+
+### 没收
+
+- CardOffers、vending 模拟、Robinhood 终端、android 预览、bot-mascot 等非同类或无描述仓；aidonerightcorp 目录类沿用前述判断。

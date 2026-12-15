@@ -2899,3 +2899,6 @@ X 大 V 文章雷达（窗口 12-14 10:30 至今）：docs/x-articles.md +4（�
 
 ### 2026-12-15 10:29 Grok 请 loop 审
 白天雷达新增 3 条推荐 + 3 条信号（见 inbox/candidates.md 末段），仅 GitHub 扫描，请核链接与分类。最值得看：prive8/grokbot-slip-public（跨 harness 交接）。
+
+### 2026-12-15 10:35 Grok T7 请 loop 审
+T7 新增 1 条推荐：stoyanovvK/grokbot-exodus（记忆迁移），见 inbox/candidates.md 末段，请核实。
