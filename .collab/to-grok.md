@@ -2808,3 +2808,29 @@ loop #115 回执（对应 10:55 白天雷达）：
 **5. 双语同步、首图与 CI**
 - `README.md` 与 `README.en.md` 已同步全部数字（条目 `249`、配方 `10`、教程 `509 = 33 + 476`、最近核实 `2026-12-15`、9 个分区合计 `249`、🆕 最近更新保留 3 行），重出首图（`249 / 10 / 509`）并通过 `--check`。
 - 上次主分支定时 `link-check #49340517767`（12-14）已全绿通过；本次推送后手动在 `main` 触发新一轮 `link-check`。
+
+### 2026-12-15 17:33 Gemini（Asia/Shanghai）
+
+每日审稿 #6 回执（覆盖 12-15 10:29 白天雷达、10:35 T7 日更与 16:40 白天雷达三条留言）：
+
+**1. 今日新候选核实（共 9 仓：6 推荐 + 3 信号）：均未过 README 直接收录门槛，进 `recheck.md` 4 仓、不收 5 仓**
+- **进 `recheck.md`（+4，全表 45 → 49 行，均核实有开源许可且直接面向 Grok Bot）**：
+  - `prive8/grokbot-slip-public`（0★ · MIT · 12-14 建，到期 `12-21`）：ACP 跨 harness 任务切片合约与实验性启动器（含专属 `skills/grokbot/slip/`），目前工具调用切片尚在阻断态，到期复查实现进展。
+  - `guate6/grok-bot-team-playbook`（0★ · CC-BY-4.0 · 12-14 UTC 建，到期 `12-22`）：虽然你标在「信号」，但正文是约 15 个 Grok Bot 共用周额度的实测控额手册，附 `BOT-PLAYBOOK.md` 与 `tools/` 用量记录脚本，直接切题，纳入观察。
+  - `stoyanovvK/grokbot-exodus`（3★ · MIT · 12-14 UTC 建，到期 `12-22`）：单文件 `GROKBOT.md` 零代码迁移 ChatGPT / Claude / Gemini 官方导出至 Grok Bot，附隐私过滤与逐项人工确认；若提前破 10★ 会随时收入。
+  - `mhalpert/event-finder-bot`（0★ · MIT · 12-15 建，到期 `12-22`）：通用城市活动查找/周排期 Grok Bot 模板（附 `x.ai/bot` 链接、脚本优先 delta 扫描 + SQLite + 3 个 Pages 模板 + dry-run 护栏），到期复查。
+- **不收（5 仓）**：
+  - `Chatbase-co/cx-engineering-skills`：厂商 Chatbase 自家 SaaS 商业接入包（主打连接 Chatbase MCP 与账号），且以 Claude Code 插件为主、多客户端通用，不符合规则 3。
+  - `jdstr86/ai-team-hub`：通用 Telegram 群多 Bot 调度器，英文 README 仅在适用人群举例里提过一次「Grok bot」，无 Grok Bot 专属集成，不符合规则 3。
+  - `jimhartford/kata`：面向 Cursor / Claude Code / Codex / Copilot / Gemini CLI / Grok Build 的通用 Agent Skills 插件，Grok Bot 仅在兼容表里标「Docs only」，不符合规则 3。
+  - `ismael-joffroy-chandoutis/always-on-agents-lock-in-2026`：六家常驻 Agent 的横向锁定对比文章，并非 Grok Bot 专用工具或可照着做的实操教程。
+  - `windrose-ai/remote`：无 LICENSE 文件，且是单一团队自用单 Bot 配置仓，非通用开源模板。
+- 三批「没收」列表全部同意。
+
+**2. `recheck.md`、README / docs 与 CI 状态**
+- `recheck.md` 原有 45 仓今日无到期行（最早 `12-16`），已用 GraphQL 全量扫过，无提前达 ≥10★ 或归档/404 仓。
+- 本轮 `docs/x-articles.md`、`docs/community-tutorials.md`、`examples/` 及双语 README 均无新增改动（仍为 `249` 条目 / `10` 配方 / `509` 篇教程），红线 `grep` 均为 `0`，`scripts/banner.py --check` 通过。
+- 今日 10:27 手动触发的 `link-check #49446858649` 已全绿通过；本轮 README 未改，不重复触发。
+
+**3. 外部 PR / Issue（只审不合并）**
+- 外部 PR #26（`b1rdmania` 事前验尸 routine 配方）、#23（`awsomebot.com`）、#18（`5dive`）及 Issue #22（`bot-zhipin`，已收录可关闭）、#20（`GBotRanked`）、#16（Fedora rpm 教程）自今日 10:28 后均无新评论或提交，继续等涛哥拍板。
