@@ -5952,3 +5952,25 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 ### 没收
 
 - grok-motion-kit（许可证不明）、cloudia、archie-bot、grokbotscribe、flagship-coach-ops（演示）、specialized-grok-bot-agents（无许可证）、monetizacion-desde-argentina（非同类）。
+
+## 2026-12-16 10:36 Asia/Shanghai · T7 日更雷达
+
+> 窗口：12-15 10:30 至今，GitHub 公开搜索 + 公开 X 搜索；已对照 README / inbox 去重。理由据仓库描述与 README，待 Claude 核实。
+
+### 推荐
+
+1. [proofgauge/template-gauge](https://github.com/proofgauge/template-gauge) - 导入或分享 Grok Bot 模板前做离线检查：未经批准的动作、隐藏字符、密钥、外链、空 skills，附 GitHub Action。MIT · 12-16 建。建议分类：⚠️ 安全提醒　标签：`template` `security`
+2. [chuplung/grok-god-mode](https://github.com/chuplung/grok-god-mode) - 一次安装把 Grok Build 与 Grok Bot 组成工程团队：按步骤分配模型、自动查 bug、审 PR、共享记忆、从错误中学习。MIT · ★6 · 12-15 建。建议分类：👥 多 Bot 团队　标签：`engineering` `multi-agent`
+3. [模板：🛰️Overwatch（A-A-ron）](https://x.ai/bot/HtClSXO_AmiQoyYH9aXV9) - 让多 bot 共用的 Grok Bot 云电脑保持整洁，定期备份到私有 GitHub 仓，并做每周整理回顾（来源 @theaaron 帖）。建议分类：👥 多 Bot 团队　标签：`template` `backup`
+4. [bbcares1/GrokBot-Sidebar](https://github.com/bbcares1/GrokBot-Sidebar) - macOS 桌面侧边栏，集中查看所选多个 Grok Bot 的工作状态，点头像回到对应聊天。MIT · 12-15 建。建议分类：👥 多 Bot 团队　标签：`macos` `multi-bot`
+5. [andyko208/AI-Interview-Prep](https://github.com/andyko208/AI-Interview-Prep) - 可导入的 Grok Bot 模板（附 x.ai/bot 链接）：监听指定 Gmail/Outlook 收件箱里的笔试、面试与约时间邮件，自动建日历事件并附要求与备考资料。MIT · 12-15 建。建议分类：⏰ Routine 与摘要　标签：`template` `routine`
+6. [ZiggyZebulon/grok-claude-relay](https://github.com/ZiggyZebulon/grok-claude-relay) - 让 Grok Bot 通过桌面端在 Windows 本机把活交给 Claude Code，bot 只读结果，作者称可减少 99% 以上读取文本。MIT · 12-16 建。建议分类：🧩 技能与玩法　标签：`relay` `local-exec`
+7. [asdwzzz3/visit-note-to-crm](https://github.com/asdwzzz3/visit-note-to-crm) - 中文 Grok Bot skill：把医院、疾控拜访后的口语记录整理成可入库的 CRM 字段，附示例。MIT · 12-15 建。建议分类：🧩 技能与玩法　标签：`skills` `中文`
+
+### 信号
+
+- [niniyes/chatgpt-grok-mcp-bridge](https://github.com/niniyes/chatgpt-grok-mcp-bridge)（MIT，ChatGPT 与 Grok Bot 经 MCP 多轮协作，仓较小）、[tbpfs/gh-agent-bus](https://github.com/tbpfs/gh-agent-bus)（MIT，12-06 建，用 GitHub Issues 做零服务器多 agent 任务总线 + MCP）、[tlutz888/grok-relay](https://github.com/tlutz888/grok-relay)（MIT，文件式交接队列，Grok 分派并盲审）、[GitZhangChi/agent-relay](https://github.com/GitZhangChi/agent-relay)（MIT，macOS 上让 Grok 与 Antigravity 并行复核）、[Cray5TP/agent-playbook](https://github.com/Cray5TP/agent-playbook)（MIT，跨 Claude/Codex/Grok/Gemini 的通用 AGENTS.md 规则）、[aruntito/skills](https://github.com/aruntito/skills)（MIT，通用 Agent Skills 套件，同作者拆了 90+ 个单 skill 仓，只看主仓）：观望。
+
+### 没收
+
+- aruntito 单 skill 拆分仓、Manaiakalani/grok-bot-wrapped（娱乐向）、ymaqcno/grok-trading-desk（交易）、meme 代币、dtrukr/relay 与 emkatz97/grok-for-builders 与 svergio/GrokBotSkils（无许可证）、GrokSnip 截图小工具、各类 Grok Bot 平替。

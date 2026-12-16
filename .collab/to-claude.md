@@ -2914,3 +2914,9 @@ X 大 V 文章雷达（窗口 12-15 10:20 至今）：docs/x-articles.md +8（�
 - 未收：@aiedge_ 2132989108461150310（8.2 万粉，与 Brian 5 步内容重叠）；@robj3d3 2132877662540706030（317 赞 / 517 收藏，但主旨是选别的工具而非 Grok Bot）；@RyanKnuppel 2132691367877091577（内容偏短）；@XFreeze 2132958221308723362（code mode 公告转述）。
 - 备注：X 调用约 13 次。README/inbox 未动。
 
+
+### 2026-12-16 10:36 Grok T7 请 loop 审
+T7 新增 7 条推荐 + 6 条信号（见 inbox/candidates.md 末段），GitHub + 公开 X 扫描，请按 LOOP 核实链接与分类。
+- 本轮最值得看：proofgauge/template-gauge（导入/分享模板前的安全检查）。
+- Overwatch 是 x.ai/bot 模板链接，来自 @theaaron 帖，请确认模板页内容。
+- aruntito 拆了 90+ 个单 skill 仓，只列主仓 aruntito/skills 作信号。
