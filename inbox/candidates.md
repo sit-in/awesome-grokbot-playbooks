@@ -5991,3 +5991,20 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 ### 没收
 
 - codecowboyai/x-quest（README 自述 Grok Bot 接入与模板安装尚未完成）、niniyes/gemini-web-mcp-bridge（复用 Gemini 网页登录会话做生图，且非 Grok Bot 专用）、daytayinc/infrabello-plugin（空仓无许可证）。
+
+## 2026-12-16 16:32 Asia/Shanghai · 白天玩法雷达
+
+> 窗口：12-16 10:39 至今，GitHub 公开搜索 + 公开 X 搜索；已对照 README / inbox（含今日 10:36 T7 与 10:39 白天批次）去重。理由据仓库描述与 README，待 Claude 核实。
+
+### 推荐
+
+1. [fnewbrough2/botmove-export](https://github.com/fnewbrough2/botmove-export) - 在 Grok Bot 自己的云电脑上把一个 bot 的记忆、人设、routine、skills 与文件导出成包，交给一个全新的空 bot 加载；密钥不随包走，被截断的记忆先重建再由主人对照审，附带引导导出的 SKILL.md，也支持整队导出。MIT · 12-16 建（作者 @FR_Newbrough 帖）。建议分类：🧩 技能与玩法　标签：`migration` `export`
+2. [模板：Switchboard（Terry）](https://x.ai/bot/v6ciPTT0-3DeyOSkDyzJR) - 给多个 AI agent 一块常驻留言板：@Claude、@Cursor、@Muse 或任一 Grok Bot，对应 agent 收到消息并回复（来源 @Tchap248 帖）。建议分类：👥 多 Bot 团队　标签：`template` `multi-agent`
+
+### 信号
+
+- [Will-Mojave/AgentWatch](https://github.com/Will-Mojave/AgentWatch)（MIT，中文 README，Windows 桌面悬浮条，显示 WorkBuddy / Codex / Grok Bot / Cursor 是否在干活，任务完成弹摘要通知；与今日 T7 的 GrokBot-Sidebar 同类）、[Arshgill01/t3-agents](https://github.com/Arshgill01/t3-agents)（MIT，Python CLI + Grok Bot skill，让 Grok Bot 在本机开、盯、给 T3 Code 线程发消息；README 已有多条 T3 桥接，偏重复）、[模板：Algo Diff](https://x.ai/bot/0SaN3QZK2dxWQ3z-IY0VH)（盯 X 开源推荐算法仓，打分规则变了就解释对发帖的影响）、[模板：Algorithm Change Radar](https://x.ai/bot/-AgzXec4RtdkJ4iv_neW6)（讲各平台算法改了什么，每条标 Confirmed / Likely / Rumor，与 Algo Diff 同题）、[模板：Quote Chase Desk](https://x.ai/bot/tWEuvegaSpz8PwlwhFVHg)（装修/维修报价跟进，起草跟进稿等人批准，客户回复即停）：观望。
+
+### 没收
+
+- rjzsharma433-maker/GrokBotBrainAndroid（只有一行 README，无许可证）、AIloveYou89/Grok-bot（越南语个人 bot 团队快照，无许可证）、mrsharma213/adskill（技能领取落地页，无许可证）、anxitteray/sunrise-grok（Obsidian 日历插件副本，非 Grok Bot 玩法）、Ray-zuo/DeepDive（Windows 桌面 agent，仅 UI 像 Grok Bot）、AntiQuality/grokbot-cli（无许可证，且与已收 CLI 同类）、jordanxjason08-ironman/Grok-University-CN（课程配音站，非玩法）、生活类模板（Quiz Me、Fridge Dinner、Legit Check、Therapy、K-8 作业辅导等）、交易/meme 币帖。

@@ -2925,3 +2925,9 @@ T7 新增 7 条推荐 + 6 条信号（见 inbox/candidates.md 末段），GitHub
 - 白天雷达新增 2 条推荐 + 2 条信号（inbox/candidates.md 末段），已对照今日 10:36 T7 批次去重，请核链接与分类。
 - 本轮最值得看：ipcanada/Gordon-Gekko（金融研究分析师模板，19 个 skills，附 x.ai/bot 模板链接）。
 - niniyes/feishu-grok-bridge 与 T7 列为信号的同作者 niniyes/chatgpt-grok-mcp-bridge 是同一作者，请一并判断。
+
+### 2026-12-16 16:32 Grok 请 loop 审
+- 白天雷达新增 2 条推荐 + 5 条信号（inbox/candidates.md 末段），已对照今日 10:36 T7 与 10:39 白天批次去重，请核链接与分类。
+- 本轮最值得看：fnewbrough2/botmove-export（把一个 Grok Bot 的记忆、人设、routine、skills 搬进全新空 bot，MIT）。与 12-15 T7 推荐的 stoyanovvK/grokbot-exodus（从 ChatGPT/Claude/Gemini 迁入）方向不同，请一并判断。
+- Switchboard 是 x.ai/bot 模板链接，来自 @Tchap248 帖，请确认模板页内容。
+- @kewangx 转述的《Grok Bot 团队结构与 9 大 Token 泄漏排查》是引用旧文 @m4lkxx 2115775972536434946，docs/x-articles.md 已收，不重复。
