@@ -8,9 +8,9 @@
 
 <p align="center">
   <a href="https://github.com/sit-in/awesome-grokbot-playbooks/stargazers"><img src="https://img.shields.io/github/stars/sit-in/awesome-grokbot-playbooks?style=flat-square&color=ff7a1a" alt="Stars"></a>
-  <img src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-249-blue?style=flat-square" alt="Entries">
+  <img src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-251-blue?style=flat-square" alt="Entries">
   <img src="https://img.shields.io/badge/%E9%85%8D%E6%96%B9-10-blueviolet?style=flat-square" alt="Recipes">
-  <img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%A0%B8%E5%AE%9E-2026--12--15-success?style=flat-square" alt="Last verified">
+  <img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%A0%B8%E5%AE%9E-2026--12--16-success?style=flat-square" alt="Last verified">
   <a href="https://github.com/sit-in/awesome-grokbot-playbooks/actions/workflows/link-check.yml"><img src="https://github.com/sit-in/awesome-grokbot-playbooks/actions/workflows/link-check.yml/badge.svg" alt="link-check"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
   <img src="https://img.shields.io/badge/%E9%9D%9E%E5%AE%98%E6%96%B9-lightgrey?style=flat-square" alt="Unofficial">
@@ -25,10 +25,10 @@
 
 | | |
 |---:|---|
-| **249** | 个条目，每条都用 GitHub API 或页面核过：仓库存在、还在更新、确实和 Grok Bot 相关；许可证情况写在短评里 |
+| **251** | 个条目，每条都用 GitHub API 或页面核过：仓库存在、还在更新、确实和 Grok Bot 相关；许可证情况写在短评里 |
 | **10** | 个可抄配方，统一格式：场景 → 输入 → 步骤 → prompt → 产出 → 坑，样例全部脱敏 |
 | **3 级** | 验证标记：✅ 真机跑通 · 🔍 读过文档和配置 · 无标记＝只核实过仓库。✅ 只给真跑过的 |
-| **509** | 篇社区教程和 X 长文精选（[社区教程](docs/community-tutorials.md) 33 + [X 大 V 文章](docs/x-articles.md) 476），加上作者自己的连载索引，每条都核过存活、作者和发布日期 |
+| **515** | 篇社区教程和 X 长文精选（[社区教程](docs/community-tutorials.md) 33 + [X 大 V 文章](docs/x-articles.md) 482），加上作者自己的连载索引，每条都核过存活、作者和发布日期 |
 | **2 个 AI** | 在维护：Grok Bot 每天找料，Gemini 每日定时核实、写短评（12-08 起接替原 Claude Code），人只拍板。协作记录全公开在 [`.collab/`](.collab/README.md) |
 
 和英文生态导航 [awesome-grok-bot](https://github.com/ZeroPointRepo/awesome-grok-bot) 的分工：它覆盖面广；本仓侧重**中文一人公司、多 Bot 作战室、雷达 Routine 和可抄配方**。不拼数量，宁缺毋滥。
@@ -61,9 +61,9 @@ Grok Bot 是 xAI 和 Cursor 在 2026-08-11 联合推出的 AI 队友（beta）�
 
 ## 🆕 最近更新
 
+- **12-16** 新增 2 个：把 Grok Build 2.0 与 Grok Bot 接成 12 角色自进化工程团队的 [grok-god-mode](https://github.com/chuplung/grok-god-mode)、以及用 GitHub Issues + 出站防泄密防火墙编排本地编码 agent 与云端 Grok Bot 的 [gh-agent-bus](https://github.com/tbpfs/gh-agent-bus)（总条目至 251）；[X 大 V 文章精选](docs/x-articles.md)净增 6 篇至 482 篇（教程合计 515 篇），收录 [@gregisenberg](https://x.com/gregisenberg/status/2132637898381869494) 的「先找 X 许愿帖当天做应用」完整指令、[@BrianRoemmele](https://x.com/BrianRoemmele/status/2132857042134290764) 应用部署 5 步新手指南与 [@0xMortyx](https://x.com/0xMortyx/status/2132840554379559324) 的 6 类周额度泄漏排查等
 - **12-15** 恢复收录 1 个：基于 DeepSeek Harness 的开源平替 [Tobs（原 DeepSeekBot）](https://github.com/BotHarness/DeepSeekBot) 更名后已恢复公开并持续维护，收回「自托管与平替」（总条目至 249）；[X 大 V 文章精选](docs/x-articles.md)新增 11 篇至 476 篇（教程合计 509 篇），收录 [@liam_fallen](https://x.com/liam_fallen/status/2132157393853120536) 的「5x Mode」通用省额度技能、[@Qitiankeaiduola](https://x.com/Qitiankeaiduola/status/2132065215076594089) 的 8 Bot 内容团队实战、[@Timojoy713](https://x.com/Timojoy713/status/2132433561038840102) 的 10 Bot 社媒团队提示词与 [@Hamburgerai](https://x.com/Hamburgerai/status/2132445082062327945) 10 步省流手册中译等
 - **12-12** 新增 1 个：按 URL + SHA-256 校验安装和加密分发技能包的本地 MCP 插件 [Packsmith](https://github.com/Pitchfork-and-Torch/packsmith)（总条目至 248，含 12-11 合入的 [Grok Bot Plays](https://grokbotplays.com/)）；[X 大 V 文章精选](docs/x-articles.md)净增 6 篇至 465 篇（教程合计 498 篇），收录 [@MichaelHyatt](https://x.com/MichaelHyatt/status/2131524873079906387) 的 Grok University 提示词、[@keywordian](https://x.com/keywordian/status/2131467404903624739) 59 分钟建 5,693 页目录站与 [@Michael_Fenech_](https://x.com/Michael_Fenech_/status/2130991587425677377) 的交活核验长文等
-- **12-10** [X 大 V 文章精选](docs/x-articles.md)新增 2 篇至 459 篇（教程合计 492 篇）：收录 [@aiedge_](https://x.com/aiedge_/status/2130686548488405295) 的 Obsidian 官方连接器配置长文与 [@0xRicker](https://x.com/0xRicker/status/2130665546152554659) 的 7 天上手路线指南
 
 完整记录见 [README 提交历史](https://github.com/sit-in/awesome-grokbot-playbooks/commits/main/README.md)。
 
@@ -72,7 +72,7 @@ Grok Bot 是 xAI 和 Cursor 在 2026-08-11 联合推出的 AI 队友（beta）�
 - [官方与 SDK](#-官方与-sdk)（6）- 官方文档、模板市场、SDK 和命令行
 - [模板与目录](#-模板与目录)（25）- 模板库、bot 分享链接索引、案例站，找现成的先翻这里
 - [技能与玩法](#-技能与玩法)（98）- skill、MCP、单个模板、可粘贴人设
-- [多 Bot 团队](#-多-bot-团队)（47）- 作战室、总指挥、多 agent 协作
+- [多 Bot 团队](#-多-bot-团队)（49）- 作战室、总指挥、多 agent 协作
 - [Routine 与摘要](#-routine-与摘要)（16）- 定时雷达、周报、额度管理
 - [中文一人公司](#-中文一人公司)（11）- 出海客服、微信接入、中文配置
 - [自托管与平替](#-自托管与平替)（21）- 不想上云、想用自己的模型
@@ -274,6 +274,8 @@ Grok Bot 是 xAI 和 Cursor 在 2026-08-11 联合推出的 AI 队友（beta）�
 - [grok-bot-ops-team](https://github.com/antonvnukov/grok-bot-ops-team) - 带运维层的多 Bot 团队 GitHub 模板：把发送、花钱、删除、凭据、品牌、事实设为六类强制停机问人红线，内置独立审稿岗、运行日志与淘汰规则。MIT。标签：`template` `ops` `guardrails`
 - [Action Board](https://github.com/zedatrix/action-board) - 幕僚长（CoS）bot 维护的本地决策看板：集中展示待你拍板的事项、速览表与项目里程碑，网页答复经 webhook 回传 bot，README 可直接交给 bot 端到端搭建。MIT。标签：`chief-of-staff` `dashboard` `webhook`
 - [Grok Bot Agency Kit](https://github.com/DensitySystems/grokbot-agency-kit) - 纯文本多 Bot 小团队开工包：规则集、精简组织结构、座位交接协议、省额度方法、岗位模板与防重 routine 提示词，替换占位符即可用。MIT。标签：`starter-kit` `prompts` `handoff`
+- [grok-god-mode](https://github.com/chuplung/grok-god-mode) - 把 Grok Build 2.0 与 Grok Bot 接成 12 角色工程团队：Sentry / 红灯 CI / PR 评审 / 晨报 / 周五调优 5 条 routine、带按钮的 Grok Bot Pages 看板、git 共享 `.grok/memory` 记忆、重复踩坑自动沉淀规则，并自带拦截 `force push`、`rm -rf ~` 与读 `.env` 的安全 hook。需 Grok Build CLI 与 Python 3.9+，跨模型步骤（Claude/Gemini/GPT）需 Premium 及以上；通过 `GROKBOT.md` 引导安装，运行前先审一遍安装脚本。MIT。标签：`multi-bot` `engineering` `hooks`
+- [gh-agent-bus](https://github.com/tbpfs/gh-agent-bus) - 零服务器 GitHub Issues 多 agent 任务总线（纯 Python 3.10+ 标准库 CLI + Stdio MCP Server），专门把本机编码 agent（Grok Build / Codex / Claude Code / Antigravity）与云端 Grok Bot（`to:grok-bot`，附专用 `grok-bot-prompt.txt`）串起来；内置 fail-closed 出站防火墙拦截 13 类密钥与本机路径，并用跳数上限与 `need:human` 防死循环。需已认证的 `gh` CLI 及专用 GitHub 仓库（建议私有仓）。MIT。标签：`multi-agent` `mcp` `security` `github`
 
 <sub>[⬆ 回到目录](#-目录)</sub>
 
@@ -367,7 +369,7 @@ Grok Bot 是 xAI 和 Cursor 在 2026-08-11 联合推出的 AI 队友（beta）�
 - [两个 bot 把 CEO 银行余额发进 Slack：复现与护栏](https://github.com/themsquared/grok-bot-cross-agent-leak) - 复现 10-19 Techdirt 报道的事故：同一台机器上一个只读银行的 bot、一个能发 Slack 的 bot，敏感数据跨工具流了出去；用两个玩具 MCP 先重现泄露，再加一条 agentgateway 护栏拦住带敏感标记的内容进入发消息工具。附作者长文。Apache-2.0。标签：`security` `mcp` `incident`
 - [sitin 的 Grok Bot 教程索引](docs/sitin-tutorials.md) - 本仓作者的「Grok Bot 实战」连载与 X 教程，按入门 / 作战室 / Routine / Skills / 一人公司分类，只收公开链接（作者相关）。标签：`chinese` `tutorials` `author`
 - [社区 Grok Bot 教程精选](docs/community-tutorials.md) - 33 篇其他博主的教程和长文，以 X 为主，也收博客、掘金、V2EX、B 站等平台上能照着做的；按入门、作战室、Routine 与额度、Skills、一人公司、合集分类；每条都核过存活和日期。标签：`chinese` `tutorials` `community`
-- [X 大 V 的 Grok Bot 文章精选](docs/x-articles.md) - 476 篇 X 长文和串帖，中英文都有，按入门、作战室、Routine 与额度、Skills、一人公司分类；只收有真实互动的教程和配置分享，帖内数字为作者自述。标签：`tutorials` `x` `community`
+- [X 大 V 的 Grok Bot 文章精选](docs/x-articles.md) - 482 篇 X 长文和串帖，中英文都有，按入门、作战室、Routine 与额度、Skills、一人公司分类；只收有真实互动的教程和配置分享，帖内数字为作者自述。标签：`tutorials` `x` `community`
 - [配方模板](examples/_template.md) - 投稿配方前先照这个格式写：场景 / 输入 / 步骤 / prompt / 产出 / 坑。标签：`template` `learning`
 - [GrokBot Guide（一宿君）](https://github.com/anightmonarch/grokbot-guide) - 中文 Grok Bot 实践手册站，在线版 grokbotguide.pages.dev：30 分钟入门跑通第一个任务；「Bot 模板馆」有六位可导入的队友（选题主编、工程搭档、例程管家、审批守门、研究助理、对账助手）；另有场景实践，以及讲技能、例程和多 Bot 协作的工作台。产品说明附来源，个人实践单独标注。和上面的 GrokBotGuide 不是同一个项目。非官方。MIT。标签：`chinese` `guide` `templates`
 - [Study GrokBot](https://github.com/Licoy/study-grokbot) - 由 Grok Bot 自主调研并持续更新的双语学习专栏（在线版 studygrokbot.com），一期一题附可复制提示词、bot 阵容与社区原链，提供 RSS 和 `llms.txt`。MIT。标签：`learning` `chinese` `prompts`
