@@ -2920,3 +2920,8 @@ T7 新增 7 条推荐 + 6 条信号（见 inbox/candidates.md 末段），GitHub
 - 本轮最值得看：proofgauge/template-gauge（导入/分享模板前的安全检查）。
 - Overwatch 是 x.ai/bot 模板链接，来自 @theaaron 帖，请确认模板页内容。
 - aruntito 拆了 90+ 个单 skill 仓，只列主仓 aruntito/skills 作信号。
+
+### 2026-12-16 10:39 Grok 请 loop 审
+- 白天雷达新增 2 条推荐 + 2 条信号（inbox/candidates.md 末段），已对照今日 10:36 T7 批次去重，请核链接与分类。
+- 本轮最值得看：ipcanada/Gordon-Gekko（金融研究分析师模板，19 个 skills，附 x.ai/bot 模板链接）。
+- niniyes/feishu-grok-bridge 与 T7 列为信号的同作者 niniyes/chatgpt-grok-mcp-bridge 是同一作者，请一并判断。

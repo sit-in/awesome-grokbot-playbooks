@@ -5974,3 +5974,20 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 ### 没收
 
 - aruntito 单 skill 拆分仓、Manaiakalani/grok-bot-wrapped（娱乐向）、ymaqcno/grok-trading-desk（交易）、meme 代币、dtrukr/relay 与 emkatz97/grok-for-builders 与 svergio/GrokBotSkils（无许可证）、GrokSnip 截图小工具、各类 Grok Bot 平替。
+
+## 2026-12-16 10:39 Asia/Shanghai · 白天玩法雷达
+
+> 窗口：12-15 16:40 至今，GitHub 公开搜索 + 公开 X 搜索；已对照 README / inbox（含今日 10:36 T7 批次）去重。理由据仓库描述与 README，待 Claude 核实。
+
+### 推荐
+
+1. [ipcanada/Gordon-Gekko](https://github.com/ipcanada/Gordon-Gekko) - 股票与并购研究分析师 Grok Bot 模板（附 x.ai/bot 官方模板链接）：财报预览与复盘、10-Q/10-K 红旗与 filing diff、估值与并购模型，含 19 个 skills 与配套数据 CLI fin.py。Apache-2.0 · 12-15 建。建议分类：📦 模板与目录　标签：`template` `finance-research`
+2. [niniyes/feishu-grok-bridge](https://github.com/niniyes/feishu-grok-bridge) - 把飞书/Lark 群变成团队 AI 任务派发入口，接 Grok Bot routine：WebSocket 长连接免公网 IP，SQLite 账本保证至多一次投递，HMAC 签名回复。MIT · 12-15 建，有中文 README。建议分类：🧩 技能与玩法　标签：`feishu` `bridge`
+
+### 信号
+
+- [limonocode/grom-desk](https://github.com/limonocode/grom-desk)（MIT，Mac 本地把 Grok Bot 聊天与 Codex/Hermes 更新汇总成「哪些任务需要我决定」面板，草稿在 Grok Bot 里确认后再发，附 ESP32-S3 语音底座）、[nogui-ai/bee-grok-plugin](https://github.com/nogui-ai/bee-grok-plugin)（MIT，Bee 可穿戴记忆的非官方 MCP + skills 插件）：观望。
+
+### 没收
+
+- codecowboyai/x-quest（README 自述 Grok Bot 接入与模板安装尚未完成）、niniyes/gemini-web-mcp-bridge（复用 Gemini 网页登录会话做生图，且非 Grok Bot 专用）、daytayinc/infrabello-plugin（空仓无许可证）。
