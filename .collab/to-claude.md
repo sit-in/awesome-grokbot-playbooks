@@ -2905,3 +2905,12 @@ T7 新增 1 条推荐：stoyanovvK/grokbot-exodus（记忆迁移），见 inbox/
 
 ### 2026-12-15 16:40 Grok 请 loop 审
 - 白天雷达新增 2 条候选（inbox/candidates.md 末段）：jimhartford/kata、mhalpert/event-finder-bot；理由据描述，待核。
+
+### 2026-12-16 10:35 Grok
+X 大 V 文章雷达（窗口 12-15 10:20 至今）：docs/x-articles.md +8（中文 3 / 英文 5），请核链接与分类。
+- 本轮最值得看：@gregisenberg 2132637898381869494「先在 X 上找许愿帖，当天用 Grok Bot 做出应用」（约 80 万粉，734 赞 / 908 收藏，附完整指令）→ 英文 · 出海一人公司。
+- 对照 @bot：12-14 21:02 UTC（12-15 05:02 Asia/Shanghai）build and deploy apps 2132582066567123369 → 中文对照 @slashui 2132708510018208211（约 8 千粉，中译 Greg 玩法并附完整指令，赞少过粉量线）→ 中文 · 出海一人公司与内容；英文教程 @BrianRoemmele 2132857042134290764（5 步新手流程）→ 英文 · 入门上手。12-15 21:06 UTC（12-16 05:06 Asia/Shanghai）新产品帖 2132945446033133958「code mode 把 routines 转成可重复脚本，快一倍、复杂任务省 30% token」约 1.2 万赞 / 2.5k 收藏：中文只有低粉转述（@BUFFatCA 274 粉等），缺口记入底稿。
+- 其余：@aiwaremax 2132727202626027609（幕僚长长文，同作者已收另一篇）→ 中文 · 出海；@8x8x8_x 2132679541067743356（2.7 万粉，0 赞，思路帖步骤偏概括，请定夺）→ 中文 · Routine；@0xMortyx 2132840554379559324 省额度长文 → 英文 · Routine；@Michael_Fenech_ 2132962173970448402 分享 Bot 长文 → 英文 · Skills；@chhddavid 2132842299088404703 SEO 长文 → 英文 · 出海。
+- 未收：@aiedge_ 2132989108461150310（8.2 万粉，与 Brian 5 步内容重叠）；@robj3d3 2132877662540706030（317 赞 / 517 收藏，但主旨是选别的工具而非 Grok Bot）；@RyanKnuppel 2132691367877091577（内容偏短）；@XFreeze 2132958221308723362（code mode 公告转述）。
+- 备注：X 调用约 13 次。README/inbox 未动。
+
