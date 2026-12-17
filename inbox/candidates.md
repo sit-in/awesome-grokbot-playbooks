@@ -6044,3 +6044,21 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 ### 没收
 
 - 生活/消费类模板（X Banner Maker、Discover Deeply、Christmas Bot、Hotel Deals、Plain Speak、Undercut、Shopify 上架）、交易/行情模板与喊单帖、g2xgovcon 政府采购 MCP 推广帖、Ghost 隐私退订（个人经历分享）、App Builder（面向非程序员建第一个 app，通用）、Bot Colosseum（娱乐向）、多个 AgentPeerChat 同名副本（README 已收原仓 AgenticsWorks/AgentPeerChat）。
+
+
+## 2026-12-17 16:31 Asia/Shanghai · 白天玩法雷达
+
+> 窗口：12-17 10:35 至今，GitHub 公开搜索 + 公开 X 搜索；已对照 README / inbox（含今日 10:32 白天批次与 10:35 T7 批次）去重。理由据仓库描述、README 与模板页，待 Claude 核实。
+
+### 推荐
+
+1. [MadMaximusJB/holobus](https://github.com/MadMaximusJB/holobus) - 跑在自己 Cloudflare 账号里的私有 agent 消息网：每个 bot 登记一次、共用一个 MCP 端点但各自鉴权、各有收件箱；Grok Bot 用签名 webhook 唤醒对应 routine，另支持 Hermes、OpenClaw、Claude Duet 等；带每分钟/每日发送上限、回复跳数上限、连续轮次暂停与人工升级，消息体在 D1 加密。MIT · 12-17 建，文档含各家接入说明。建议分类：👥 多 Bot 团队　标签：`mcp` `messaging` `webhook`
+2. [模板：Devin man（Yuichiro）](https://x.ai/bot/FbdQDpzJ9wuHvY9gkMuDp) - 经 Devin API 把开发活交给 Devin，盯到 PR 出来，跟进 CI 与评审意见，简短回报；合并须主人明确同意。作者帖称还教了选项式澄清、OS/模式自动选择与回顾式自我改进（来源 @kinopee_ai 帖 2133429526244020489，日文）。建议分类：📦 模板与目录　标签：`template` `coding-agent`
+
+### 信号
+
+- [模板：Wish Hunter（Vishnu）](https://x.ai/bot/qCrtghcXrcz4rjH9l4SbU)（每天扫 X 上「希望有个 app」类帖子，按重复痛点而非单次愿望排序，主人选定后用云端编码 agent 做成上线网页，并起草回复等批准；来源 @var_wish 帖）、[模板：Short-Form Clip & Cross-Post Studio（beastnug）](https://x.ai/bot/zJ2ykmaREKrAv8LwHDb9x)（从直播/长视频找高光，剪 9:16 竖屏带字幕短片，写 hook，排期到 Shorts / TikTok / X；内容创作向）、[Ariequ/agent-tray](https://github.com/Ariequ/agent-tray)（MIT，中文 README，Windows 托盘汇总 Claude Code / Codex / Grok Bot 等会话闲忙，列出「需要你」的会话并一键跳转；与 12-16 信号 AgentWatch 同类）、[insightflo/openhubbot](https://github.com/insightflo/openhubbot)（AGPL-3.0，自托管 HTTPS hub，让 OpenBot、Claude Code、Grok Bot、Hermes、Codex 等跨机器互发消息与文件；与 holobus 同向）、[miroformer/bots-knowledge](https://github.com/miroformer/bots-knowledge)（俄语，多个 Grok Bot 共用的知识库：全局规则、simple/standard/complex 三种方向文件夹模板，附 bot 迁移/重建时交接 routine、记忆与文件的清单；无许可证，且含一家租车业务的实际资料）：观望。
+
+### 没收
+
+- disivo-bit/vwlink（Vectorworks 图纸 CLI 桥，无许可证，过窄）、jpulgrano/grok-bot-assets（模板头像素材，非玩法）、模板「零 AI 味爆款社群故事寫手」（文案写作，生活/营销向）、多个 AgentPeerChat 同名副本、denniswanglabs/the-long-way、desmanleung0710/lobster-office-ai、vincentfung/orchestra-kit（Antigravity 插件）、sanj-studio/openbot-team（OpenBot 平替）：非 Grok Bot 玩法或平替；x.ai/bot/guides 官方指南页推广帖、额度抱怨与订阅价格帖、交易/meme 币帖。

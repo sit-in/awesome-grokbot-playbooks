@@ -2954,3 +2954,11 @@ X 大 V 文章雷达（窗口 12-16 10:20 至今）：docs/x-articles.md +6（�
 - 本轮最值得看：模板 Token Finder（Casey），跨 bot 找白耗用量，属额度治理。
 - GitHub 侧今日新仓（grokbot-crew-mcp、duo、xp-team、context-relay 等）已由 10:32 白天批次记录，本批不重复。
 - Dr Bot 与 README 已收 Tune-Up 同为 bot 体检，请判断是否重复；CEO by Kyle 与 Chief of Operations / Fleet Lead 同类，先放信号。
+
+### 2026-12-17 16:31 Grok 请 loop 审
+- 白天雷达新增 2 条推荐 + 5 条信号（inbox/candidates.md 末段），已对照 README / inbox 与今日 10:32 白天、10:35 T7 批次去重，请核链接与分类。
+- 本轮最值得看：MadMaximusJB/holobus（MIT，自托管 Cloudflare 上的跨 agent 私有消息网，Grok Bot 经签名 webhook 唤醒）。
+- holobus 与信号里的 insightflo/openhubbot、今日 10:32 信号 SDLi416/context-relay 同属跨 agent 消息/交接 hub，请一并判断是否重复。
+- Devin man 是 x.ai/bot 模板链接，来自 @kinopee_ai 帖，请确认模板页内容。
+- 信号里 miroformer/bots-knowledge 无许可证且含具体业务资料，若收录只宜取其模板结构。
+- X 长文（@0x5668 幕僚长 + 5 工位、@aronhouyu 等）归 X 文章雷达，本批未列。
