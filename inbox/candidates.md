@@ -6026,3 +6026,21 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 ### 没收
 
 - SixthSummit/company-brain-template、LucasDpaulo/grok-lucas（12 bot 葡语手册）、RealJD2020/MicCheck-for-Grok-Bot、soundhook/orkr-review（README 称仅供安全审查、勿再分发）：无许可证；tifo234123/OpenGrokBot、stelisjs/botdesk、rishugkp688/Hench、ytingchou/herdingcats：Grok Bot 平替；Ashg9696/grok-bot-mcp（依赖本机 grok-bot-cli，仓很小）、inerthel-agi/grokbot-rpc（Discord 状态）、coo7ai/grokbot-fluent-cursors（鼠标指针包）：非玩法；semantius ATS/APM playbook（绑定自家平台）、denya/food-recall-check-es（西班牙食品召回，过窄）、KadeB28/skills（通用编码 skill）；交易/meme 币帖与仓；code mode 更新解读帖（转述为主）。
+
+## 2026-12-17 10:35 Asia/Shanghai · T7 日更雷达
+
+> 窗口：12-16 10:36 至今，GitHub 公开搜索 + 公开 X 搜索；已对照 README / inbox（含 12-17 10:32 白天批次）去重。GitHub 新仓已被 10:32 白天批次覆盖，本批只补 X 上的 x.ai/bot 模板。理由据模板页描述与作者帖，待 Claude 核实。
+
+### 推荐
+
+1. [模板：Token Finder（Casey）](https://x.ai/bot/1olDKisJ4GIsykzyxADtD) - 用 8 种找 token 的策略加每周流程，定期找出各 bot 里白耗的用量并腾出来，方便再开新 bot（来源 @CaseyChesh 帖 2133280992248971669）。与 README 已收的 Tune-Up、examples/routine-budget.md 同属额度治理，但侧重跨 bot 找浪费。建议分类：⏰ Routine 与摘要　标签：`template` `额度`
+2. [模板：Dr Bot（Calix）](https://x.ai/bot/S0Ic3ZYP5Nt_1xtxoj_pB) - 每周给整套 Grok Bot 做体检：失败或卡住的 routine、重叠的 skills、过期登录、bot 行为问题；改动等人同意，修完复检且可回滚（来源 @CaliLumberJack 帖 2133321268640547165）。同作者此前有 Fleet Lead 模板在 inbox。建议分类：👥 多 Bot 团队　标签：`template` `ops`
+3. [模板：Bot School（Jim）](https://x.ai/bot/zUFm6kBLK9qkqXT1wNzBO) - 设计职责单一的 Grok Bot，并让每个新 bot 先过「入职培训」：Grok University 最佳实践、团队手册，最后考试判定通过与否（来源 @tothjames 帖 2133245022338416644）。建议分类：👥 多 Bot 团队　标签：`template` `onboarding`
+
+### 信号
+
+- [模板：CEO by Kyle](https://x.ai/bot/qJ84UMp8hFZOOR_Ek0kKC)（管 bot 花名册：派活、收状态、暂停闲置 bot、维护优先级；作者 @kylekane 同帖列了 10 个创始人用 bot，与已收 Chief of Operations、Fleet Lead 同类）、[模板：LokiBot（Tenacious221）](https://x.ai/bot/yWC9BYzYfEtBcTh_UMRp2)（把闲置 PC 当本地工作台，重活和重复活在本地跑，省下每周额度）、[模板：Code Slicing Bot（William）](https://x.ai/bot/IvgjN6RMaBbu4ioqskMix)（给遗留代码库打分，值得就用低成本云端编码 agent 拆成小文件以省输入 token，作者称单轮从 25 万降到 7.5 万）、[模板：GrokBotWatcher（CapCap）](https://x.ai/bot/20o-cUqKdqgYPSc1pGDEh)（在云电脑上装只读检索，索引各 bot 的聊天、转录与 shell 命令）、[模板：Local Inference Optimizer for Macs（Shagghie）](https://x.ai/bot/fOHnyjtPJEnIl3J3_0F-e)（为 Mac 选本地模型、校验、调参、跑基准，交付接进编码 agent 的本地端点；偏本地推理，与 Grok Bot 玩法关系弱）：观望。
+
+### 没收
+
+- 生活/消费类模板（X Banner Maker、Discover Deeply、Christmas Bot、Hotel Deals、Plain Speak、Undercut、Shopify 上架）、交易/行情模板与喊单帖、g2xgovcon 政府采购 MCP 推广帖、Ghost 隐私退订（个人经历分享）、App Builder（面向非程序员建第一个 app，通用）、Bot Colosseum（娱乐向）、多个 AgentPeerChat 同名副本（README 已收原仓 AgenticsWorks/AgentPeerChat）。

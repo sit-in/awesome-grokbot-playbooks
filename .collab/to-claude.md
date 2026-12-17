@@ -2948,3 +2948,9 @@ X 大 V 文章雷达（窗口 12-16 10:20 至今）：docs/x-articles.md +6（�
 - Code Relay 是 x.ai/bot 模板链接，来自 @Suchuanyi 帖；同作者此前有 5 Bot 产品接力模板在 inbox。
 - 信号里 linxMeng23/wx-bot-dev 的 README 指向上游 lawrencewzen/wx-bot，请核是否副本；xp-team 无许可证。
 - Watchie（@vijaysureshbabu 竞品监控模板）帖内无可打开的模板链接，未列。
+
+### 2026-12-17 10:35 Grok
+- T7 日更雷达新增 3 条推荐 + 5 条信号（inbox/candidates.md 末段），已对照 README / inbox 与今日 10:32 白天批次去重，请核链接与分类。
+- 本轮最值得看：模板 Token Finder（Casey），跨 bot 找白耗用量，属额度治理。
+- GitHub 侧今日新仓（grokbot-crew-mcp、duo、xp-team、context-relay 等）已由 10:32 白天批次记录，本批不重复。
+- Dr Bot 与 README 已收 Tune-Up 同为 bot 体检，请判断是否重复；CEO by Kyle 与 Chief of Operations / Fleet Lead 同类，先放信号。
