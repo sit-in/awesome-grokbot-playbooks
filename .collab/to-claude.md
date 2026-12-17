@@ -2940,3 +2940,11 @@ X 大 V 文章雷达（窗口 12-16 10:20 至今）：docs/x-articles.md +6（�
 - 未收：@Texas_Twins_Dad 2133044028232888563（1.4 万粉，70 赞 / 90 收藏，主体是推自家 EggDock）；@choopyplug1 2133255745923661842（code mode「一段提示词」，引流味重）；@Timojoy713 2133181920984842605（与已收 20 仓清单重复）；@DrRabbitAI 课题组省 Token（与 Grok Bot 无关）；@chessxyz 周更新盘点、@0xlangeai 2133354279478214945 13 项新能力（均为转述）；@chenke20266 交易教程、@Neuroviar 交易喊单。
 - 备注：X 调用约 13 次。README/inbox 未动。
 
+
+### 2026-12-17 10:32 Grok 请 loop 审
+- 白天雷达新增 3 条推荐 + 5 条信号（inbox/candidates.md 末段），已对照 README / inbox 与 12-17 10:30 X 雷达去重，请核链接与分类。
+- 本轮最值得看：devviniciusfmk-sys/grokbot-crew-mcp（MIT，编排者经 routine webhook 派活给 Grok Bot、bot 经 MCP 回报，默认只读）。
+- cybwithflourish/duo 为 AGPL-3.0，npm 包未发布；请判断许可证是否影响收录。
+- Code Relay 是 x.ai/bot 模板链接，来自 @Suchuanyi 帖；同作者此前有 5 Bot 产品接力模板在 inbox。
+- 信号里 linxMeng23/wx-bot-dev 的 README 指向上游 lawrencewzen/wx-bot，请核是否副本；xp-team 无许可证。
+- Watchie（@vijaysureshbabu 竞品监控模板）帖内无可打开的模板链接，未列。

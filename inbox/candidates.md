@@ -6008,3 +6008,21 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 ### 没收
 
 - rjzsharma433-maker/GrokBotBrainAndroid（只有一行 README，无许可证）、AIloveYou89/Grok-bot（越南语个人 bot 团队快照，无许可证）、mrsharma213/adskill（技能领取落地页，无许可证）、anxitteray/sunrise-grok（Obsidian 日历插件副本，非 Grok Bot 玩法）、Ray-zuo/DeepDive（Windows 桌面 agent，仅 UI 像 Grok Bot）、AntiQuality/grokbot-cli（无许可证，且与已收 CLI 同类）、jordanxjason08-ironman/Grok-University-CN（课程配音站，非玩法）、生活类模板（Quiz Me、Fridge Dinner、Legit Check、Therapy、K-8 作业辅导等）、交易/meme 币帖。
+
+## 2026-12-17 10:32 Asia/Shanghai · 白天玩法雷达
+
+> 窗口：12-16 16:32 至今，GitHub 公开搜索 + 公开 X 搜索；已对照 README / inbox（含 12-16 白天批次与 12-17 10:30 X 雷达）去重。理由据仓库描述与 README，待 Claude 核实。
+
+### 推荐
+
+1. [devviniciusfmk-sys/grokbot-crew-mcp](https://github.com/devviniciusfmk-sys/grokbot-crew-mcp) - Grok Bot 团队的 MCP 任务板：编排者（Claude Code 或任意 MCP 客户端）调 dispatch_task，服务端经官方 routine webhook 叫醒对应 bot；bot 再经 MCP 领任务、报进度、交结果，编排者用 get_task / wait_for_task 取回。只用官方两条通道、不碰桌面端私有接口；默认只读，另有带每日上限的 controlled 模式。MIT · 12-16 建，有 CI 与演示。建议分类：👥 多 Bot 团队　标签：`mcp` `orchestration` `webhook`
+2. [cybwithflourish/duo](https://github.com/cybwithflourish/duo) - 让不同账号下的 Grok Bot 共建一个项目：共享信箱、交接与主人审批走一个小 hub（Cloudflare Worker 或本机 + 隧道），任务、交接与决定写进仓库里的 `.duo` 文件随 git 留存；签名 webhook 唤醒对方 bot，跨账号传文件用 put_artifact / get_artifact，另支持 A2A / ACP。AGPL-3.0 · 12-16 建，文档齐全；npm 包尚未发布，需从 clone 构建。与已见的 Duobot 家庭模板不是同一项目。建议分类：👥 多 Bot 团队　标签：`multi-account` `collaboration`
+3. [模板：Code Relay（Suchuanyi）](https://x.ai/bot/0lUmHUz5jWPraqeFqDiQK) - 把本机编码任务按已有订阅依次分派：zcode-bridge → codex-bridge → Cursor Cloud Agent（控制本机）；首次运行检查本机装了 zcode 还是 codex 并自动装对应桥，仓库支持 pstack 时各层保留 /poteto-mode；作者称目前只在 macOS 验证（来源 @Suchuanyi 帖 2133374816849707306）。建议分类：📦 模板与目录　标签：`template` `coding-agent`
+
+### 信号
+
+- [stefanosagent2026/xp-team](https://github.com/stefanosagent2026/xp-team)（极限编程六 bot 团队模板：每角色独立 brief 与记忆，bot 直接互发消息，routines 跑节奏，Driver 启动云端编码 agent 开 PR，GitHub 为记录源；附 9 个 routine 文件与首个 backlog；无许可证）、[yan412/Meal-Prepping-Grokbots](https://github.com/yan412/Meal-Prepping-Grokbots)（MIT，planner + shopper 双 bot 做高蛋白备餐、盯 pantry、写烹饪指南并填超市购物车，结账留给人；生活向但双 bot 分工清楚）、[linxMeng23/wx-bot-dev](https://github.com/linxMeng23/wx-bot-dev)（MIT，经腾讯官方 ClawBot / iLink 把微信接入 Grok Bot 等 Personal Agent，SQLite 收件箱、只出站，webhook 或 pull 投递；README 指向上游 lawrencewzen/wx-bot，请核是否副本）、[SDLi416/context-relay](https://github.com/SDLi416/context-relay)（MIT，有中文说明，Cloudflare Workers 上的临时跨 agent 上下文交接 hub，远程 MCP，几分钟过期或阅后即焚，支持 Grok Bot 等云端 agent）、[proyecto26/agent-coop-skills](https://github.com/proyecto26/agent-coop-skills)（MIT，两个编码 agent 在同一仓库分工：Player 1 实现并测试、Player 2 独立复核，Player 2 可为 Grok Bot 等云端 agent；来源 @jdnichollsc 帖）：观望。
+
+### 没收
+
+- SixthSummit/company-brain-template、LucasDpaulo/grok-lucas（12 bot 葡语手册）、RealJD2020/MicCheck-for-Grok-Bot、soundhook/orkr-review（README 称仅供安全审查、勿再分发）：无许可证；tifo234123/OpenGrokBot、stelisjs/botdesk、rishugkp688/Hench、ytingchou/herdingcats：Grok Bot 平替；Ashg9696/grok-bot-mcp（依赖本机 grok-bot-cli，仓很小）、inerthel-agi/grokbot-rpc（Discord 状态）、coo7ai/grokbot-fluent-cursors（鼠标指针包）：非玩法；semantius ATS/APM playbook（绑定自家平台）、denya/food-recall-check-es（西班牙食品召回，过窄）、KadeB28/skills（通用编码 skill）；交易/meme 币帖与仓；code mode 更新解读帖（转述为主）。
