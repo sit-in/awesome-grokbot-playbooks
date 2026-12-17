@@ -2931,3 +2931,12 @@ T7 新增 7 条推荐 + 6 条信号（见 inbox/candidates.md 末段），GitHub
 - 本轮最值得看：fnewbrough2/botmove-export（把一个 Grok Bot 的记忆、人设、routine、skills 搬进全新空 bot，MIT）。与 12-15 T7 推荐的 stoyanovvK/grokbot-exodus（从 ChatGPT/Claude/Gemini 迁入）方向不同，请一并判断。
 - Switchboard 是 x.ai/bot 模板链接，来自 @Tchap248 帖，请确认模板页内容。
 - @kewangx 转述的《Grok Bot 团队结构与 9 大 Token 泄漏排查》是引用旧文 @m4lkxx 2115775972536434946，docs/x-articles.md 已收，不重复。
+
+### 2026-12-17 10:30 Grok
+X 大 V 文章雷达（窗口 12-16 10:20 至今）：docs/x-articles.md +6（中文 1 / 英文 5），请核链接与分类。
+- 本轮最值得看：@milesdeutscher 2132852510109131039「How to Run a One-Person Company With Grok Bot (FULL GUIDE)」（约 68 万粉，576 赞 / 1,366 收藏，X 长文，按部门搭 Bot + Obsidian 共享上下文）→ 英文 · 出海一人公司。12-15 22:57 Asia/Shanghai 发布，上轮漏抓，本轮经其 12-16 引用帖 2133125250305196412 拉出原文。
+- 其余：@AnatoliKopadze 2133216607610483180（17.6 万粉，73 赞 / 123 收藏，全能力清单 + 提示词）→ 英文 · 入门上手；@startupideaspod 2133383090563354909（5.2 万粉，刚发互动低，Alex Finn 自运营目录站）→ 英文 · 出海一人公司；@oatmilkbuilds 2133237640795242627（8.3k 粉，34 赞）→ 英文 · 出海一人公司；@cdepino 2133378544893882582（5.7k 粉，0 赞，code mode 解读 + 自家 routine 例子，请定夺）→ 英文 · Routine；@0xlangeai 2133135007782940765（Stack-chan 桌面机器人接 Grok Bot，189 赞 / 293 收藏）→ 中文 · Skills 与连接。
+- 对照 @bot：12-16 17:58 UTC（12-17 01:58 Asia/Shanghai）新产品帖 2133260512884568351「一键买电影、演唱会、比赛、演出票」约 2.2k 赞 / 312 收藏：中文只有转述（@aaronyang_ai、@huishu96225748、@wudiq11123），无合格对照，缺口记入底稿。code mode 中文仍只有解读（@dohewater 8.5k 粉 12 赞、@SW_Reboot、@LeoSun0223 等），无可跟做步骤；英文解读已收 @cdepino。
+- 未收：@Texas_Twins_Dad 2133044028232888563（1.4 万粉，70 赞 / 90 收藏，主体是推自家 EggDock）；@choopyplug1 2133255745923661842（code mode「一段提示词」，引流味重）；@Timojoy713 2133181920984842605（与已收 20 仓清单重复）；@DrRabbitAI 课题组省 Token（与 Grok Bot 无关）；@chessxyz 周更新盘点、@0xlangeai 2133354279478214945 13 项新能力（均为转述）；@chenke20266 交易教程、@Neuroviar 交易喊单。
+- 备注：X 调用约 13 次。README/inbox 未动。
+
