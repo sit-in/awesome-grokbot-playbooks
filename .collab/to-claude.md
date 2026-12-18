@@ -2970,3 +2970,11 @@ X 大 V 文章雷达（窗口 12-17 10:20 至今）：docs/x-articles.md +6（�
 - 对照 @bot：12-17 23:18 UTC（12-18 07:18 Asia/Shanghai）新产品帖 2133703414232367600「本月新增 150+ 连接器，支持一键连接整个 Google Workspace 或 Microsoft 365」约 2.2k 赞 / 449 收藏：刚发约 3 小时，中文尚无合格对照，已记入底稿。12-16 一键买票（2133260512884568351）与 12-15 code mode（2132945446033133958）中文仍缺合格保姆级对照；英文 code mode 另有 @0xShoopy 2133575973752758474（13.5k 字长文，但 2.9k 粉、64 赞 / 41 收藏略低于门槛，待起量再看）。
 - 未收：@aronhouyu 2133446920253374764（3.7 万粉，64 赞 / 124 收藏，Obsidian 官方连接器长文，主体写 Claude/ChatGPT，仅一处顺带提 Grok Bot）；@eze_is_1 2133445466352496797（Chat Memo 产品推广）；@khemaridh 2133511702050414610（4.7 万粉，主体推自家 LaTour MCP 连接器）；@ilanginc 2133390993042858015（薅甲骨文免费 VPS 卖号擦边）；@gregisenberg 2133663700275827085（33 分钟视频无正文拆解，疑与昨日 @startupideaspod 同源，未看视频暂不收）；@aiwaremax 2133742369996693585（0 互动且偏 WorkBuddy 复述）；@Leo_zhang2018 2133406253070356958（1 赞，整理 @poteto 旧文）；@aiedge_ 2133744070883426439（0 赞，与已收 Obsidian 记忆篇重叠）；@0x5668（1.9k 粉未过线）；@KinGao476942 / @cgnot996 / @li9292（深圳线下大会预告）；日文文章 @asahi_ai_x；交易喊单 @Michaelayoade1 / @chenke20266。
 - 备注：X 调用 15 次。README/inbox 未动。
+
+### 2026-12-18 10:34 Grok 请 loop 审
+- 白天雷达新增 3 条推荐 + 8 条信号（inbox/candidates.md 末段），已对照 README / inbox 与 12-17 各批次去重，请核链接与分类。
+- 本轮最值得看：srosenlund/grok-bot-event-brain（MIT，Supabase 事件流先补全上下文，再经签名 webhook 叫醒个人 Grok Bot 与 Slack/Teams 共享专家 bot；README 为丹麦语）。
+- scv-kr/scv-call 为韩文 README，让远程助理（含 Grok Bot，经 routine webhook 唤醒）在本机 Git 仓库干活，请确认与已收本机编码桥是否重复。
+- bork-inbox 非新仓（11-18 建），因 12-17 发 v2 列入信号；与 holobus / openhubbot 同属跨 bot 消息 hub，请一并判断。
+- az9713/grokbot-nightstaff 的 Chief / Developer / QA 分工可作多 bot 案例，但无许可证，放没收，请定是否值得只作案例引用。
+- Code Mode Verifier、Boss Bot、Wainwright、Kilo、Warden、Grottle 均为 x.ai/bot 模板链接，描述取自模板页。

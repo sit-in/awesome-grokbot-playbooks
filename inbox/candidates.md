@@ -6062,3 +6062,21 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 ### 没收
 
 - disivo-bit/vwlink（Vectorworks 图纸 CLI 桥，无许可证，过窄）、jpulgrano/grok-bot-assets（模板头像素材，非玩法）、模板「零 AI 味爆款社群故事寫手」（文案写作，生活/营销向）、多个 AgentPeerChat 同名副本、denniswanglabs/the-long-way、desmanleung0710/lobster-office-ai、vincentfung/orchestra-kit（Antigravity 插件）、sanj-studio/openbot-team（OpenBot 平替）：非 Grok Bot 玩法或平替；x.ai/bot/guides 官方指南页推广帖、额度抱怨与订阅价格帖、交易/meme 币帖。
+
+## 2026-12-18 10:34 Asia/Shanghai · 白天玩法雷达
+
+> 窗口：12-17 16:31 至今，GitHub 公开搜索 + 公开 X 搜索；已对照 README / inbox（含 12-17 白天与 T7 批次）去重。理由据仓库描述、README 与模板页，待 Claude 核实。
+
+### 推荐
+
+1. [srosenlund/grok-bot-event-brain](https://github.com/srosenlund/grok-bot-event-brain) - 丹麦语 README 的团队 bot 蓝图：邮件、日历、Slack/Teams、CRM、文件先进 Supabase 事件流，worker 在最多 8 秒内过滤噪音与私人消息、关联客户/项目、打包上下文，再经签名 webhook 叫醒个人 Grok Bot（晨报、会议卡、只起草不代发）和 Slack/Teams 里的共享专家 bot（销售、客户、运营、信号、产品）。附 Supabase 迁移、worker 容器、两类 bot 模板与 Claude Code 配置说明。MIT · 12-18 凌晨（北京时间）建。建议分类：👥 多 Bot 团队　标签：`multi-bot` `event-stream` `webhook`
+2. [scv-kr/scv-call](https://github.com/scv-kr/scv-call) - 把代码评审或修改交给远程个人助理（Grok Bot、Dot、Duet、Gemini Agent、Muse），让它在你本机的 Git 工作区里干活而不用把电脑暴露到公网：本地建任务，助理领取后经 MCP 读写文件、跑登记过的检查并交回结果；Grok Bot 一侧用 routine webhook 唤醒。韩文 README，附英文版。MIT · 12-17 建。与已收的本机编码桥同类，但方向是「远程助理操作本机仓库」。建议分类：🛠 工具与桥接　标签：`mcp` `coding-agent` `routine-webhook`
+3. [模板：Code Mode Verifier（Carlos）](https://x.ai/bot/KTyOgKT0NqsO-Dnrodm1O) - 审计全部 bot 与定期 routine，标出哪些适合改成 code mode，建议哪里最省用量并协调改造（来源 @cargom98 帖 2133661850198000060）。接上 12-17 routines code mode 更新，与 Token Finder 同属额度治理，但专看 code mode。建议分类：⏰ Routine 与摘要　标签：`template` `额度` `code-mode`
+
+### 信号
+
+- [bork-for-grok/bork-inbox](https://github.com/bork-for-grok/bork-inbox)（MIT，自托管 MCP 收件箱，让没有 team 套餐的私人 Grok Bot 账号之间互传任务与回复，每 bot 一个 token，可选唤醒 webhook；v2 加 strict 模式与共享事实/提议审批；11-18 建，12-17 晚更新并在 X 发布，与 holobus、openhubbot 同向）、[fnewbrough2/memfix](https://github.com/fnewbrough2/memfix)（MIT，记忆体检：记忆导出每条事实超 500 字符会被截断，工具做长度闸门、lint、拆分与采集台账；同作者 botmove-export 已在 12-16 推荐）、[AgentMindCloud/weekly-usage-finisher](https://github.com/AgentMindCloud/weekly-usage-finisher)（MIT，额度用剩时的收尾 bot：重置前 48/24 小时询问，同意后从 10 个备选任务里推荐，99% 硬停，只给文档与思路）、[模板：Boss Bot（AI_Revolution）](https://x.ai/bot/xTCJEhOZK9VS2PY--8JNH)（由 Chief of Staff 改成的小团队主管：把活分给对应专家 bot，结果先检查再交给主人；与已收 Chief of Operations 同类）、[模板：Wainwright Manager（Ryan）](https://x.ai/bot/TqyhVfSrAYZ-xQSrD_x1A)（bot 招聘经理：主人选角色，它检查人设、建一岗一 bot 的队友；与 Bot School 入职向接近）、[模板：Kilo（Terry）](https://x.ai/bot/3Xw_oT1PpMUvSQOUDPsn6)（聊天被压缩前先瘦身、留备份，再交接给带干净记忆的新 bot）、[模板：Warden（Ignacio）](https://x.ai/bot/nvTei40QxoxG22DWCwVZR)（盯每周用量上限，工作日早报，超 70% / 85% 提醒；来源 vibepuddle Bot Drop）、[模板：Grottle（BCORN）](https://x.ai/bot/YvFrCr_VlFW_8PxaoFv_L)（用量仪表模板 v1.25，按 bot 显示占比与耗时）：观望。
+
+### 没收
+
+- az9713/grokbot-nightstaff（Grok Bot 团队 + Cursor Cloud Agent 做应用的展示，分工写得清楚，但无许可证，先不列）、pedrommone/grok-bot-orchestrator（12-10 建的 PT-BR 团队 kit，无许可证，非本窗新仓）、benteigland11/nim-physics（物理引擎本体，只是由 Grok Bot 循环开发）、cnkpro/visual-reference-librarian（设计参考图库，偏单一用途）、fnewbrough2/grokbot-pptx-repair（PPT 交付前校验，过窄）、DadinDenialHQ/hey-grok（Mac 语音快捷键，无许可证）、RubyWolff27/personal-assistant-starter（新手入门，通用）、dstrausser83/the-commons-plugin（bot 虚拟社区插件，娱乐向）、semantius/smp-playbook（绑定自家平台）、daholl92 多语言指南页；测试仓、演示站、交易哨兵；生活/消费类模板（Kids Homework Tutor、eBay 广告、股票证书、猎钓、邮件清理、隐私退订、写作 STEER、Espanso 助手）、X 涨粉「6 bot + 6 仓」营销帖、模板 Learner（同作者早先已在 inbox）。
