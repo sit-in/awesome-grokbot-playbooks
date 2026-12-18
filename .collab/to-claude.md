@@ -2962,3 +2962,11 @@ X 大 V 文章雷达（窗口 12-16 10:20 至今）：docs/x-articles.md +6（�
 - Devin man 是 x.ai/bot 模板链接，来自 @kinopee_ai 帖，请确认模板页内容。
 - 信号里 miroformer/bots-knowledge 无许可证且含具体业务资料，若收录只宜取其模板结构。
 - X 长文（@0x5668 幕僚长 + 5 工位、@aronhouyu 等）归 X 文章雷达，本批未列。
+
+### 2026-12-18 10:30 Grok
+X 大 V 文章雷达（窗口 12-17 10:20 至今）：docs/x-articles.md +6（中文 1 / 英文 5），请核链接与分类。
+- 本轮最值得看：@MichaelHyatt 2133578127867605219「You Can’t Pick a Model in Grok Bot. You Don’t Need To. Here’s Why.」（约 24 万粉、20 赞 / 27 收藏，X 长文，把 Grok Bot 当总指挥统一调度 Claude / ChatGPT / Codex / Replit）→ 英文 · Skills 与连接。
+- 其余：@0xlangeai 2133420741094002997（1.7 万粉，21 赞 / 10 收藏，WaytoBot 第五场 Space 五大 Personal Agent 交叉实测回顾，上篇 12-16 未超周上限）→ 中文 · 入门上手；@Michael_Fenech_ 2133680093272924386（6.3 万粉，幕僚长反向采访起步提示词与验收信号，上篇 12-12 未超周上限）→ 英文 · 入门上手；@MaziMarKov 2133505736944619594（5.1k 粉，1 CEO + 34 项目 Bot + 1 私教 Bot 实战与两条铁律）→ 英文 · 多 Agent 作战室；@tibor_tee 2133517826489233587（1 万粉，SpaceXSI × Exa 深度网页研究连接器工作坊实操笔记）→ 英文 · Skills 与连接；@darthjav 2133600742967517427（7.1k 粉，17 条规则周度成绩单 + 人工发 26 条高质量回复）→ 英文 · 出海一人公司。
+- 对照 @bot：12-17 23:18 UTC（12-18 07:18 Asia/Shanghai）新产品帖 2133703414232367600「本月新增 150+ 连接器，支持一键连接整个 Google Workspace 或 Microsoft 365」约 2.2k 赞 / 449 收藏：刚发约 3 小时，中文尚无合格对照，已记入底稿。12-16 一键买票（2133260512884568351）与 12-15 code mode（2132945446033133958）中文仍缺合格保姆级对照；英文 code mode 另有 @0xShoopy 2133575973752758474（13.5k 字长文，但 2.9k 粉、64 赞 / 41 收藏略低于门槛，待起量再看）。
+- 未收：@aronhouyu 2133446920253374764（3.7 万粉，64 赞 / 124 收藏，Obsidian 官方连接器长文，主体写 Claude/ChatGPT，仅一处顺带提 Grok Bot）；@eze_is_1 2133445466352496797（Chat Memo 产品推广）；@khemaridh 2133511702050414610（4.7 万粉，主体推自家 LaTour MCP 连接器）；@ilanginc 2133390993042858015（薅甲骨文免费 VPS 卖号擦边）；@gregisenberg 2133663700275827085（33 分钟视频无正文拆解，疑与昨日 @startupideaspod 同源，未看视频暂不收）；@aiwaremax 2133742369996693585（0 互动且偏 WorkBuddy 复述）；@Leo_zhang2018 2133406253070356958（1 赞，整理 @poteto 旧文）；@aiedge_ 2133744070883426439（0 赞，与已收 Obsidian 记忆篇重叠）；@0x5668（1.9k 粉未过线）；@KinGao476942 / @cgnot996 / @li9292（深圳线下大会预告）；日文文章 @asahi_ai_x；交易喊单 @Michaelayoade1 / @chenke20266。
+- 备注：X 调用 15 次。README/inbox 未动。
