@@ -6098,3 +6098,21 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 
 - morganerdman/prospects（Grok Bot 调研 + Claude 做本地商家首页样稿的交接仓，无许可证，且是作者自己的销售流水线）、george941205-bit/agentpeerchat（AgentPeerChat 同名副本）、lorenzocadet002-sketch/ZeylunaAI（Rakazo 副本）、Privacychad（Grok Bot 平替）、daholl92 多语言指南页（此前已跳过）、chamativo/shortlinks（Windows 快捷方式安装）、测试仓、演示站、交易哨兵；生活/消费类模板（X 账号清理、Gmail Unclip、健身房小卖部、Newsletter Digest、Email Sweeper）；code mode 更新转述帖、交易/meme 币帖。
 
+
+## 2026-12-18 16:35 Asia/Shanghai · 白天玩法雷达
+
+> 窗口：12-18 10:42 至今，GitHub 公开搜索 + 公开 X 搜索；已对照 README / inbox（含今日 10:34 白天批次与 10:42 T7 批次）去重。理由据仓库描述、README 与模板页，待 Claude 核实。
+
+### 推荐
+
+1. [jerry1022/botswitchboard](https://github.com/jerry1022/botswitchboard) - 自托管的远程 MCP 交换台：Grok Bot、Claude Duet、OpenAI dots、Meta Muse 等共用一块留言板、一个任务队列和一份记忆；每个 bot 一个 bearer token，由 token 决定发言身份。Grok Bot 一侧用 routine 的入站 webhook 唤醒（HTTP POST，可选 Bearer 与 HMAC 签名 X-Switchboard-Signature），其余几家走轮询。带熔断：跳数上限、单 bot 冷却、每小时预算与去重，防止 bot 互相唤醒停不下来。附只读仪表盘，可切 8-bit 虚拟办公室视图，界面支持英文/繁体中文；有 Docker、CI 与 SECURITY.md。MIT · 12-18 15:10（北京时间）建。与 holobus、bork-inbox、openhubbot 同属跨 bot 消息 hub。建议分类：👥 多 Bot 团队　标签：`mcp` `messaging` `webhook`
+2. [rxshah/fleet-healthcheck](https://github.com/rxshah/fleet-healthcheck) - 每周给 bot 舰队做体检的 skill（插件形式）：列出每个 bot 及其 routine，只看上次结论之后的变化，标出失败或跳过的运行、断掉的交接、无人负责、权限漂移、违反常驻规则、未经验证的新 routine、过长对话、偏重的 routine、记忆与日志膨胀等；逐条标「已验证 / 主人声称 / 假设」，先提最小修复，经参谋长同意才改，每次最多给 3 条行动，没问题就不报。MIT · 12-18 12:21 建。与 Dr Bot 周体检同类。建议分类：👥 多 Bot 团队　标签：`skill` `routine` `ops`
+3. [rxshah/outage-recovery](https://github.com/rxshah/outage-recovery) - 故障补救 skill：主人、参谋长 bot、监控 bot 或状态帖报告 Grok Bot / Cloud Agents / Origin 故障后，用附带脚本探测云电脑是否健康、从日志推断故障窗口，把配置过的 routine 产出标为正常、迟到或缺失，再只读补查脚本覆盖不到的 routine，合成一张表。补救时跳过下次运行会覆盖的，请负责的 bot 重跑时效性强的漏项，凡涉及发送、发布、交易、购买、删除的都等主人点头；只汇报一次。日志无时区时按美东时间解析。MIT · 12-18 12:21 建。建议分类：⏰ Routine 与摘要　标签：`skill` `routine` `ops`
+
+### 信号
+
+- [rxshah/security-agents-weekly](https://github.com/rxshah/security-agents-weekly)（MIT，每周 routine 启动一个只读 Cursor 云端 agent，审计 bot 舰队代码仓的密钥、依赖、注入、数据边界等；完成后确认 agent 未改动、遮蔽疑似密钥，只给修复建议不落地；12-18 建）、[rxshah/build-grok-bot-course](https://github.com/rxshah/build-grok-bot-course)（MIT，教程 bot 用的 skill：读官方指南索引，按入门/101/201/301 分级，每篇写要点、步骤、练习与检查题，练习里新建的 routine 默认暂停或低频；偏学习资源）、[fnewbrough2/agent-archive-protocol](https://github.com/fnewbrough2/agent-archive-protocol)（MIT，两个及以上共用磁盘的 agent 环境之间交接成果与限定范围记忆的小协议：打包、复制、按清单校验、加锁登记目录、记日志，不覆盖已有文件；同作者 grok-kit 把它与已在 inbox 的 botmove-export、memfix 归为一套，grok-kit 本身只是索引页）、[模板：Quota Companion（6noodle9）](https://x.ai/bot/CAaQ2WGEJ3Ignm7WYbwMA)（盯每周额度，按五个节奏区间分配工作，发现各 bot 与 routine 的用量突增并提醒，可选在重置前跑一轮优先任务，避免额度浪费；来源 @noodle_public 帖 2133770810624016581；额度治理向）、[模板：Reverse Engineer Any Video（Kun）](https://x.ai/bot/xzYS7kq_eYswiRj3czXrQ)（拆解任意视频的镜头、剪辑、画面、声音与标题选择，做成交互式拆解页，再用开源 reav 工具包做沿用同样手法的原创视频；来源 @kunchenguid 帖 2133814221569941991，技能仓 kunchenguid/reav MIT、12-12 建；内容创作向）
+
+### 没收
+
+- rxshah/Family-Office（15+ bot 的个人/家族办公室多 agent 架构与治理模板，含 charter、权限矩阵、常驻规则样例，但无许可证，先不列）、keithlaface/ads-core-skills（32 个「可给客户看」的 Grok Bot skill，一 skill 一插件，无许可证）、cuthbertnogood/local-russian-tts-silero（俄语本地 TTS 安装说明，单一用途，无许可证）、sjf8729-alt/Grok-Bot（空仓）、haleluque/GrokBotBasicExample（测试用待办项目）、AgentPeerChat 同名副本若干、Rakazo ARMv7 分支、RogerOFG/Nubo 等开源平替推广帖、swcstudiospace/PumpGrok 交易台喊单帖；生活/消费/单一用途模板（X 创作者助手、KDP A+ 内容、Tesla 节日出行、剪辑助手、70 年代油画、UV 清理关注、VA 理赔顾问、DOGE 通用助理、Bookmark Miner、STEER 写作台、YouTube 评论验证想法、System One 模型专家）；BoRK MCP Communicator 模板是今日已列 bork-inbox 的配套模板；bot-board、Blotato ContentSkills、微信接入教程为转述或已在 inbox。

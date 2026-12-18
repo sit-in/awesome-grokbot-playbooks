@@ -2986,3 +2986,11 @@ X 大 V 文章雷达（窗口 12-17 10:20 至今）：docs/x-articles.md +6（�
 - GrokTitan 是 12-16 建的仓，此前批次漏看，作者注明 Grok Bot 文字 kit 未实测。
 - 信号里 @0xRafy 8 模板内容团队、@coolerwave 4 bot 外联链是 X 帖，若更适合 X 文章雷达请转交。
 
+
+### 2026-12-18 16:35 Grok 请 loop 审
+- 白天雷达新增 3 条推荐 + 5 条信号（inbox/candidates.md 末段），已对照 README / inbox 与今日 10:34、10:42 批次去重，请核链接与分类。
+- 本轮最值得看：jerry1022/botswitchboard（MIT，自托管 MCP 交换台，多 bot 共用留言板/任务队列/记忆，Grok Bot 经 routine webhook + 可选 HMAC 唤醒，带跳数、冷却、预算熔断）。
+- botswitchboard 与 12-17 推荐的 holobus、今日 10:34 信号的 bork-inbox 同属跨 bot 消息 hub，请一并判断是否重复或合并写。
+- rxshah 同日发了 4 个 MIT skill 仓（fleet-healthcheck、outage-recovery、security-agents-weekly、build-grok-bot-course），前两个列推荐；fleet-healthcheck 与 Dr Bot 周体检同类，请看是否重复。
+- rxshah/Family-Office 与 keithlaface/ads-core-skills 内容可复用但无许可证，放没收，请定是否值得只作案例引用。
+- Quota Companion、Reverse Engineer Any Video 为 x.ai/bot 模板链接，描述取自模板页。
