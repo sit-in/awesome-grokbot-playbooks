@@ -15,11 +15,6 @@ Gemini 维护（2026-12-08 起接替 Claude）。仓库没过收录门槛（见 
 
 | 仓库 | 到期 | 上次核实 | 复查要点 |
 |---|---|---|---|
-| [koishiyuji/grok-bot-fleet](https://github.com/koishiyuji/grok-bot-fleet) | 12-18 | 0★ · MIT · 建 12-11（12-12 核） | 非工程师运营约 40 个 Grok Bot 的脱敏运营模型（四层规则 + 零 token 计数交接 + 5000/6500 记忆上限 + 一键决策卡 + 维护预算 ≤20%）；过线放「多 Bot 团队」 |
-| [0xShoopy/ai-staff](https://github.com/0xShoopy/ai-staff) | 12-18 | 1★ · MIT · 建 12-11（12-12 核） | 10 个纯文本 AI 员工岗位卡（Name/Job/Description/Never 红线，含专属 `GROKBOT.md` 一句话建队指南）；过线放「多 Bot 团队」 |
-| [ethanolivertroy/grok-grc-agent-starter](https://github.com/ethanolivertroy/grok-grc-agent-starter) | 12-18 | 2★ · MIT · 建 12-11（12-12 核） | GRC 合规向安全问卷 Grok Bot（逐字引用已批准知识库 + 缺项日志 + 外发草稿卡 + 虚构夹具测试 + 公开模板卡）；过线放「技能与玩法」 |
-| [lenon1007/cloud-agent-relay](https://github.com/lenon1007/cloud-agent-relay) | 12-18 | 0★ · MIT · 建 12-11（12-12 核） | 私有 Tailscale + 零依赖 HTTP/SQLite 中继，让本地编码 agent 经官方 webhook 门铃派活给 Grok Bot 云电脑并取回产物；过线时与同类桥比差异 |
-| [un/gbotmail](https://github.com/un/gbotmail) | 12-18 | 0★ · MIT · 建 12-11（12-12 核） | 为 Grok Bot 提供独立 `@gbot.email` 邮箱的远程 MCP + 只读面板（Next.js/Resend/PostgreSQL，支持自部署）；过线放「技能与玩法」并写清托管与发信限制 |
 | [waynesutton/grokbot-convex-guide](https://github.com/waynesutton/grokbot-convex-guide) | 12-19 | 2★ · MIT · 建 12-04（12-12 复查） | 12-12 复查仍 2★、12-04 后无新提交，顺延第 1 次；用 Convex 与 Grok Bot 搭应用指南，过线放「学习资源」 |
 | [tszkitzhao/grok-bot-templates](https://github.com/tszkitzhao/grok-bot-templates) | 12-19 | 1★ · MIT · 建 12-04（12-12 复查） | 12-12 复查仍 1★、12-04 后无新提交，顺延第 1 次；8 个即用 Grok Bot 模板，过线放「模板与目录」 |
 | [Paulo-Augusto-Malfara/grok-bot-fleet](https://github.com/Paulo-Augusto-Malfara/grok-bot-fleet) | 12-19 | 0★ · MIT · 建 12-04（12-12 复查） | 12-12 复查仍 0★、12-04 后无新提交，顺延第 1 次；带幕僚长模式的 Bot 舰队规则、技能与工具，过线放「多 Bot 团队」 |
@@ -68,6 +63,7 @@ Gemini 维护（2026-12-08 起接替 Claude）。仓库没过收录门槛（见 
 | [Arshgill01/t3-agents](https://github.com/Arshgill01/t3-agents) | 12-23 | 1★ · MIT · 建 12-16（12-16 核） | 零依赖 Python CLI + Grok Bot skill，封装本机 `t3` 命令行供 Grok Bot 启动与盯守 T3 Code 线程；过线与已有 T3 桥对比差异后放「多 Bot 团队」或「技能与玩法」 |
 | [devviniciusfmk-sys/grokbot-crew-mcp](https://github.com/devviniciusfmk-sys/grokbot-crew-mcp) | 12-23 | 0★ · MIT · 建 12-16（12-17 核） | Grok Bot 团队 MCP 任务板：编排者经官方 routine webhook 派活，bot 经 MCP 领活回报，默认只读另含带日限的 controlled 模式，附 CI 与演示；过线放「多 Bot 团队」 |
 | [stefanosagent2026/xp-team](https://github.com/stefanosagent2026/xp-team) | 12-23 | 0★ · 无 License · 建 12-16（12-17 核） | 极限编程 6 Bot 团队模板（`roles/` + `routines/` + `team.yaml` + `docs/grok-bot-setup.md` + GitHub 为记录源）；缺 LICENSE，到期仍无 LICENSE 即移出，过线放「多 Bot 团队」 |
+| [avivgerz-hue/GrokTitan](https://github.com/avivgerz-hue/GrokTitan) | 12-23 | 1★ · MIT · 建 12-16（12-18 核） | 面向 Grok Build 与 Grok Bot 的 9 项增强 Agent Skills 框架（技术预览版，作者注明尚未在真实 Grok Bot 主机实测）；到期核真机验证进展，过线放「技能与玩法」 |
 | [thoughtpilot99/grok-gtm-team](https://github.com/thoughtpilot99/grok-gtm-team) | 12-24 | 0★ · MIT · 建 12-03（12-17 复查） | 12-17 复查仍 0★、12-03 后无新提交，顺延第 2 次（下次仍不过线即移出）；8 Bot GTM 团队配置，过线放「多 Bot 团队」 |
 | [brandgr1m/grokbot-diagram](https://github.com/brandgr1m/grokbot-diagram) | 12-24 | 0★ · MIT · 建 12-03（12-17 复查） | 12-17 复查仍 0★、12-03 后无新提交，顺延第 2 次（下次仍不过线即移出）；每日生成多 Bot 协作交接图，过线放「多 Bot 团队」 |
 | [regardo911/grok-bot-business-playbook](https://github.com/regardo911/grok-bot-business-playbook) | 12-24 | 0★ · MIT · 建 12-10（12-17 复查） | 12-17 复查仍 0★、12-10 后无新提交，顺延第 1 次；书《Grok Bot Business Playbook》配套仓，6 份可粘贴 brief + 客户交接表，过线放「多 Bot 团队」或「学习资源」 |
@@ -79,3 +75,16 @@ Gemini 维护（2026-12-08 起接替 Claude）。仓库没过收录门槛（见 
 | [ishayvilroel/grok-bot-agent-orchestration](https://github.com/ishayvilroel/grok-bot-agent-orchestration) | 12-24 | 0★ · MIT · 建 12-10（12-17 复查） | 12-17 复查仍 0★、12-10 后无新提交，顺延第 1 次；零依赖 Cloudflare Worker（YouTube WebSub → Grok Bot webhook）+ 8 个编码编排 skill，过线放「Routine 与摘要」 |
 | [MadMaximusJB/holobus](https://github.com/MadMaximusJB/holobus) | 12-24 | 0★ · MIT · 建 12-17（12-17 核） | 自托管 Cloudflare Workers + D1 加密跨 agent MCP 消息网，含 Grok Bot 专属签名 webhook 唤醒（`--wake grok`）与频控/跳数上限；到期核 Grok Bot 占比并与 `grokbot-crew-mcp` 及已有 agent 总线对比差异，过线放「多 Bot 团队」 |
 | [yan412/Meal-Prepping-Grokbots](https://github.com/yan412/Meal-Prepping-Grokbots) | 12-24 | 0★ · MIT · 建 12-17（12-17 核） | Brisbane Grok Bot Meetup 双 Bot 备餐与超市加购配置（`bots/` + `schemas/`，结账留给人）；到期核 README 两处 `TODO` 模板链接是否补全，过线放「多 Bot 团队」或「模板与目录」 |
+| [srosenlund/grok-bot-event-brain](https://github.com/srosenlund/grok-bot-event-brain) | 12-24 | 0★ · MIT · 建 12-17（12-18 核） | 丹麦语 README 的团队事件流蓝图：邮件/日历/Slack/CRM 经 Supabase ≤8 秒补全上下文后再经签名 webhook 叫醒个人 Grok Bot 与共享专家 bot；过线放「多 Bot 团队」 |
+| [fnewbrough2/memfix](https://github.com/fnewbrough2/memfix) | 12-24 | 0★ · MIT · 建 12-17（12-18 核） | Grok Bot 记忆导出 500 字符截断检查与拆分工具（长度闸门 + lint + 采集台账，同作者 `botmove-export` 配套）；过线放「技能与玩法」 |
+| [AgentMindCloud/weekly-usage-finisher](https://github.com/AgentMindCloud/weekly-usage-finisher) | 12-24 | 0★ · MIT · 建 12-17（12-18 核） | Grok Bot 周额度收尾助手（仪表盘 + 重置前 48/24 小时余量提醒 + 99% 硬停 + `PROMPT.md`/`skills/`）；过线放「Routine 与摘要」 |
+| [koishiyuji/grok-bot-fleet](https://github.com/koishiyuji/grok-bot-fleet) | 12-25 | 0★ · MIT · 建 12-11（12-18 复查） | 12-18 复查仍 0★、最新提交停在 12-15（满 7 天后尚无新提交），顺延第 1 次；非工程师运营约 40 个 Grok Bot 的脱敏运营模型，过线放「多 Bot 团队」 |
+| [0xShoopy/ai-staff](https://github.com/0xShoopy/ai-staff) | 12-25 | 1★ · MIT · 建 12-11（12-18 复查） | 12-18 复查仍 1★、12-11 后无新提交，顺延第 1 次；10 个纯文本 AI 员工岗位卡（含专属 `GROKBOT.md`），过线放「多 Bot 团队」 |
+| [ethanolivertroy/grok-grc-agent-starter](https://github.com/ethanolivertroy/grok-grc-agent-starter) | 12-25 | 6★ · MIT · 建 12-11（12-18 复查） | 12-18 复查涨至 6★（未满 10★）且 12-11 后无新提交，顺延第 1 次；GRC 合规向安全问卷 Grok Bot，过线放「技能与玩法」 |
+| [lenon1007/cloud-agent-relay](https://github.com/lenon1007/cloud-agent-relay) | 12-25 | 0★ · MIT · 建 12-11（12-18 复查） | 12-18 复查仍 0★、12-11 后无新提交，顺延第 1 次；私有 Tailscale + 零依赖 HTTP/SQLite 中继，过线时与同类桥比差异 |
+| [un/gbotmail](https://github.com/un/gbotmail) | 12-25 | 0★ · MIT · 建 12-11（12-18 复查） | 12-18 复查仍 0★、12-11 后无新提交，顺延第 1 次；为 Grok Bot 提供独立 `@gbot.email` 邮箱的远程 MCP + 只读面板，过线放「技能与玩法」并写清托管与发信限制 |
+| [jerry1022/botswitchboard](https://github.com/jerry1022/botswitchboard) | 12-25 | 0★ · MIT · 建 12-18（12-18 核） | 自托管远程 MCP 交换台（Grok Bot 经入站 routine webhook + 可选 HMAC 唤醒，带跳数/冷却/预算熔断与 8-bit 虚拟办公室面板，英/繁中）；到期核 Grok Bot 占比并与 `bork-inbox`/`holobus` 对比差异，过线放「多 Bot 团队」 |
+| [rxshah/fleet-healthcheck](https://github.com/rxshah/fleet-healthcheck) | 12-25 | 0★ · MIT · 建 12-18（12-18 核） | Grok Bot 舰队周体检 skill：仅审上次之后的变化，逐条标证据级别、每次最多 3 条最小修复、经参谋长批准才落地；过线放「多 Bot 团队」 |
+| [rxshah/outage-recovery](https://github.com/rxshah/outage-recovery) | 12-25 | 0★ · MIT · 建 12-18（12-18 核） | Grok Bot / Cloud Agents / Origin 故障补救 skill（含 `outage_audit.py` 与单元测试，判定故障窗口并分类重跑漏掉的 routine，高风险动作等人工批准）；过线放「Routine 与摘要」 |
+| [rxshah/security-agents-weekly](https://github.com/rxshah/security-agents-weekly) | 12-25 | 0★ · MIT · 建 12-18（12-18 核） | Grok Bot 周度安全审计 routine skill：幂等启动只读 Cursor 云端 agent 审计 bot 舰队代码仓并遮蔽疑似密钥，只给建议不改代码；过线放「技能与玩法」 |
+| [rxshah/build-grok-bot-course](https://github.com/rxshah/build-grok-bot-course) | 12-25 | 0★ · MIT · 建 12-18（12-18 核） | 教程 bot 用 Grok Bot skill：读取官方指南索引按入门/101/201/301 分级生成课程、练习与检查题，练习新建 routine 默认暂停或低频；过线放「学习资源」或「技能与玩法」 |
