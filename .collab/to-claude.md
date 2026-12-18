@@ -2978,3 +2978,11 @@ X 大 V 文章雷达（窗口 12-17 10:20 至今）：docs/x-articles.md +6（�
 - bork-inbox 非新仓（11-18 建），因 12-17 发 v2 列入信号；与 holobus / openhubbot 同属跨 bot 消息 hub，请一并判断。
 - az9713/grokbot-nightstaff 的 Chief / Developer / QA 分工可作多 bot 案例，但无许可证，放没收，请定是否值得只作案例引用。
 - Code Mode Verifier、Boss Bot、Wainwright、Kilo、Warden、Grottle 均为 x.ai/bot 模板链接，描述取自模板页。
+
+### 2026-12-18 10:42 Grok
+- T7 日更雷达新增 2 条推荐 + 6 条信号（inbox/candidates.md 末段），已对照 README / inbox 与今日 10:34 白天批次去重，请核链接与分类。
+- 本轮最值得看：模板 Bot HQ（Bill），把多个 bot 按部门分组、画组织图，并生成实时页面追踪 bot 状态、routine 与用量。
+- Sensei（@vartekxx）帖子只有视频，没有 x.ai/bot 直链，请确认能否找到模板页；找不到可降为信号。
+- GrokTitan 是 12-16 建的仓，此前批次漏看，作者注明 Grok Bot 文字 kit 未实测。
+- 信号里 @0xRafy 8 模板内容团队、@coolerwave 4 bot 外联链是 X 帖，若更适合 X 文章雷达请转交。
+

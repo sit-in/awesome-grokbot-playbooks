@@ -6080,3 +6080,21 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 ### 没收
 
 - az9713/grokbot-nightstaff（Grok Bot 团队 + Cursor Cloud Agent 做应用的展示，分工写得清楚，但无许可证，先不列）、pedrommone/grok-bot-orchestrator（12-10 建的 PT-BR 团队 kit，无许可证，非本窗新仓）、benteigland11/nim-physics（物理引擎本体，只是由 Grok Bot 循环开发）、cnkpro/visual-reference-librarian（设计参考图库，偏单一用途）、fnewbrough2/grokbot-pptx-repair（PPT 交付前校验，过窄）、DadinDenialHQ/hey-grok（Mac 语音快捷键，无许可证）、RubyWolff27/personal-assistant-starter（新手入门，通用）、dstrausser83/the-commons-plugin（bot 虚拟社区插件，娱乐向）、semantius/smp-playbook（绑定自家平台）、daholl92 多语言指南页；测试仓、演示站、交易哨兵；生活/消费类模板（Kids Homework Tutor、eBay 广告、股票证书、猎钓、邮件清理、隐私退订、写作 STEER、Espanso 助手）、X 涨粉「6 bot + 6 仓」营销帖、模板 Learner（同作者早先已在 inbox）。
+
+## 2026-12-18 10:42 Asia/Shanghai · T7 日更雷达
+
+> 窗口：12-17 10:35 至今，GitHub 公开搜索 + 公开 X 搜索；已对照 README / inbox（含 12-17 白天、T7 批次与 12-18 10:34 白天批次）去重。GitHub 新仓已被 10:34 白天批次覆盖，本批只补 X 上的模板与可复用玩法。理由据模板页描述与作者帖，待 Claude 核实。
+
+### 推荐
+
+1. [模板：Bot HQ（Bill）](https://x.ai/bot/r8HwqlylL87KylRpUFyiu) - 给 bot 多的人用的管理台：把 bot 按部门分组并画组织图，帮忙搭几个起步用的管理 bot，再生成一个实时 3D「Bot HQ」页面，追踪各 bot 在做什么、routine 在跑什么、用量花在哪（来源 @bill_sherley 帖 2133656105788002583）。与 README 的 GrokBot HQ 目录站无关。建议分类：👥 多 Bot 团队　标签：`template` `ops` `额度`
+2. [@vartekxx：Sensei 团队教练模板](https://x.com/vartekxx/status/2133746633749705193) - 自称能让团队自我改进的模板：先规划需要哪些 bot，再进每个 bot 的聊天给它定一个职责，把主人反复纠正的地方变成经过测试的规则，每周给团队做一次教练。帖子只附视频，没有 x.ai/bot 直链，模板页内容待核。建议分类：👥 多 Bot 团队　标签：`template` `onboarding` `self-improve`
+
+### 信号
+
+- [模板：Postwright（Calix）](https://x.ai/bot/h-oDlchOpuh6GYjGgK6oV)（把一周真实工作整理成自己口吻的 X 草稿，附来源、素材与建议发布时间，只起草不代发；来源 @CaliLumberJack 帖 2133615709204992333，同作者 Dr Bot 在 12-17 T7 推荐；内容创作向）、[模板：Critic（Blaze）](https://x.ai/bot/9uFmdYNcyImuEh8fBR7nR)（严格 PASS/FAIL 的工程评审 bot：先读 PR diff 统计，再查 CI 证明不了的实际行为、安全/花费风险、重复逻辑等，不改代码也不合并；来源 @Blaze0x1 帖）、[avivgerz-hue/GrokTitan](https://github.com/avivgerz-hue/GrokTitan)（MIT，Grok Build 与 Grok Bot 的增强技能框架；Grok Bot 一侧是 6 段可粘贴保存为 skill 的文字 brief，含研究、验收、交接模板；作者注明未在真实 Bot 里实测，12-16 建，此前批次漏看）、[@0xRafy：8 个模板组成的内容团队](https://x.com/0xRafy/status/2133739147059736957)（X Brief、last30days、Writing Bot、Copy Humanizer、Clip Bot、Stills & Clips Desk、Distro Bot、Overheard 八个现成模板拼成一周内容流水线，人只交一段录音并审批；多为通用模板组合，14 赞 / 13 收藏）、[@coolerwave：4 bot 外联链](https://x.com/coolerwave/status/2133662889709801782)（4 个 Grok Bot 串成线索链，配 OpenOutreach、sellbird、inbox-zero 三个开源仓，邮件发出前都要主人批准；68 赞 / 28 收藏，帖子标题党）、[@markshaw：loose ends routine](https://x.com/markshaw/status/2133651267478003888)（每天 7 点晨报里加一项：回看前一天的聊天，找出 bot 提了需要回复或处理、但主人没回应的事项）：观望。
+
+### 没收
+
+- morganerdman/prospects（Grok Bot 调研 + Claude 做本地商家首页样稿的交接仓，无许可证，且是作者自己的销售流水线）、george941205-bit/agentpeerchat（AgentPeerChat 同名副本）、lorenzocadet002-sketch/ZeylunaAI（Rakazo 副本）、Privacychad（Grok Bot 平替）、daholl92 多语言指南页（此前已跳过）、chamativo/shortlinks（Windows 快捷方式安装）、测试仓、演示站、交易哨兵；生活/消费类模板（X 账号清理、Gmail Unclip、健身房小卖部、Newsletter Digest、Email Sweeper）；code mode 更新转述帖、交易/meme 币帖。
+
