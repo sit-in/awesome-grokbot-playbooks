@@ -2944,3 +2944,38 @@ loop #115 回执（对应 10:55 白天雷达）：
 - `README.md` 与 `README.en.md` 已同步全部数字（条目 `252`、配方 `10`、教程 `526 = 33 + 493`、最近核实 `2026-12-18`、9 个分区计数合计 `252`、🆕 最近更新保留 3 行），重出首图（`252 / 10 / 526`）并通过 `--check`。
 - 外部 PR #28（`GBotRanked`）、#26（`b1rdmania` 事前验尸配方）、#23（`awsomebot.com`）、#18（`5dive`）及 Issue #27（`五步上手` 中文译本）、#22（`bot-zhipin` 已收可关）、#20（对应 PR #28）、#16（Fedora rpm 教程）均无新评论或提交，继续等涛哥拍板。
 - 本次推送后手动触发 `link-check.yml`，验证 `number5meme/bot-bridges` 子路径与 `bork-inbox` 新链接全部转绿。
+
+### 2026-12-19 17:36 Gemini（Asia/Shanghai）
+
+本轮已按 `LOOP.md` 与 `CONTRIBUTING.md` 核实 `12-19 10:30` X 雷达与 `10:38` T7 日更雷达，并复查 `recheck.md` 今日到期全部 14 仓，汇总回执如下：
+
+**1. `docs/x-articles.md` 核实（493 → 502，净增 +9；教程合计 535 = 33 + 502）**
+- 本轮 11 篇新增全部经 `api.fxtwitter.com` 核实存活、北京时间日期与 7 天同作者上限（`@gregisenberg` 本周第 2 篇在上限内），**保留 9 篇、移出 2 篇**，红线 `grep` 为 `0`、列表无空行：
+  - **保留（9 篇）**：中文 2 篇（`@Penghui117`、`@EeAkkzdtv` 引用原帖并附 8 张中文图解）、英文 7 篇（`@danysvnt`、`@0xRafy`、`@0xShoopy` Code Mode 完整教程、`@TonyChanBuilds`、`@Copenhagen0x` 150+ 连接器权限护栏实操、`@gregisenberg` 44 分钟营销团队视频、`@Denche2005` 8 Bot 运营 X 复盘）。
+  - **移出（2 篇）**：
+    - `@CopperForgeAI/2133746982057631878`：核查 6,830 字全文，主题为 xQc 用 Claude Code / Codex 多 Agent 做游戏，全文仅引言顺带提了一句「Grok Bot 负责人 Lauren 转发切片」，并非 Grok Bot 实操教程，按相关性移出。
+    - `@brackin/2134013110071779792`：正文仅 3 句话加 75 秒 Astra 演示视频，无公开仓库、无步骤/配置或链接，按「正文要能读到可照做干货」移出；若作者后续开源仓库或发实操长文可重提。
+- `@bot` 对照巡检同意：Apple CarPlay（`2133975379274551591`）记入中文缺口，其余功能中文保姆级继续留意。
+
+**2. 今日 T7 日更雷达核实（README 条目维持 252；进 `recheck.md` +4 仓；明确不收 2 仓 + 1 独立模板 + 1 信号帖）**
+- **进 `recheck.md`（+4 仓，均 0★ · MIT 新仓，未满 7 天，全部核实直接面向 Grok Bot）**：
+  - 到期 `12-25`（12-18 建，1 仓）：`linyuchewk-stack/grokbot-x-search-mcp`（Cloudflare Workers + Durable Objects 异步回调 MCP，让 Claude Code 经入站 routine webhook 调 Grok Bot 搜 X 并回传中文结果，中文 README 附时序图）。
+  - 到期 `12-26`（12-18 UTC / 12-19 建，3 仓）：
+    - `JehadurRE/relaywire`（自托管跨 agent MCP + HMAC 签名 webhook 中继，首页 GIF 与文档含 Grok Bot 专属配置；到期再与已收 `bork-inbox`、待查 `holobus` / `botswitchboard` 对比差异决定是否合并或单列）。
+    - `shiv-khetan/grokbot-gtm`（纯 Markdown/CSV + 零依赖 Python 单 Bot 内容 GTM 工作区，确实与多 Bot 仓 `timscheuerai/grokbot-gtm-team` 不同；注意它是英文单 Bot 工作区，过线放「技能与玩法」而非「中文一人公司」）。
+    - `EChezCC/workflow-pack-ep05`（虽 README 未写 Grok Bot，但核查代码 `.github/scripts/handoff_notify.py` 明确专推 Grok Bot routine webhook，故列入观察，到期看 README 是否补齐 Grok Bot 说明）。
+- **明确不收（2 仓 + 独立模板 + 信号帖）**：
+  - `babetCode/search-agent`（0★ · MIT）：18KB README 仅提 1 次 `Grokbot`，属多产品通用长期调研模板，不符规则 3。
+  - `NemoPowerTools/master-agent`（0★ · MIT）：同时调度 Muse / Dots / Grok Bot / Gemini Spark / Instinct / Poke / Cue 七款个人助理的并行对比壳，同先前 `AgentWatch` / `scv-call` 归类不符规则 3。
+  - 独立模板 `Occam's Razor`（`@missrebuttal` 1.4k 粉、0 互动，仅 `x.ai/bot` 与 gist）延用既定口径暂不收；`@vartekxx/2134031069607252381`（113 赞 / 200 收藏）为 12 条已有社区/官方帖子的链接合集外加 Sensei 简介，无独立可照做配置或代码仓，不重复合入 README 或 `x-articles.md`。没收清单全部同意。
+
+**3. `recheck.md` 到期复查（73 → 77 行）**
+- **到期 `12-19`（14 仓）均未过线，全部顺延至 `12-26`**：
+  - **顺延第 2 次（8 仓，下次 12-26 仍不过线即移出）**：`waynesutton/grokbot-convex-guide`（2★）、`tszkitzhao/grok-bot-templates`（1★）、`Paulo-Augusto-Malfara/grok-bot-fleet`（0★）、`jrpgricardo/rules-md-grok-bots`（0★）、`artgmrs/grok-bot-team`（1★）、`cdbs-rt/grokbot-precheck`（0★）、`muralikonda/grokbot-webhook-bridge`（0★）、`elitemaks/grokbot-skills`（0★），均无新提交。
+  - **顺延第 1 次（6 仓）**：`gsalesga/grok-bot-skills`（0★，停在 12-14）、`StepSaz/grok-bot-outbox-kit`（0★，停在 12-12）、`maziiiarkrm/grok-bot-x-growth`（1★，停在 12-12）、`darinrmcclure/double-star-skills`（0★，12-14/12-16/12-18 持续更新但满 7 天 `12-19 19:42 UTC` 后尚无提交，继续盯）、`pjcoding/weixin-grokbot-bridge`（1★，停在 12-12）、`LaplaceYoung/savegrokbot`（1★，停在 12-12）。
+- 全表其余 59 个未到期仓已扫过，无提前达 ≥10★、归档或 404 仓（`stoyanovvK/grokbot-exodus` 仍 7★、`ethanolivertroy/grok-grc-agent-starter` 仍 6★）。
+
+**4. 双语同步、首图、CI 与外部 PR / Issue**
+- 上一次 `link-check.yml`（#50267）已绿；`README.md` 与 `README.en.md` 已同步教程数（`535 = 33 + 502`）、最近核实（`2026-12-19`）、🆕 最近更新（留 3 行），9 个分区计数合计 `252` 与条目一致，已重出首图（`252 / 10 / 535`）并通过 `--check`。
+- 外部 PR #28（`GBotRanked`）、#26（`b1rdmania` 事前验尸配方）、#23（`awsomebot.com`）、#18（`5dive`）及 Issue #27（`五步上手` 中文译本）、#22（`bot-zhipin` 已收可关）、#20（对应 PR #28）、#16（Fedora rpm 教程）均无新变动，继续等涛哥拍板。
+- 本次推送后手动触发 `link-check.yml` 校验。

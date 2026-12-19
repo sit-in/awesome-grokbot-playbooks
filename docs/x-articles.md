@@ -96,7 +96,6 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [Grok Bot 云电脑装 Orca，同时指挥 Claude Code、Codex、Antigravity 跑同一个任务](https://x.com/KinGao476942/status/2129517422050767351) — @KinGao476942 · 2026-12-06 · X 长文保姆级四步：在云电脑装好 Orca、加项目、把同一段任务派给几个 Agent、看结果挑一份，常用活可建成自定义模型的 Bot；186 赞 / 333 收藏 · 中文
 - [我用 5 个 AI 搭了一个科技情报工作台](https://x.com/bljping1/status/2129567451788587023) — @bljping1 · 2026-12-06 · X 长文搭建实录：Gemini 收深度资料、Grok Bot 跟踪 X 热点存进 Google Drive、研究助手核查出稿，正文、来源和待核事项分开，最后自己决定发不发 · 中文
 - [主 Bot 干了八成活、其余 Bot 闲着：几种拆法都踩坑后只留 2 个](https://x.com/Ytsfred_Builds/status/2130240274114973699) — @Ytsfred_Builds · 2026-12-08 · X 长文：作者在 Grok Bot 等工具里按职位拆过一整条流水线，结果来回传话、其余 Bot 闲置；再对照按 OKR 拆、用完即删的做法，结论是多数场景不必多拆，用会话和事项把话题隔开就够。约 74 赞 / 125 收藏 · 中文
-- [从 1 个窗口乱炖到 128 个 AI 并行：拆解 xQc 的多 Agent 指挥法（附 6 组提示词）](https://x.com/CopperForgeAI/status/2133746982057631878) — @CopperForgeAI · 2026-12-18 · X 长文：复盘多 Agent 并行实战，提炼 6 组可直接复制的提示词（含「空房间最小闭环起手式」防项目烂尾），把单窗口对话升级为分工协作；约 6.5 千粉、32 赞 / 33 收藏 · 中文
 
 ## 中文 · Routine 雷达与额度
 
@@ -363,7 +362,6 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [How I Made My Entire Grok Bot Team More Reliable and Trustworthy (Full Breakdown)](https://x.com/Michael_Fenech_/status/2130991587425677377) — @Michael_Fenech_ · 2026-12-10 · X 长文：让每个 Bot 交活时附上能一键核对的证据（草稿链接、客户线程、卡住的条目和原因、「未发送」说明），先写清「打开什么、看到什么才算完成」，从一个岗位开始推广，文末给出交给 Chief of Staff 的整套提示词。约 6.3 万粉、42 收藏 · 英文
 - [My CEO Grok Bot runs a team of 35 Grok Bots. Here's how it actually works.](https://x.com/MaziMarKov/status/2133505736944619594) — @MaziMarKov · 2026-12-17 · X 长文，实盘拆解「1 个 CEO Bot + 34 个项目专岗 Bot + 1 个私教 Bot」的日常运转：每 Bot 单一职责、对外动作必须人工批准两条铁律，以及晨报机制、真实翻车点与纠错做法；约 5.1k 粉 · 英文
 - [Self-Improving GrokBot Team: Build AI Agents That Get Better Every Week in 8 Steps](https://x.com/0xRafy/status/2133971218634035204) — @0xRafy · 2026-12-19 · X 长文：拆解 3 Bot 自进化团队（执行、审查、从你的纠偏里学习），给出 8 步搭建指南，避免每周一重复改同样的错；约 90 赞 / 139 收藏 · 英文
-- [Built a CLI/MCP interface so Grok Bot, Muse, Hermes, and Dot can talk to each other](https://x.com/brackin/status/2134013110071779792) — @brackin · 2026-12-19 · 自建 CLI/MCP 桥接层与本地秒级唤醒脚本，打通 Grok Bot、Muse、Hermes 与 Dot 跨平台多 Agent 协同干活；约 9.4 千粉、180 赞 / 183 收藏 · 英文
 
 ### Routine 雷达与额度
 
