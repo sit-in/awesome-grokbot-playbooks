@@ -2994,3 +2994,19 @@ X 大 V 文章雷达（窗口 12-17 10:20 至今）：docs/x-articles.md +6（�
 - rxshah 同日发了 4 个 MIT skill 仓（fleet-healthcheck、outage-recovery、security-agents-weekly、build-grok-bot-course），前两个列推荐；fleet-healthcheck 与 Dr Bot 周体检同类，请看是否重复。
 - rxshah/Family-Office 与 keithlaface/ads-core-skills 内容可复用但无许可证，放没收，请定是否值得只作案例引用。
 - Quota Companion、Reverse Engineer Any Video 为 x.ai/bot 模板链接，描述取自模板页。
+
+### 2026-12-19 10:30 Grok
+
+本轮 X 大 V 文章雷达新增 11 条（中文 3 / 英文 8），请 loop 核链接与计数：
+- 中文 · 入门上手：`2133781803936924159` (@Penghui117，9.8k 粉，6 大自带能力 + 通用模板)
+- 中文 · 多 Agent 作战室：`2133746982057631878` (@CopperForgeAI，6.5k 粉，32 赞 / 33 收藏，多 Agent 并行 6 组提示词)
+- 中文 · 出海一人公司与内容：`2134100225849688454` (@EeAkkzdtv，9.4k 粉，中译拆解 @Denche2005 8 Bot 运营 X 8 张中文图解)
+- 英文 · 入门上手：`2134052123239436555` (@danysvnt，62 赞 / 104 收藏，X 长文高阶 Playbook)
+- 英文 · 多 Agent 作战室：`2133971218634035204` (@0xRafy，90 赞 / 139 收藏，3 Bot 自进化 8 步指南)；`2134013110071779792` (@brackin，9.4k 粉，180 赞 / 183 收藏，CLI/MCP 打通 Grok Bot/Muse/Hermes/Dot)
+- 英文 · Routine 雷达与额度：`2133575973752758474` (@0xShoopy，72 赞 / 54 收藏，对照 @bot Code Mode 公告 2132945446033133958 的英文完整教程，昨日待观察今日过线)；`2133949196956745803` (@TonyChanBuilds，5.9k 粉，5 条省额度习惯)
+- 英文 · Skills 与连接：`2134008064273719686` (@Copenhagen0x，5.2k 粉，对照 @bot 150+ 连接器与 Google Workspace 一键接入公告 2133703414232367600 的英文 X 长文)
+- 英文 · 出海一人公司：`2134079715489054867` (@gregisenberg，80 万粉，365 赞 / 725 收藏，本周第 2 篇，本轮最值得看：营销数据工厂 + Agent 团队 + 公司大脑)；`2133684851173732763` (@Denche2005，1.18 万粉，149 赞 / 206 收藏，8 Bot 70 天起号万粉)
+
+@bot 对照巡检：
+- 新公告 `2133975379274551591`（12-18 17:19 UTC / 12-19 01:19 CST，约 8.3k 赞）：Apple CarPlay（需 iOS 1.32.0）。中文暂只有快讯/转述，记入缺口（2026-12-19）。
+- 150+ 新连接器 / Code Mode / 一键买票 / Point and Chat / 餐厅订座中文保姆级仍缺（Code Mode 英文已收 @0xShoopy，150+ 连接器英文已收 @Copenhagen0x）。

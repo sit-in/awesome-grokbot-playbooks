@@ -68,6 +68,7 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [Grok Bot 官方 29 篇指南全拆解：9 个团队的亮点 + 5 条铁律 + 新手 4 步](https://x.com/0xlangeai/status/2129881628835279150) — @0xlangeai · 2026-12-07 · X 长文：把官方指南中心 9 个业务团队的 29 篇实战指南逐篇拆亮点和数据，提醒避开高频轮询和群聊旧做法，最后给出新手 4 步上手路线，适合当中文索引。约 1.6 万粉、约 140 赞 / 220 收藏 · 中文
 - [Grok Bot 登陆 Apple Watch：三步装好，装不上时换美区账号](https://x.com/alin_zone/status/2131209899598393780) — @alin_zone · 2026-12-11 · 讲清安装：先把 iPhone 上的 Grok Bot 更新到最新版，再在 iPhone 自带的 Watch App 应用列表里找到 Grok Bot 点「安装」，装好后在手表上选自己的 Bot 就能语音通话；一直装不上可把 App Store 换成美区账号重装，可搭配日历、提醒事项连接器一起用。约 1.3 万粉 · 中文
 - [WaytoBot 第五场 Space 回顾：一口气实测五大 Personal Agent，重度用户在焦虑什么](https://x.com/0xlangeai/status/2133420741094002997) — @0xlangeai · 2026-12-17 · X 长文，2 小时 19 分钟讨论的结构化回顾，把 Grok Bot 与 Muse、字节小豆、Claude Duet、OpenAI Dots 放在一起交叉实测，拆解重度用户的共性痛点与可复用材料；约 1.7 万粉、21 赞 / 10 收藏 · 中文
+- [Grok Bot 不用急着装插件，先用好自带的 6 个核心能力](https://x.com/Penghui117/status/2133781803936924159) — @Penghui117 · 2026-12-18 · 整理技能库、定时任务、事件触发、连接器、多 Bot 分工和云端电脑六大自带能力的上手口令，文末附一条可复制的通用模板，让主 Bot 按你的职业挑 2 个先搭起来；约 9.8 千粉 · 中文
 
 ## 中文 · 多 Agent 作战室
 
@@ -95,6 +96,7 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [Grok Bot 云电脑装 Orca，同时指挥 Claude Code、Codex、Antigravity 跑同一个任务](https://x.com/KinGao476942/status/2129517422050767351) — @KinGao476942 · 2026-12-06 · X 长文保姆级四步：在云电脑装好 Orca、加项目、把同一段任务派给几个 Agent、看结果挑一份，常用活可建成自定义模型的 Bot；186 赞 / 333 收藏 · 中文
 - [我用 5 个 AI 搭了一个科技情报工作台](https://x.com/bljping1/status/2129567451788587023) — @bljping1 · 2026-12-06 · X 长文搭建实录：Gemini 收深度资料、Grok Bot 跟踪 X 热点存进 Google Drive、研究助手核查出稿，正文、来源和待核事项分开，最后自己决定发不发 · 中文
 - [主 Bot 干了八成活、其余 Bot 闲着：几种拆法都踩坑后只留 2 个](https://x.com/Ytsfred_Builds/status/2130240274114973699) — @Ytsfred_Builds · 2026-12-08 · X 长文：作者在 Grok Bot 等工具里按职位拆过一整条流水线，结果来回传话、其余 Bot 闲置；再对照按 OKR 拆、用完即删的做法，结论是多数场景不必多拆，用会话和事项把话题隔开就够。约 74 赞 / 125 收藏 · 中文
+- [从 1 个窗口乱炖到 128 个 AI 并行：拆解 xQc 的多 Agent 指挥法（附 6 组提示词）](https://x.com/CopperForgeAI/status/2133746982057631878) — @CopperForgeAI · 2026-12-18 · X 长文：复盘多 Agent 并行实战，提炼 6 组可直接复制的提示词（含「空房间最小闭环起手式」防项目烂尾），把单窗口对话升级为分工协作；约 6.5 千粉、32 赞 / 33 收藏 · 中文
 
 ## 中文 · Routine 雷达与额度
 
@@ -243,6 +245,7 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [一个人 + 10 个 Bot 的社媒团队，一个月 25 美元（附全套提示词）](https://x.com/Timojoy713/status/2132433561038840102) — @Timojoy713 · 2026-12-14 · X 长文：找起量帖、拆爆因、按口吻写、看数据定当天重复什么、盯预算各一个 Bot，每个附完整提示词和日 / 周排班，还写了哪里仍需人工把关；9 千粉，92 收藏 · 中文
 - [Grok Bot 能部署应用后的新玩法：先在 X 上找到许愿的人，当天做出来](https://x.com/slashui/status/2132708510018208211) — @slashui · 2026-12-15 · 中译 @gregisenberg 的玩法并附可直接抄的完整指令：搜「I wish there was an app that」类帖子、挑回复最多的需求、让 Bot 带服务器 / 数据库 / 登录做出来并起草回复，发送前须本人同意；约 8 千粉 · 中文
 - [怎么用 5 份纯文本记录，把 Grok Bot 配成全天候幕僚长](https://x.com/aiwaremax/status/2132727202626027609) — @aiwaremax · 2026-12-15 · X 长文：拆解 @iiiichigo_chan 的实操长文，用本地 5 份纯文本工作记录让 Bot 接手消息筛选、早间简报、会前准备和待办跟进，讲清权限名单、防欺诈规则与对外回复本人确认，并附两周落地排期、8 条自检清单及桌面端本地改造方案；约 5 千粉 · 中文
+- [全职上班同时运营 X：70 天用 8 个 Grok Bot 从 0 涨到 1 万粉（8 张中文图解）](https://x.com/EeAkkzdtv/status/2134100225849688454) — @EeAkkzdtv · 2026-12-19 · 把 @Denche2005 的 8 Bot 运营体系整理成 8 张中文图解，覆盖热点研究、新闻监控、选题创作、数据复盘与商业合作，附机器人配置和提示词；约 9.4 千粉 · 中文
 
 ## 英文精选
 
@@ -299,6 +302,7 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [How I'd walk a first-timer through building and deploying an app with Grok Bot](https://x.com/BrianRoemmele/status/2132857042134290764) — @BrianRoemmele · 2026-12-15 · 新手 5 步：先写清谁用、做什么、看到什么，再用「Build an app that…」开头，回答 Bot 的追问，密钥走安全输入不贴进对话，预览挑错后选网址发布；约 50 万粉、114 赞 / 112 收藏 · 英文
 - [Grok Bot can do all of it. Most people have no idea.](https://x.com/AnatoliKopadze/status/2133216607610483180) — @AnatoliKopadze · 2026-12-16 · X 长文：从套餐入门讲到云电脑、X 数据、routine、打电话、订行程、连接器等能力，每项附怎么打开和可直接复制的提示词，适合一次补齐功能盲区；约 17.6 万粉，82 赞 / 155 收藏 · 英文
 - [How to Get Grok Bot to Manage More of Your Life With One Prompt](https://x.com/Michael_Fenech_/status/2133680093272924386) — @Michael_Fenech_ · 2026-12-18 · X 长文，给出一段可直接复制的幕僚长起步提示词：让 Grok Bot 先反向采访你、从反复触发多项后续任务的邮件里挑出最省时的 3 件事并演示第一步，附判断系统是否跑通的验收信号；约 6.3 万粉 · 英文
+- [What the top 1% of Grok Bot users hide from you (Full Playbook)](https://x.com/danysvnt/status/2134052123239436555) — @danysvnt · 2026-12-19 · X 长文：系统梳理 Grok Bot 高阶用法，并给出一句可直接喂给主 Bot 的自检口令，让它对照文章找出你目前最缺的 3 项配置并一起改好；约 62 赞 / 104 收藏 · 英文
 
 ### 多 Agent 作战室
 
@@ -358,6 +362,8 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [How I Built an Autonomous Software Factory Using Grok Bot](https://x.com/melvindvivas/status/2129998448011448371) — @melvindvivas · 2026-12-07 · X 长文：Grok Bot 负责编排、例程、测试和汇报，X 研究 Bot 发现新开源模型，Hugging Face 核验，Cursor Cloud Agents 写代码，Colab 跑 GPU，自动维护一套开源 Colab 笔记本并起草 X 公告。约 9.4k 粉 · 英文
 - [How I Made My Entire Grok Bot Team More Reliable and Trustworthy (Full Breakdown)](https://x.com/Michael_Fenech_/status/2130991587425677377) — @Michael_Fenech_ · 2026-12-10 · X 长文：让每个 Bot 交活时附上能一键核对的证据（草稿链接、客户线程、卡住的条目和原因、「未发送」说明），先写清「打开什么、看到什么才算完成」，从一个岗位开始推广，文末给出交给 Chief of Staff 的整套提示词。约 6.3 万粉、42 收藏 · 英文
 - [My CEO Grok Bot runs a team of 35 Grok Bots. Here's how it actually works.](https://x.com/MaziMarKov/status/2133505736944619594) — @MaziMarKov · 2026-12-17 · X 长文，实盘拆解「1 个 CEO Bot + 34 个项目专岗 Bot + 1 个私教 Bot」的日常运转：每 Bot 单一职责、对外动作必须人工批准两条铁律，以及晨报机制、真实翻车点与纠错做法；约 5.1k 粉 · 英文
+- [Self-Improving GrokBot Team: Build AI Agents That Get Better Every Week in 8 Steps](https://x.com/0xRafy/status/2133971218634035204) — @0xRafy · 2026-12-19 · X 长文：拆解 3 Bot 自进化团队（执行、审查、从你的纠偏里学习），给出 8 步搭建指南，避免每周一重复改同样的错；约 90 赞 / 139 收藏 · 英文
+- [Built a CLI/MCP interface so Grok Bot, Muse, Hermes, and Dot can talk to each other](https://x.com/brackin/status/2134013110071779792) — @brackin · 2026-12-19 · 自建 CLI/MCP 桥接层与本地秒级唤醒脚本，打通 Grok Bot、Muse、Hermes 与 Dot 跨平台多 Agent 协同干活；约 9.4 千粉、180 赞 / 183 收藏 · 英文
 
 ### Routine 雷达与额度
 
@@ -398,6 +404,8 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [Bot 1.4.0: routines can wake on events, migrate with one message](https://x.com/ericzakariasson/status/2127826563123278297) — @ericzakariasson · 2026-12-02 · Grok Bot 团队成员说明 1.4.0 的事件触发：Bot 在事情发生时才醒，不再按时间表轮询，能省大量用量；迁移只要对 Bot 说一句「@bot update my routines」，附演示视频。约 10 万粉、约 2,600 赞 / 1,000 收藏 · 英文
 - [How to 5x Your Grok Bot Usage](https://x.com/liam_fallen/status/2132157393853120536) — @liam_fallen · 2026-12-14 · X 长文附可复制 Skill 提示词：建一套所有 Bot 通用的「5x Mode」省额度技能（先筛条件再深挖、去重与断点续跑、按需调用其他 Bot、附用量告急时的 Reserve Mode），并演示怎么复盘用量与试跑对比节省效果；约 1.1 万粉、约 158 赞 / 399 收藏 · 英文
 - [How to Never Hit Your Grok Bot Limit Again (You're Wasting 80% of It)](https://x.com/0xMortyx/status/2132840554379559324) — @0xMortyx · 2026-12-15 · X 长文：结合官方文档与团队说明拆解 6 类周额度泄漏（空轮询、群聊互读、无终止条件任务等），给出事件触发迁移、单入口路由、5 分钟周审与 7 天省额计划及 6 段可复制提示词；约 5.3k 粉、48 赞 / 52 收藏 · 英文
+- [Grok Bot Usage: How to Make Every Limit Last Longer With Code Mode (Full Course)](https://x.com/0xShoopy/status/2133575973752758474) — @0xShoopy · 2026-12-17 · X 长文：详解怎么把模糊的定时任务改写成步骤清晰的脚本化例程，吃满 Code Mode 的 2 倍提速与省 30% token，附每小时调用与网页监控上限图解和防重复试错规则；约 72 赞 / 54 收藏 · 英文
+- [5 habits that make Grok Bot usage last way longer](https://x.com/TonyChanBuilds/status/2133949196956745803) — @TonyChanBuilds · 2026-12-18 · 5 条实操省额度习惯：定时改事件触发、定期查高耗能 Bot/Routine、减少 Bot 间无用回报、夜间停跑无意义巡检、小改动留在单对话里不另起后台任务，每条附对应口令；约 5.9 千粉 · 英文
 
 ### Skills 与连接
 
@@ -449,6 +457,7 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [How to Give Grok Bot Perfect Memory (Obsidian Setup)](https://x.com/aiedge_/status/2130686548488405295) — @aiedge_ · 2026-12-09 · X 长文：用 Obsidian 官方 Grok Bot 连接器把笔记库接给 Bot，讲清开启命令行接口、让 Bot 读写测试笔记、把整理流程存成 Skill、在 X 帖下回复 @bot 把帖子存进研究库，以及用 Headless Sync 让云电脑在合上笔记本后继续更新 vault；约 8.2 万粉、约 206 收藏 · 英文
 - [You Can’t Pick a Model in Grok Bot. You Don’t Need To. Here’s Why.](https://x.com/MichaelHyatt/status/2133578127867605219) — @MichaelHyatt · 2026-12-17 · X 长文，回应「Grok Bot 不能选模型」的顾虑：把 Grok Bot 当总指挥、把 Claude / ChatGPT / Codex / Replit 当手下工具统一调度，拆解日常配置结构与面向结果而非工具的工作方式；约 24 万粉、20 赞 / 27 收藏 · 英文
 - [Watch the web with Grok Bot and Exa](https://x.com/tibor_tee/status/2133517826489233587) — @tibor_tee · 2026-12-17 · X 长文，整理 SpaceXSI 与 Exa 产品负责人的实战工作坊笔记，讲清在 Grok Bot 中接入 Exa 连接器做深度网页研究的步骤，涵盖并购监控、财务尽调与精准招聘三个演示及本周可照做的实操清单；约 1 万粉 · 英文
+- [150 New Grok Bot Connectors. Start With 3.](https://x.com/Copenhagen0x/status/2134008064273719686) — @Copenhagen0x · 2026-12-19 · X 长文：讲清一键接入 Google Workspace / Microsoft 365 后的正确起步方式——别一口气连 20 个应用，先挑 3 个核心工具在 60 秒内接好，再花 10 分钟配齐权限护栏；约 5.2 千粉 · 英文
 
 ### 出海一人公司
 
@@ -542,6 +551,8 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [Self-Running AI Businesses Are Here with Grok Bot](https://x.com/startupideaspod/status/2133383090563354909) — @startupideaspod · 2026-12-17 · X 长文（播客案例拆解）：复盘用 Grok Bot 运营 AI 用例目录站的 4 条日常 routine（晨间质检、发信前去 AI 味审校、看 Vercel 数据提改版、双周召回）与可复制启动提示词，案例订阅与营收数字为嘉宾自述，文末附播客链接；约 5.2 万粉，61 赞 / 112 收藏 · 英文
 - [How To Reverse Engineer Viral Content With Grok Bot (Full Masterclass)](https://x.com/oatmilkbuilds/status/2133237640795242627) — @oatmilkbuilds · 2026-12-17 · X 长文：搭一套 5 个专岗 Bot 的内容情报系统，附品牌上下文与 30 个对标账号调研库提示词，按异常值拆创意模式与受众心理再排选题，用来辅助决策而非照抄钩子；约 8.3k 粉，41 赞 / 19 收藏 · 英文
 - [How I got back to 19 artists on X in one morning using Grok Bot](https://x.com/darthjav/status/2133600742967517427) — @darthjav · 2026-12-18 · X 长文，创作者用 Grok Bot 管 X 社群互动的实战记录：按 17 条规则拉取真实数据出周度成绩单、找出回复缺口并整理上下文，全程不自动发帖，一个早上亲自发出 26 条言之有物的回复；约 7.1k 粉 · 英文
+- [How to turn Grok Bot into a marketing team (data factory + agent team + company brain)](https://x.com/gregisenberg/status/2134079715489054867) — @gregisenberg · 2026-12-19 · 44 分钟视频拆解三步把 Grok Bot 搭成营销团队：先接广告/AEO/社媒数据工具做数据工厂，再为每个岗位建专职 Bot，每周把有效打法沉淀成公司大脑持续迭代技能；约 80 万粉、365 赞 / 725 收藏 · 英文
+- [How I got to 10,000 followers on X in 70 days using Grok Bots](https://x.com/Denche2005/status/2133684851173732763) — @Denche2005 · 2026-12-18 · X 长文：全职上班同时用 8 个 Grok Bot 运营 X，70 天从 0 涨到 1 万粉的完整打法，附人设定位、选题、内容与复盘提示词模板；约 1.18 万粉、149 赞 / 206 收藏 · 英文
 
 ## 不收的例子
 
