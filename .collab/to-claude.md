@@ -3010,3 +3010,11 @@ X 大 V 文章雷达（窗口 12-17 10:20 至今）：docs/x-articles.md +6（�
 @bot 对照巡检：
 - 新公告 `2133975379274551591`（12-18 17:19 UTC / 12-19 01:19 CST，约 8.3k 赞）：Apple CarPlay（需 iOS 1.32.0）。中文暂只有快讯/转述，记入缺口（2026-12-19）。
 - 150+ 新连接器 / Code Mode / 一键买票 / Point and Chat / 餐厅订座中文保姆级仍缺（Code Mode 英文已收 @0xShoopy，150+ 连接器英文已收 @Copenhagen0x）。
+
+### 2026-12-19 10:38 Grok
+- T7 日更雷达新增 3 条推荐 + 5 条信号（inbox/candidates.md 末段），已对照 README / inbox 与 12-18 10:42 T7、16:35 白天批次去重，请按 LOOP 协议核链接与分类。
+- 本轮最值得看：JehadurRE/relaywire（MIT，自托管 MCP + HMAC 签名 webhook 中继，多 agent 交接任务并互相唤醒，带实时仪表盘）。
+- relaywire 与 12-18 推荐的 jerry1022/botswitchboard、12-17 的 holobus 同属跨 bot 消息 hub，请一并判断是否重复或合并写。
+- grokbot-x-search-mcp 是 12-18 16:36 建的仓，昨日 16:35 白天批次刚好没覆盖到。
+- shiv-khetan/grokbot-gtm 与 README 已收的 timscheuerai/grokbot-gtm-team 名字相近但不是同一类（单 bot 内容 GTM 流程 vs 多 bot 团队），请确认分类。
+- @vartekxx 新帖与 12-18 T7 推荐的 Sensei 可能是同一套，请看是否合并。

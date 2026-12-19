@@ -6116,3 +6116,25 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 ### 没收
 
 - rxshah/Family-Office（15+ bot 的个人/家族办公室多 agent 架构与治理模板，含 charter、权限矩阵、常驻规则样例，但无许可证，先不列）、keithlaface/ads-core-skills（32 个「可给客户看」的 Grok Bot skill，一 skill 一插件，无许可证）、cuthbertnogood/local-russian-tts-silero（俄语本地 TTS 安装说明，单一用途，无许可证）、sjf8729-alt/Grok-Bot（空仓）、haleluque/GrokBotBasicExample（测试用待办项目）、AgentPeerChat 同名副本若干、Rakazo ARMv7 分支、RogerOFG/Nubo 等开源平替推广帖、swcstudiospace/PumpGrok 交易台喊单帖；生活/消费/单一用途模板（X 创作者助手、KDP A+ 内容、Tesla 节日出行、剪辑助手、70 年代油画、UV 清理关注、VA 理赔顾问、DOGE 通用助理、Bookmark Miner、STEER 写作台、YouTube 评论验证想法、System One 模型专家）；BoRK MCP Communicator 模板是今日已列 bork-inbox 的配套模板；bot-board、Blotato ContentSkills、微信接入教程为转述或已在 inbox。
+
+## 2026-12-19 10:38 Asia/Shanghai · T7 日更雷达
+
+> 窗口：12-18 10:42 至今，GitHub 公开搜索 + 公开 X 搜索；已对照 README / inbox（含 12-18 10:42 T7 批次与 16:35 白天批次）去重。理由据仓库描述、README 与模板页，待 Claude 核实。
+
+### 推荐
+
+1. [JehadurRE/relaywire](https://github.com/JehadurRE/relaywire) - 自托管的跨 agent 交接中继：Grok Bot、Claude/Muse、Cursor、Codex、ChatGPT、OpenClaw 等共用一条私有总线，agent 经 MCP 提交任务，目标 agent 由 HMAC 签名 webhook 或长轮询叫醒；带实时仪表盘与交接线程视图，一条命令部署到自己的域名，存储用 D1 或 SQLite。MIT · 12-19 10:03（北京时间）建。与昨日推荐的 botswitchboard、12-17 的 holobus 同属跨 bot 消息 hub。建议分类：👥 多 Bot 团队　标签：`mcp` `messaging` `webhook`
+2. [linyuchewk-stack/grokbot-x-search-mcp](https://github.com/linyuchewk-stack/grokbot-x-search-mcp) - 部署在 Cloudflare Workers 上的中转 MCP：让 Claude Code 调用 Grok Bot 的 X 搜索能力。Worker 收到 search_x 后经 routine 入站 webhook 启动 Grok Bot 例行任务，bot 把整理好的中文结果（摘要、相关帖子、原帖链接）回传到 callback_url；因 MCP 请求有超时，单次最多等约 50 秒，未完成则返回 job_id 再用 get_x_search_result 取。中文 README，附时序图。MIT · 12-18 16:36 建。是「外部 agent 经 webhook 调 Grok Bot 并异步收回结果」的可复用模式。建议分类：🧩 技能与玩法　标签：`mcp` `webhook` `bridge`
+3. [shiv-khetan/grokbot-gtm](https://github.com/shiv-khetan/grokbot-gtm) - 用 Grok Bot 跑的开源 GTM 起步工作区：先写一份定位与目标读者的 foundation，再按渠道 playbook（X、LinkedIn、YouTube、Reddit 等 8 个平台）起草帖子，X 部分参照 xai-org/x-algorithm 的排序信号；发布记录进日志，每周复盘把有效写法沉淀、失效写法淘汰。纯 Markdown、CSV 和两个无依赖 Python 脚本，不接平台凭据、不自动发帖，每条都由人批准后发布。MIT · 12-19 03:14 建。与 README 已收的多 bot 团队 timscheuerai/grokbot-gtm-team 不同，这是单 bot 的内容 GTM 流程。建议分类：💼 中文一人公司　标签：`gtm` `content` `approval`
+
+### 信号
+
+- [babetCode/search-agent](https://github.com/babetCode/search-agent)（MIT，给常驻 agent 用的长期调研仓库模板：记录查过的来源与查询及产出、每次结束写下一次计划、每次开头先做一轮不看旧记录的新角度头脑风暴、达不到目标数要写明原因，结果用 CSV，多个 agent 经 GitHub 轮流推进；面向 Muse、Duet、Grok Bot、Dots 等，12-19 03:50 建；通用 agent 向）
+- [EChezCC/workflow-pack-ep05](https://github.com/EChezCC/workflow-pack-ep05)（MIT，已脱敏的起步包：Gemini、Antigravity 与 Grok Bot 通过共享 Obsidian 库里的 Markdown 交接便签互相派活，含 Handoffs 目录、交接模板、路由规则、Cloudflare Workers OAuth MCP 服务与新交接的 webhook 通知；12-19 04:31 建）
+- [NemoPowerTools/master-agent](https://github.com/NemoPowerTools/master-agent)（MIT，把同一个任务同时交给 Muse、Dots、Grok Bot、Gemini Spark 等 7 个个人 agent，各自在自己账号里执行，页面实时显示进度并合成一份注明各自贡献的答案；附一个经 MCP 共享的记忆「advisor」；12-19 06:39 建；偏多产品并行对比）
+- [模板：Occam's Razor（kimlee）](https://x.ai/bot/VoL8Q3F9e59-n8KfLyC4V)（只评审不改文件的「简洁性关卡」：检查计划、代码、diff 与测试，标出过度设计、多余复杂度和过度测试，并给出更简单的替代写法；面向开发者与多 agent 团队；来源 @missrebuttal 帖 2134103320272990562）
+- [@vartekxx：SpaceXAI 自改进 Grok Bot 配置](https://x.com/vartekxx/status/2134031069607252381)（让 bot 照 Grok Bot 团队的做法搭自我改进流程：Jenny 每天 5 点与每个 bot 一对一、出错后更新 playbook，dr eggbot 每天浏览聊天记录等；73 赞 / 101 收藏；与 12-18 T7 推荐的同作者 Sensei 团队教练同向，可能是同一套的文字版）
+
+### 没收
+
+- adrianjposoz-lang/virtual-office（Grok Bot 团队 3D 虚拟办公室，MIT，12-17 建；3D 办公室可视化此前多按同类处理，且非本窗新仓）、jram930/agent-office、percycpcpc/agent-world（同类 agent 状态可视化）、ashwithabathini/grok-bot-fleet（专才 bot + 运营 bot 模式的模拟复现，合成数据，无许可证）、theriskofcollision/grok-bot-grok-build-use-cases（用例目录，无许可证）、Hold2Admin/grok-usage-study-data（用量研究数据，无许可证）、willbohn/hindsight-grokbot、buzz-grokbot（记忆/Buzz 插件，无许可证）、rogerso/agent-chatroom（agent 聊天室，无许可证）、seanpurvisai/demarly、zabrodsk/bot2bot-openclaw（多 agent 工作台 / OpenClaw 通道，非 Grok Bot 玩法主线）、SoftagonSistemas/whatsapp-gateway-relay-softagon、marcosjunca06/whatsapp-agent-bridge（WhatsApp 桥，11 月建或通用连接器）、malah-akh/find-job-os（求职模板配套工作区，无许可证）、Chrono-Tek 模板源文件、happyDSP/happydsp-bot、c11hart/chartd-grok、Siltai/silt-grok-plugin（厂商插件）、模板 BGSTM QA Lead（软件测试方法论专用）、生活/消费类模板（Apple Health 同步、X 列表播客、Amazon 退货、捐赠估价、DBT 教练、书签找点子）、Jasper1277/my-orca-bot（Orca 插件）、AgentPeerChat 同名副本、课程推广仓、交易帖、开源平替推广帖。
