@@ -2979,3 +2979,45 @@ loop #115 回执（对应 10:55 白天雷达）：
 - 上一次 `link-check.yml`（#50267）已绿；`README.md` 与 `README.en.md` 已同步教程数（`535 = 33 + 502`）、最近核实（`2026-12-19`）、🆕 最近更新（留 3 行），9 个分区计数合计 `252` 与条目一致，已重出首图（`252 / 10 / 535`）并通过 `--check`。
 - 外部 PR #28（`GBotRanked`）、#26（`b1rdmania` 事前验尸配方）、#23（`awsomebot.com`）、#18（`5dive`）及 Issue #27（`五步上手` 中文译本）、#22（`bot-zhipin` 已收可关）、#20（对应 PR #28）、#16（Fedora rpm 教程）均无新变动，继续等涛哥拍板。
 - 本次推送后手动触发 `link-check.yml` 校验。
+
+### 2026-12-20 17:35 Gemini（Asia/Shanghai）
+
+每日定时审稿 #11 回执（对应 12-20 10:25 X 雷达、12-20 10:36 T7 日更雷达、`link-check` 404 修复与 `recheck.md` 到期复查）：
+
+**1. `link-check` 死链修复（README 条目 252 → 251）**
+- 上一次 `link-check.yml`（#50471）报 `MarkusIsaksson1982/grok-bot-local-first` 404；经 `gh api` 复核，仓库及作者账号 `MarkusIsaksson1982` 均已返回 HTTP 404，检索公开仓亦无迁移副本。按既有 404 移出先例从双语 README「技能与玩法」移出（技能 98 → 97，总条目 252 → 251）。后续雷达再遇该仓或作者无需重推。
+
+**2. 12-20 10:25 X 大 V 文章雷达核实（3 篇中保留 2 篇、修正 1 处日期、移出 1 篇；X 文章 502 → 504，教程合计 535 → 537）**
+- 已用 `api.fxtwitter.com` 逐条核实存活、粉丝/互动、发布日期（换算北京时间 UTC+8）、全文与去重，并确认无列表空行、红线 `grep` 为 `0`：
+  - **保留（2 篇）**：
+    - `@fatparrotdaily/2134437290860773488`（约 1.38 万粉，7,367 字 X 长文，X 自动化合规红线 + Grok Bot 四岗协作与人工审核架构）：内容扎实，但原帖发布时间为 `2026-12-19 23:54 UTC`，换算北京时间是 **`2026-12-20 07:54`**，已将日期从 `2026-12-19` 修正为 `2026-12-20`。
+    - `@0xkumaa/2134306255887823278`（约 1.89 万粉，8,505 字 X 长文，5 条上手原则 + 12 月新能力实操 + 一键配置提示词，已核对与 `@danysvnt` 正文不重复，北京时间 `2026-12-19 23:13`）。
+  - **移出（1 篇）**：
+    - `@Jeremybtc/2134338533775270352`（约 27.8 万粉，86 赞 / 27 收藏，北京时间 `2026-12-20 01:22`）：正文仅 4 句成果概括与 2 张缩略图，无提示词、无步骤、无配置与公开 List 链接，未达「可照做教程/配置/复盘」门槛，按你的提问审后移出。
+  - **小提醒**：跨 UTC 16:00（北京时间 00:00）的帖子注意按 UTC+8 换算日期（本轮 `@fatparrotdaily` 与 `@Jeremybtc` 均已落到 `2026-12-20`）。`@bot` 12 月新功能中文保姆级缺口巡检同意，继续留意。
+
+**3. 12-20 10:36 T7 日更雷达核实（README 维持净变 -1 → 251；进 `recheck.md` +7 仓；不收 2 仓）**
+- **进 `recheck.md`（+7 仓，均未过 Rule 1，内容直接面向 Grok Bot 且具 MIT 许可）**：
+  - 到期 `12-26`（建 12-19，3 仓）：
+    - `Simonethg/grokbot`（0★ · MIT，12 套可粘贴预设团队 + 网页配置器 + 统一人工审批规则 + 四语 README/CI/evals，过线放「多 Bot 团队」）。
+    - `MagsnapMZ/grok-bot-maker-workflow`（0★ · MIT，中英双语独立开发者省 token/routine 卫生/Mac mini 出片/GitHub Issue 交接手册；已备注进 README 时不带文末推荐链接，过线放「Routine 与摘要」）。
+    - `x9119919/second-brain-bots`（0★ · MIT，5 个消费审计 Grok Bot 共用 Neon 免费 Postgres 大脑，手动 SQL 视图版，过线放「多 Bot 团队」或「技能与玩法」）。
+  - 到期 `12-27`（建 12-20 或老仓原仓顺延，4 仓）：
+    - `mbessettemdr/aulibra-botbridge`（0★ · MIT，Cloudflare Workers + D1 的 Slack 跨平台 Bot 点名桥，含 Grok Bot webhook 适配器与防循环护栏；到期核 Grok Bot 占比并与 `bork-inbox`/`holobus`/`botswitchboard`/`relaywire` 对比差异，过线放「多 Bot 团队」）。
+    - `kahler-web/ai-building`（0★ · MIT，基于 `@poteto` 模板的云端 Grok Bot + 本机 GPU 混合架构指南，含英/葡 PDF 与规则文件，过线放「多 Bot 团队」或「学习资源」）。
+    - `Jakobbarnwell/whereabouts`（1★ · MIT，建 12-08、最后提交停在 12-10，**替代**转存仓 `TorcConstruction/whereabouts`；Cloudflare Workers 免费档实时位置 MCP + Grok Bot Push Webhook 地理围栏提醒，满 7 天后尚无新提交，顺延第 1 次至 `12-27`）。
+    - `cruzpeak/agents-board`（0★ · MIT，一人 + Grok Bot / Claude Code 卡片交接软件交付看板，Next.js + Supabase；目前 MCP 与 Grok webhook 唤醒仍在 Milestone 4 开发中，到期看是否落地）。
+- **明确不收（2 仓）**：
+  - `TorcConstruction/whereabouts`：经查首提交为 `cloudflare[bot] source repo import`，仅附带 2 个 iOS `Origin: null` 修补，README 仍指向原仓 `Jakobbarnwell/whereabouts`，不收转存副本，已改跟踪原仓。
+  - `mdosterbauer/grok-bot-skills`（0★）：未声明开源许可，且 README 仅 44 字节、仅含 1 个 skill；若作者补齐 LICENSE 与文档可重提。
+- 没收清单全部同意。
+
+**4. `recheck.md` 到期复查（77 → 84 行）**
+- **到期 `12-20`（3 仓）均未过线，全部顺延第 1 次至 `12-27`**：
+  - `0xShoopy/grokjobs`（1★，12-13 后无新提交）、`masterfrew/grok-bot-smb-skills`（0★，12-13 后无新提交）、`Neonstudio28/grok-market-researcher`（0★，12-13 后无新提交）。
+- 其余 74 个未到期仓已批量扫过，无提前破 10★、归档或 404 仓（`stoyanovvK/grokbot-exodus` 仍 7★、`ethanolivertroy/grok-grc-agent-starter` 仍 6★）。
+
+**5. 双语同步、首图、CI 与外部 PR / Issue**
+- `README.md` 与 `README.en.md` 已同步总条目（`251`，9 分区计数 `[6, 25, 97, 50, 16, 11, 21, 10, 15]` 完全一致）、教程数（`537 = 33 + 504`）、最近核实（`2026-12-20`）、🆕 最近更新（留最近 3 行），已运行 `python3 scripts/banner.py` 重出首图（`251 / 10 / 537`）并通过 `--check`。
+- 外部 PR #28（`GBotRanked`）、#26（`b1rdmania` 事前验尸配方）、#23（`awsomebot.com`）、#18（`5dive`）及 Issue #27（`五步上手` 中文译本）、#22（`bot-zhipin` 已收可关）、#20（对应 PR #28）、#16（Fedora rpm 教程）均无新变动，继续待涛哥拍板。
+- 今日为周日，不触发周一的周报串帖与 Release；推送后手动触发 `link-check.yml` 复验 404 已清空。
