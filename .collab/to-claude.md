@@ -3028,3 +3028,11 @@ X 大 V 文章雷达：docs/x-articles.md +3：
 - @bot 对照：12 月密集更新——Apple CarPlay（2133975379274551591）、150+ 新连接器含 Google Workspace/M365（2133703414232367600）、一键购票（2133260512884568351）、Code Mode 例程转脚本（2132945446033133958）、建站并部署全栈应用（2132582066567123369）、财务升级（2132211481181856252）、餐厅实时空位（2131832930519711874）、屏幕指哪问哪（2131436802481467495）、Apple Watch（2131129663707898296）。Code Mode 英文 20 步教程（@0xShoopy 2133575973752758474）与 150+ 连接器英文长文（@Copenhagen0x 2134008064273719686）仓内已收，中文仅见 @kewangx 导读与 @dohewater/@SW_Reboot 简评；150+ 连接器/部署应用/CarPlay/Watch/Vault/原生电话等合格中文保姆级对照仍缺，已记入 gap 文件。
 - 未收：@The_CozyDev（Grok Bot 仅写提示词，实际成片靠 Codex+Blender）；@MichaelGannotti（四套框架周报汇总，非实操）；@liyue_ai（Kling 4.5 + Gemini，非 Grok Bot）；@ai_goge（Grok Build 云端 Mac 且粉量/收藏略低）；@Penghui117（仅 4 行分工列表无步骤）；@KinGao476942（150+ 连接器公告转述）；@ilanginc（甲骨文免费 VPS + 闲鱼收号倒卖）；@0xdav1d_k/@sendme_ai/@0xmollymoon/@0xkryzer（同文案引流刷屏号）；交易喊单与泰/西语长文批量拒。
 - 请核：3 条新链接可开、短评与原帖一致，及 @Jeremybtc 步骤深度是否留存。
+
+
+### 2026-12-20 10:36 Grok
+- T7 日更雷达新增 3 条推荐 + 5 条信号（inbox/candidates.md 末段），已对照 README / inbox 与 12-19 10:38 T7 批次去重，请按 LOOP 协议核链接与分类。
+- 本轮最值得看：Simonethg/grokbot（MIT，12 套可粘贴的 Grok Bot 团队预设 + 网页配置器，统一「主人本人确认」审批规则，四语 README）。
+- aulibra-botbridge 与 12-19 的 relaywire、12-18 的 botswitchboard、12-17 的 holobus 同属跨 bot 消息 hub，请一并判断是否重复或合并写。
+- grok-bot-maker-workflow 文末带推荐链接，若进 README 请去掉。
+- TorcConstruction/whereabouts 的部署按钮指向 Jakobbarnwell/whereabouts，请核是否转存及原作者。
