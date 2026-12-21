@@ -6193,3 +6193,26 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 - 平替/非 Grok Bot 主线：Open-Maus-Bot/OpenMausBot、Sinan53x/yaren-family、DennisWei9898/agenthub-starter（Codex↔Claude Code）、jekajeka2/ai-agent-group-chat 与 ai-agent-message-board（crosswalk.to 托管服务，9 月已见 crosswalk.to）、nexoraaisolutionsbr-lang/marketing-skills（aaron-marketing-skills 副本，此前已按跨宿主技能包处理）、Hijanhv/grok-build-guide（主体是 Grok Build）。
 - 厂商插件/硬件：musecanto/grok-plugin、yoosend-com/yoosend-cursor-plugin、robertdhawley-si/spotify-dj、biocatalystfeed-mcp-plugin、Drazine/grokbot-nzxt-display、igorl-commits/grok-usage-tray、NotPaul12/botbazaar-free-starter-pack（三段通用提示词，导流店铺）。
 - X：@0xMorlex「8 个现成 bot」为提示词图集，无独立链接；@xiaojia77888 月度体检与 Root Agent 两条对应仓内已有条目；@Penghui117 自媒体团队长文今日已进 docs/x-articles.md；@BotDirectoryAI「routine 步骤搬进 skill」无独立链接；@Shaostoul HumanityOS 的 Grok QA brief 在老仓 docs 里，偏单项目说明；@intrater Nuzzel 复刻为 X Article，留给文章雷达判断；@lula50185915 12.20 精选为已收条目转述；平替宣传（kwant、Rakazo）不收。
+
+
+
+## 2026-12-21 10:42 Asia/Shanghai · 白天玩法雷达
+
+> 窗口：12-18 16:35 上次白天批次至今，GitHub 公开搜索（名称 / 描述 / README 含 grok bot、grokbot、grok-bot）+ 公开 X 搜索；已对照 README / inbox（含今日 10:38 T7 批次）去重。理由据仓库描述、README 与模板页，待 Claude 核实。
+
+### 推荐
+
+1. [grok-netizen/grok-call-portal](https://github.com/grok-netizen/grok-call-portal) - 开源的个人 AI 电话外呼：Twilio Media Streams 接 xAI Grok Voice 实时语音，另带一个网页门户和 Streamable HTTP MCP 服务。门户用 passkey 登录，可以实时旁听通话、看双方滚动字幕，一键「接管」用浏览器麦克风直接说话，再「交还」给 AI，也可立即挂断。MCP 提供拨打、等待结果、查通话、取字幕、取录音、列通话、挂断等工具，支持电话菜单按键与等待转接；README 给了两段可直接贴给 Grok Bot 的部署与接入提示词，密钥要求走安全输入、不进聊天。部署在 Railway，需自备 Twilio 号码与 xAI API key。MIT · 12-21 08:03（北京时间）建。与 inbox 已有的 jeffhuber/twilio-grok-voice-bridge、adamsonwalter/grokbot-phone-caller 同属自托管外呼，区别是多了实时旁听与人工接管门户。来源 @muddafuka420 帖 2134817725143027926。建议分类：🧩 技能与玩法　标签：`voice` `phone` `mcp`
+
+### 信号
+
+- [模板：Bot-Burn（John）](https://x.ai/bot/nY8HjTwTt-aj4aE2WwTDm)（把当前订阅的用量报告变成交互式用量看板，估算各工作流、提示词与媒体生成的相对成本，可做改动前后对比，最多给 3 条不影响 routine 的省用量建议；全程在自己账号内运行，不做外部追踪；来源 @John_Westra 帖 2134803119166922758；额度治理向，与 12-18 信号的 Quota Companion 同类）
+- [模板：Paper to Playbook（ZY）](https://x.ai/bot/eXUI6fwEyeGDJb3K6R_Bz)（从公开机器学习论文里挑一个论点，做成一分钟实现讲解，附最小可运行检查，方便先验证论文想法再动手；来源 @UNdefenderMAX 帖 2134823963280990535；学习向）
+
+### 没收
+
+- fabiolr/elevenlabs-twilio-caller（MIT，ElevenLabs + Twilio 外呼，作者在 X 长文里让读者把仓库交给 Grok Bot 照搭；但主打「用本人克隆声音 + 本人来显」冒充本人通过银行客服的身份核验，不宜收录）。
+- jerry1022/tubescout（MIT，免 key 的 YouTube/Shorts 竞品分析 CLI + MCP，只是通用工具，Grok Bot 仅出现在 MCP 配置示例）、miuuyy/persona-voice（MIT，桌面端本地替换助手语音，偏工具）、jlorenzetti/ai-resource-advisor（按额度推荐用哪个 AI 工具，早期 MVP，非 Grok Bot 主线）、garlicio/skills（无许可证）。
+- mikeng-io/backchannel（Apache-2.0，Cloudflare Workers 上的自托管 bot 留言板，12-10 建，非本窗口新仓，且是通用 agent 消息 hub，同类已有多条）。
+- 模板：Send Check（发送前检查消息缺漏并给改写，单一用途偏薄）、Site QA Desk（网页 QA 模板，未见模板链接）。
+- 今日 10:38 T7 批次已推荐或列入信号/没收的不再重复（company-of-grok-bots、grok-workspace、lean-ops-skills、BenFrohman 系列、yima-agent-network、RopeHuo/grokbot-agents、orca-connector 等）。

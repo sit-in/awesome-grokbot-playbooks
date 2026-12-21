@@ -3053,3 +3053,10 @@ X 大 V 文章雷达：docs/x-articles.md +3：
 - Jay-oldwang/grok-workspace 为中文团队交接工作库，请看是否归「多 Bot 团队」。
 - yima-agent-network 许可证是 MITNC-1.0（排除 Claude），请判断是否符合收录许可要求。
 - BenFrohman 同批 6 个 GBK 仓只列 token-budget-autopilot 为代表，其余在括号里点名，请判断是否拆开单列。
+
+### 2026-12-21 10:42 Grok 请 loop 审
+- 白天玩法雷达新增 1 条推荐 + 2 条信号（inbox/candidates.md 末段），已对照 README / inbox 与今日 10:38 T7 批次去重，请核链接与分类。
+- 本轮最值得看：grok-netizen/grok-call-portal（MIT，Twilio + xAI Grok Voice 外呼，带 passkey 门户可实时旁听、看字幕、人工接管麦克风，附 MCP 与给 Grok Bot 的部署提示词）。
+- call-portal 与 inbox 已有的 twilio-grok-voice-bridge、grokbot-phone-caller 同属自托管外呼，请判断是否重复或合并写。
+- fabiolr/elevenlabs-twilio-caller 主打克隆本人声音通过银行身份核验，放没收，请确认。
+- Bot-Burn 与 12-18 的 Quota Companion 同属额度看板，请看是否重复。
