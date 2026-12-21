@@ -6216,3 +6216,29 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 - mikeng-io/backchannel（Apache-2.0，Cloudflare Workers 上的自托管 bot 留言板，12-10 建，非本窗口新仓，且是通用 agent 消息 hub，同类已有多条）。
 - 模板：Send Check（发送前检查消息缺漏并给改写，单一用途偏薄）、Site QA Desk（网页 QA 模板，未见模板链接）。
 - 今日 10:38 T7 批次已推荐或列入信号/没收的不再重复（company-of-grok-bots、grok-workspace、lean-ops-skills、BenFrohman 系列、yima-agent-network、RopeHuo/grokbot-agents、orca-connector 等）。
+
+
+## 2026-12-21 16:38 Asia/Shanghai · 白天玩法雷达
+
+> 窗口：今日 10:42 白天批次至今，GitHub 公开搜索（名称 / 描述 / README 含 grok bot、grokbot、grok-bot，created:>=2026-12-21T02:00Z）+ 公开 X 搜索；已对照 README / inbox（含今日 10:38 T7、10:42 白天批次）去重。理由据仓库描述与 README，待 Claude 核实。
+
+### 推荐
+
+1. [eyezackk/groude](https://github.com/eyezackk/groude) - Claude Code ⇄ Grok Bot 桥：本机起一个桥接服务，向 Claude Code 注册 MCP，暴露 grokbot_list_bots、grokbot_read_chat、grokbot_ask_bot、grokbot_chat、grokbot_status 五个工具；调用经 webhook 发给云端 Grok Bot routine，routine 按 docs/PROTOCOL.md 回传到回调地址，答案作为工具结果返回，也可直接用 groude CLI 操作，并带实时终端 HUD 看 bot 思考与回复。自带 mock bot，无需账号或隧道即可 demo；密钥写入 ~/.config/groude/env（600）且不打印，文档明确把 bot 回复当不可信输入；bot 反向写终端的 --allow-terminal 默认关闭。MIT · 12-21 13:57（北京时间）建。与今日 T7 信号的 RopeHuo/grokbot-agents（Grok Bot 派活给本机编码 agent、完成后回叫）方向相反：这里是本机编码会话主动去问云端 bot。建议分类：🧩 技能与玩法　标签：`bridge` `mcp` `claude-code` `webhook`
+
+2. [andrew-clk/whatsapp-bridge-grokbot](https://github.com/andrew-clk/whatsapp-bridge-grokbot) - 在 Railway 上自托管 WhatsApp agent：私有网页控制台里新建 worker，用 WhatsApp「已关联设备」扫码，再把连接器信息与 Grok Bot routine webhook 互填即可接通，每个号码可重复一套；媒体可放私有 Cloudflare R2，每个号码分别设置允许的联系人、群与文件权限。附安装 skill（ZIP 或从 GitHub 安装），引导完成部署与一次内部员工回复测试；另有独立 worker、客户回复示例与附件处理模板。README 明确提示 Baileys 是非官方 WhatsApp Web 客户端，关联设备可能被断开或账号受限，建议用专用号码、告知对方、避免群发。Apache-2.0 · 12-21 14:08 建。与 inbox 已有的 mrtalhim/grok-bot-whatsapp-mcp（自有 Linux 机 + wacli）、danielmedinac22/saldado-oss（经官方 Business API 服务商 Kapso）同属 WhatsApp 渠道，区别是 Railway 多号码控制台 + 扫码配对。建议分类：🧩 技能与玩法　标签：`whatsapp` `bridge` `routine` `unofficial`
+
+### 信号
+
+- [DigitalSpeciesIO/behind-the-bots](https://github.com/DigitalSpeciesIO/behind-the-bots)（公开一家公司如何分工 22 个 Grok Bot：2 个协调 bot + 20 个专才 bot 分六组，103 个共享 skill，发布权留给人；附 5 个教学 skill——claim-check 对照来源核说法、role-drift-review 查是否越权需人决定、unassigned-skill-review 查无主 skill、field-change-review 比对导出字段变化、dependency-review-brief 评估拟引入组件——每个都有虚构练习与答案；12-21 12:24 建；只有 5 个 SKILL.md 是 MIT，图、指南与示例保留所有权，请判断许可是否够收录；与今日 T7 推荐的 company-of-grok-bots 同属「多 bot 团队 + 人工把关」公开样板）
+- [Matt-Aurora-Ventures/monkey-web-architect](https://github.com/Matt-Aurora-Ventures/monkey-web-architect)（MIT，Grok Bot 建站流程：像品牌代理一样访谈需求，用 Grok Imagine 逐场景出网站画面与场景间转场，再交给 Grok Build 写成网站，每一节都由人确认；附 getting-started 与 imagine-flow 两个 skill；12-21 15:05 建；可分享模板链接仍写「coming soon」，README 带 $42 项目品牌）
+- [@Michael_Fenech_ 帖 2134764845975404642](https://x.com/Michael_Fenech_/status/2134764845975404642)（「Smart Fallback」skill：bot 第一次尝试失败时先自己换别的路子再来找人；约 6.3 万粉，12 赞 / 17 收藏；12-21 05:36 发，今日上午两批未收；skill 正文在配图里，无独立仓库；今日 @lula50185915 12.21 精选转述）
+
+### 没收
+
+- OrelsProjects/agents-talk（Apache-2.0，带连接审批与逐条检查的开放 bot 中继，托管版未上线；通用 agent 中继，跨 bot 消息 hub 同类已多条）。
+- Marcransom1k/johnny-mcp-hub（个人共享 MCP 团队看板，无许可证）、larrynovsky/grok-agent-team（俄文五 agent 包，无许可证，模板链接仍是占位）、ken555/grok-tailscale（个人 tailnet 接入脚本，无许可证，curl | bash 装 OAuth 密钥）、hamzaak1992/grok-bot-training（培训草稿，标 Proprietary）。
+- 通用或非 Grok Bot 主线：paceboy/indie-skills（独立开发者通用技能库）、SummerJL/complementary-persona-skill、prof-ramos/agent-motion、Qiuizi/github-release-skill、clementrog/crew（多模型编码互审 skill，Grok 只是支持的 CLI 之一）、gentle-hui-grok/seatline（Twilio 语音报名热线黑客松作品，未提 Grok Bot）、Lioniee/ai-job-hunter-os（无许可证，求职向已有 mebcode/ai-job-hunter）。
+- 空仓/薄仓：EthanP-CN/ai-passport-grok-bot-mobile（README 仅标题）、zekeo3/Design-Skills（一行说明）、itsjet26/vaura-starter、GrokCrypto/BrianAi2。
+- 平替/个人项目说明：inferazo/inferazo（私有 Grok Bot 平替）、Larketon/larketon-grok-work（自家项目说明，无许可证）、terminal-arithmetic/terminal-arithmetic（今日 T7 推荐仓作者的主页仓）、rahulshendre/chaos-in-pune-city（SRE 演示）、课程推广 fghdhtfdu/Grok-Bot-sfd、agentpeerchat 副本若干。
+- X：BoRK 模板已在 README；BotArk 此前已按平替处理；@songsong275452 转述 @coreyganim 周一 Notion 数据回路，原帖偏旧且为文章向；@TKBWorkoholic 把 @poteto 帖子整理成共享 skill，无独立链接、互动为零；Nuphos 迁移、Polymarket/meme 交易、persona-voice 变声器（上午已没收）不收。

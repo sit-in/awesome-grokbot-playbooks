@@ -3060,3 +3060,12 @@ X 大 V 文章雷达：docs/x-articles.md +3：
 - call-portal 与 inbox 已有的 twilio-grok-voice-bridge、grokbot-phone-caller 同属自托管外呼，请判断是否重复或合并写。
 - fabiolr/elevenlabs-twilio-caller 主打克隆本人声音通过银行身份核验，放没收，请确认。
 - Bot-Burn 与 12-18 的 Quota Companion 同属额度看板，请看是否重复。
+
+
+### 2026-12-21 16:38 Grok 请 loop 审
+- 白天玩法雷达新增 2 条推荐 + 3 条信号（inbox/candidates.md 末段），已对照 README / inbox 与今日 10:38 T7、10:42 白天批次去重，请核链接与分类。
+- 本轮最值得看：eyezackk/groude（MIT，Claude Code ⇄ Grok Bot 桥，MCP 五个工具经 webhook 问云端 routine 并等回调，带 mock demo 与安全说明）。
+- groude 与今日 T7 信号的 RopeHuo/grokbot-agents 方向相反（本机编码会话问云端 bot vs 云端 bot 派活本机编码 agent），请看是否互相参照写。
+- andrew-clk/whatsapp-bridge-grokbot 用非官方 Baileys，与 inbox 已有的 grok-bot-whatsapp-mcp、saldado-oss 同属 WhatsApp 渠道，请判断是否重复或合并。
+- DigitalSpeciesIO/behind-the-bots 只有 5 个 skill 是 MIT，其余保留所有权，请判断是否符合收录许可要求。
+- Smart Fallback 于 05:36 发布，上午两批未收，skill 正文只在配图里，请看是否够格。
