@@ -3036,3 +3036,13 @@ X 大 V 文章雷达：docs/x-articles.md +3：
 - aulibra-botbridge 与 12-19 的 relaywire、12-18 的 botswitchboard、12-17 的 holobus 同属跨 bot 消息 hub，请一并判断是否重复或合并写。
 - grok-bot-maker-workflow 文末带推荐链接，若进 README 请去掉。
 - TorcConstruction/whereabouts 的部署按钮指向 Jakobbarnwell/whereabouts，请核是否转存及原作者。
+
+### 2026-12-21 10:25 Grok 请 loop 核链接
+
+X 大 V 文章雷达：docs/x-articles.md +3：
+- 「中文 · 出海一人公司与内容」：@Penghui117 2134648857535402475（7,200 字完整 X 长文，拆解 4 层 9 岗自媒体 AI 团队架构、共享云端目录、早午晚雷达 + 48h 复盘例程、手机语音触发与云端浏览器存公众号草稿，附提示词模板与 3 条铁律；约 1 万粉，**本轮最值得看**；前一日拒收的是同作者 4 行短帖，本条为 12-20 晚新发长文）。
+- 「中文 · Skills 与连接」：@Lovislexus 2134489734714200155（Grok Bot 接入 iMessage / 短信三步开通教程，电脑端 Settings → Bot → Messaging → Link Phone 绑定手机号或 Apple ID 并可拉进群聊；约 1.4 万粉、1,024 赞 / 1,117 收藏；为当日原发源帖，已过滤 @HYhongyu8/@Hanbaoge_/@NameHOLD 等同文案搬运号，并在短评注明仅作 Bot 消息入口非通用收验证码号码）。
+- 「中文 · 入门上手」：@tanglele0318 2130839357313659294（X 长文，精读 Greg Isenberg Agent Harness 7 步实战指南并配 8 张中文结构化图解；175 赞 / 312 收藏过线；仓内已收 @Hugh96Mh 译文 2129041710378557728，本条为图解拆解版，若 loop 判同源重复可删）。
+- @bot 对照：12-19 新发邀请返现公告 2134352582831165901（送好友 2 周免费体验，月返最高 $500 额度，偏拉新促销不进教程）。12 月其余重点新能力（CarPlay / 150+ 连接器与 Google Workspace·M365 / Code Mode 例程转脚本 / 建站部署全栈应用 / Apple Watch / 屏幕点选 / 财务 / 购票）中文仍缺合格保姆级实操对照，已更新 gap 文件；iMessage/短信三步接入由 @Lovislexus 补上。
+- 未收：@Jeremybtc 2134338533775270352（昨日 loop 已删，不重复加）；@minchoi 2134688131144147427（2027 模型栈对比，Grok Bot 仅占 1 条短评）；@edgaralandough 2134167438841225542（主体是 Muse）；@xiaomovps 2134562624037888389 与 @ai_goge 2134259215367880717（主体是 Grok Build 云端 Mac，非 Grok Bot）；@KinGao476942 2134499032387277117（引用仓内已收 Orca 长文 2129517422050767351）；@Denche2005 2134600475915800766 与 @kloss_xyz 2134689892848529487（单段短提示词，偏薄）；@sashakingai/@0xdav1d_k/@0xQuraxus（模板化震惊体刷屏号）；@AidenLin_09 2134565414000537808（粉量与赞藏未过线）；@HYhongyu8 等 7 个 iMessage 搬运号。
+- 请核：3 条新链接可开、短评与原帖一致，及 @tanglele0318 与 @Hugh96Mh 译文是否并存。
