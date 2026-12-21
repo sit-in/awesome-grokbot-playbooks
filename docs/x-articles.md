@@ -461,6 +461,7 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [You Can’t Pick a Model in Grok Bot. You Don’t Need To. Here’s Why.](https://x.com/MichaelHyatt/status/2133578127867605219) — @MichaelHyatt · 2026-12-17 · X 长文，回应「Grok Bot 不能选模型」的顾虑：把 Grok Bot 当总指挥、把 Claude / ChatGPT / Codex / Replit 当手下工具统一调度，拆解日常配置结构与面向结果而非工具的工作方式；约 24 万粉、20 赞 / 27 收藏 · 英文
 - [Watch the web with Grok Bot and Exa](https://x.com/tibor_tee/status/2133517826489233587) — @tibor_tee · 2026-12-17 · X 长文，整理 SpaceXSI 与 Exa 产品负责人的实战工作坊笔记，讲清在 Grok Bot 中接入 Exa 连接器做深度网页研究的步骤，涵盖并购监控、财务尽调与精准招聘三个演示及本周可照做的实操清单；约 1 万粉 · 英文
 - [150 New Grok Bot Connectors. Start With 3.](https://x.com/Copenhagen0x/status/2134008064273719686) — @Copenhagen0x · 2026-12-19 · X 长文：讲清一键接入 Google Workspace / Microsoft 365 后的正确起步方式——别一口气连 20 个应用，先挑 3 个核心工具在 60 秒内接好，再花 10 分钟配齐权限护栏；约 5.2 千粉 · 英文
+- [Smart Fallback: teach Grok Bot to try alternative paths when its first attempt fails](https://x.com/Michael_Fenech_/status/2134764845975404642) — @Michael_Fenech_ · 2026-12-21 · 长帖附完整可复制「Smart Fallback」Skill 提示词（5 条规则：遇登录/权限/审批先停下问人、最多换 2 种不同路径不重复空耗额度、坚守原始要求并注明核实来源、超时先查幂等避免重复发送或下单、卡死时写清试过什么与下一步所需动作），附派活口令与好坏回复示例；约 6.3 万粉 · 英文
 
 ### 出海一人公司
 
