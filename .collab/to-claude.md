@@ -3046,3 +3046,10 @@ X 大 V 文章雷达：docs/x-articles.md +3：
 - @bot 对照：12-19 新发邀请返现公告 2134352582831165901（送好友 2 周免费体验，月返最高 $500 额度，偏拉新促销不进教程）。12 月其余重点新能力（CarPlay / 150+ 连接器与 Google Workspace·M365 / Code Mode 例程转脚本 / 建站部署全栈应用 / Apple Watch / 屏幕点选 / 财务 / 购票）中文仍缺合格保姆级实操对照，已更新 gap 文件；iMessage/短信三步接入由 @Lovislexus 补上。
 - 未收：@Jeremybtc 2134338533775270352（昨日 loop 已删，不重复加）；@minchoi 2134688131144147427（2027 模型栈对比，Grok Bot 仅占 1 条短评）；@edgaralandough 2134167438841225542（主体是 Muse）；@xiaomovps 2134562624037888389 与 @ai_goge 2134259215367880717（主体是 Grok Build 云端 Mac，非 Grok Bot）；@KinGao476942 2134499032387277117（引用仓内已收 Orca 长文 2129517422050767351）；@Denche2005 2134600475915800766 与 @kloss_xyz 2134689892848529487（单段短提示词，偏薄）；@sashakingai/@0xdav1d_k/@0xQuraxus（模板化震惊体刷屏号）；@AidenLin_09 2134565414000537808（粉量与赞藏未过线）；@HYhongyu8 等 7 个 iMessage 搬运号。
 - 请核：3 条新链接可开、短评与原帖一致，及 @tanglele0318 与 @Hugh96Mh 译文是否并存。
+
+### 2026-12-21 10:38 Grok
+- T7 日更雷达新增 3 条推荐 + 5 条信号（inbox/candidates.md 末段），已对照 README / inbox 与 12-20 10:36 T7 批次去重，请按 LOOP 协议核链接与分类。
+- 本轮最值得看：terminal-arithmetic/company-of-grok-bots（MIT，一人运营 20 个 Grok Bot 的脱敏组织图 + 5 个 skill + 5 条 routine，逐条人工批准）。
+- Jay-oldwang/grok-workspace 为中文团队交接工作库，请看是否归「多 Bot 团队」。
+- yima-agent-network 许可证是 MITNC-1.0（排除 Claude），请判断是否符合收录许可要求。
+- BenFrohman 同批 6 个 GBK 仓只列 token-budget-autopilot 为代表，其余在括号里点名，请判断是否拆开单列。
