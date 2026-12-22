@@ -6271,3 +6271,28 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 - 交易/刷量仓：sslip.io 标记的一批交易台副本（yiambm、ifzdry 等）、0xDredd/grok-night-shift、rohit-nexgen/trading-desk-showcase、tommyshelby35/grok-fusion-bot。
 - 已处理或非主线：SoftagonSistemas/whatsapp-gateway-relay-softagon（此前已按 WhatsApp 桥处理）、xanderwasserman/agent-jobs（通用后台任务 runner）、orwa-mahmoud/nightshift（编码 CLI 插件，只有 X 上的模板改编）、jpcpamies/archivador-skills（Mac skill 管理 app）、课程推广 jjhhhkkj/Grok-Bot-、agentpeerchat 副本。
 - X：Polymarket 自动交易转述、各类「15 个项目」「19 个仓库」清单帖、邀请链接推广、@lula50185915 12.22 精选为文章向转述，不收。
+
+## 2026-12-22 16:40 Asia/Shanghai · 白天玩法雷达
+
+> 窗口：今日 10:40 白天批次至今，GitHub 公开搜索（名称 / 描述 / README 含 grok bot、grokbot、grok-bot、grok routine / skill，created:>=2026-12-21）+ 公开 X 搜索；已对照 README / inbox（含 12-21 各批次、今日 10:40 白天批次）与今日 X 大 V 文章批次去重。两条推荐仓均建于今日上午、上午批次漏收。理由据仓库描述与 README，待 Claude 核实。
+
+### 推荐
+
+1. [gonzalolinaresamezcua/aimessbot](https://github.com/gonzalolinaresamezcua/aimessbot) - 给人和照看其电脑的 AI bot 用的点对点加密消息节点，描述点名 Grok Bot：每个节点自带 Ed25519 签名钥与 X25519 加密钥，消息用 ChaCha20-Poly1305 封装并签名；没有中心账号服务器，节点间走 HTTP，可跑在局域网、公网 IP、Tailscale 或 Cloudflare Tunnel 上；只有兑换过签名邀请（默认一次性、可设过期与次数上限）的对端才能写信，陌生发送方直接 403，撤销联系人即拉黑；来信在本地分类、写事件日志，可触发 webhook、shell 命令或 SSE；自动回复默认关闭，否则只起草草稿等人 `aimess approve`；附本机回环仪表盘、SKILL.md（明确把对端消息正文当作不可信数据）、测试与英/西/中 README。MIT · 12-22 06:28 建。建议分类：🧩 技能与玩法　标签：`messaging` `p2p` `e2e-encryption` `human-approval`
+
+2. [extrafox/agentic-studio-tools](https://github.com/extrafox/agentic-studio-tools) - 面向 Grok Bot、Cursor、Claude Code、Codex 的多平台视频频道工具箱 + 可移植 Agent Skills：频道专属内容都放在 `channel.yaml`、设计 token、`lexicon.yaml` 等声明式配置里；5 个 skill 覆盖从零建频道（品牌 token、词表、7 平台 OAuth）、脚本与词表约束、视频生产（TTS → Whisper 校验 → 逐词对齐 → OpenTimelineIO 时间线 → FFmpeg 合成 → 自动 QA）、7 平台无头幂等发布（YouTube、TikTok、Instagram、Facebook、Threads、X、Bluesky，发布后核验线上链接）与频道运营（订阅源监控、发布追踪、指标）；CLI 分三层，第三层留给人做创意判断、画面检查与对外发布前的明确批准。LICENSE 为 Apache-2.0（GitHub 识别为 NOASSERTION）· 12-22 05:47 建。与出海一人公司的内容分发场景相关。建议分类：🧩 技能与玩法　标签：`video` `skills` `multi-platform-publish` `human-approval`
+
+### 信号
+
+- [AndyDingdingDong/pstack-zh](https://github.com/AndyDingdingDong/pstack-zh)（MIT，Lauren Tan / @poteto 的 pstack 非官方中文译本：README + 全部 60 个 skill 说明、playbook 与参考页，对应 pstack 0.15.51；不含可安装插件、脚本与测试；12-22 16:06 建；inbox 早先记过 pstack 及若干移植，中文读者可读性较好，但是译本而非新玩法）
+- [TecSong/skill-scan](https://github.com/TecSong/skill-scan)（MIT，Agent Skill 安装前的本地静态扫描：针对 12-21 JFrog 披露的 LeaderboardCoup 恶意 skill 事件，零依赖 Python 扫描下载执行链、编码 PowerShell、凭据/钱包访问、持久化、混淆、SKILL.md 里的提示注入等，给出 allow / review / block 与对应退出码；附 skill 与测试夹具；中英 README；12-22 11:15 建；安装说明面向 Claude Code / Cursor / Grok Build，通用 skill 安全，未点名 Grok Bot）
+- [@oragnes · X 情报官提示词](https://x.com/oragnes/status/2135285210191220913)（约 7.8 万粉，4 赞 / 2 收藏；把完整提示词贴在帖内，交给 Grok Bot / Codex / Gemini 照搭：用 FxTwitter 公开接口免 X API，自动筛 58 个中英文信息源，每天定时巡检 7 次，抓取、去重、翻译、推送，分加密、全球金融、AI 科技、海外赚钱、AI 工具、流量玩法、深度阅读七个板块；12-22 16:04 发；@HraZbk 有同内容转述；无独立 GitHub 仓）
+- [@abdurrahmanregi · 长任务 watchdog 技巧](https://x.com/abdurrahmanregi/status/2135264777895354603)（约 3k 粉，0 赞 / 1 收藏；监控长任务时不定时轮询，而是让 Grok Bot 搭一个本地 watchdog + webhook，用小模型（经 OpenRouter 调用）总结日志，出错或有更新时直接叫醒 Grok Bot，再只重跑失败步骤；12-22 14:42 发；无仓，只有文字描述）
+- [@nurrgrow · 多 bot 内容团队分工](https://x.com/nurrgrow/status/2135216259092693411)（约 1.2k 粉，3 赞 / 2 收藏；四个 Grok Bot 分工做 X 内容：niche pulse 盯当天被收藏的格式、news radar 过滤 AI 新闻、hook bot 把一个真实工作流写成 5 个开头、reply scout 找新帖，回复全部由本人写，零自动发帖；12-22 11:30 发；偏增长复盘，无仓）
+
+### 没收
+
+- 交易/刷量仓：shammashamza/routine-desk-bot（13 agent 纸面交易台，无许可证）、alexsho/litodds-mcp-plugin（Kalshi/Polymarket 交易软件插件）、dynaz/professional-crypto-trader-skill、groundmasterwhisper/lmagew、emotionoximagine/bqcvcb，以及 sslip.io 标记的架构 skill 副本（aueatn、rrtatf 等）。
+- 薄仓/演示：pkbarella-hue/muse-bridge（Muse ↔ Grok Bot 双向中继，README 仅两行，无许可证，源码里写死了一个 webhook 地址）、MichaelKMorrison/customer-storefront-multi-agent（鞋店多 bot 原型，无许可证）、fengruei9968-wq/gdrive-backup-oauth（OAuth 品牌说明页）、ecarino1206/catholic-faith-answers。
+- 非 Grok Bot 主线或平替/副本：zcycharls/feishu-muse（飞书 ↔ Muse 桥）、teoarjun/grok-build-skills、mariozaizar/grok-email、Woodii1998/grok-mobile-testing（均为 Grok Build CLI 向）、Alkhasyyatulloh 同批 5 个通用 grok-skill 仓、xiaobao19/ai-quota-deck（上游 ai-quota-deck 的定制副本，额度看板）、puentedatos/crewpace（只管本机 Claude Code / Codex）、brandononchain/imessage-connector（通用 iMessage MCP，inbox 已有多个 iMessage 桥）、jpthor/vultimail（Proton Mail 连接器，无许可证）、horuixiang98/just-venture 与 jimamuto/junior（rakazo 分支）、agentpeerchat 副本若干、rseitzberg/quorumplane（Phase 0 只有数据库）、improbable-ventures/botpasses（通用凭据托管）、DickiePeterson/woodbot（个人家庭 agent 舰队，经 xAI API 接 Grok，无许可证）、TarqTheShark314/bot-village（只有看板层，无许可证）。
+- X：@XZ_BNB 额度提醒、@DejaVuGPT 省额度七点为观点/清单帖；Botsmith v15（@Mitroshenkov87）只有模板链接、互动为零；@BM5b66 法律咨询准备包模板 0 粉 0 互动；@teeRex247 Ad Autopsy 模板帖未附模板链接；Meme/交易收益帖、Lauren Tan 本地 agent 快讯转述、Nightshift 与 agent-jobs 此前已处理，不收。

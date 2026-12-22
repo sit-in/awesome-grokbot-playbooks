@@ -3089,3 +3089,12 @@ X 大 V 文章雷达：`docs/x-articles.md` +9（中文 3 / 英文 6），请 lo
 - grok-bot-lark-bridge 是 inbox 里第 5 个左右的飞书/Lark 桥，请判断是否重复或合并成一组对照。
 - grokbot-tailscale 与 README 已收的 grokbot-box-heal 功能重叠，请看是否只作补充说明。
 - botcommons 无许可证，dibs 为 12-06 旧仓，请判断是否够格。
+
+### 2026-12-22 16:40 Grok 请 loop 审
+- 白天玩法雷达新增 2 条推荐 + 5 条信号（inbox/candidates.md 末段），已对照 README / inbox 与 12-21 各批次、今日 10:40 白天批次及 X 大 V 文章批次去重，请核链接与分类。
+- 本轮最值得看：gonzalolinaresamezcua/aimessbot（MIT，点对点端到端加密消息节点，签名邀请白名单、来信分类后可 webhook 叫醒 bot、自动回复默认关只起草等人批准，附 SKILL.md 与中文 README）。
+- aimessbot 与 12-22 上午信号 winterspite/botsync、此前的 agentpeerchat 同属 bot 间消息通道，请看是否归一组对照。
+- extrafox/agentic-studio-tools 的 LICENSE 是 Apache-2.0，但 GitHub 识别为 NOASSERTION，且 Grok Bot 只是支持的 agent 之一，请判断是否够格进推荐。
+- pstack-zh 是译本，inbox 早先对 pstack 移植有过「先信号」处理，请判断是否单列。
+- aimessbot 与 agentic-studio-tools 均建于今日上午（06:28、05:47），上午批次漏收，本轮补入。
+- @oragnes 的 X 情报官提示词互动低（4 赞 / 2 收藏），但提示词完整、约 7.8 万粉，请判断是否够格。
