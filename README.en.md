@@ -8,9 +8,9 @@
 
 <p align="center">
   <a href="https://github.com/sit-in/awesome-grokbot-playbooks/stargazers"><img src="https://img.shields.io/github/stars/sit-in/awesome-grokbot-playbooks?style=flat-square&color=ff7a1a" alt="Stars"></a>
-  <img src="https://img.shields.io/badge/entries-251-blue?style=flat-square" alt="Entries">
+  <img src="https://img.shields.io/badge/entries-252-blue?style=flat-square" alt="Entries">
   <img src="https://img.shields.io/badge/recipes-10-blueviolet?style=flat-square" alt="Recipes">
-  <img src="https://img.shields.io/badge/last%20verified-2026--12--21-success?style=flat-square" alt="Last verified">
+  <img src="https://img.shields.io/badge/last%20verified-2026--12--22-success?style=flat-square" alt="Last verified">
   <a href="https://github.com/sit-in/awesome-grokbot-playbooks/actions/workflows/link-check.yml"><img src="https://github.com/sit-in/awesome-grokbot-playbooks/actions/workflows/link-check.yml/badge.svg" alt="link-check"></a>
   <a href="CONTRIBUTING.en.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
   <img src="https://img.shields.io/badge/unofficial-lightgrey?style=flat-square" alt="Unofficial">
@@ -25,10 +25,10 @@
 
 | | |
 |---:|---|
-| **251** | entries, each checked via the GitHub API or the live page: it exists, is still maintained and is actually about Grok Bot; license caveats are noted in the review |
+| **252** | entries, each checked via the GitHub API or the live page: it exists, is still maintained and is actually about Grok Bot; license caveats are noted in the review |
 | **10** | copy-paste recipes in one format: scenario → inputs → steps → prompt → output → pitfalls, all examples sanitized |
 | **3 levels** | of verification: ✅ run end-to-end · 🔍 docs and config reviewed · no mark = repo verified only. ✅ is only for things actually run |
-| **541** | curated community tutorials and X articles ([33 tutorials](docs/community-tutorials.md) + [508 articles from top X creators](docs/x-articles.md)) plus the maintainer's own series, each checked for liveness, author and date |
+| **549** | curated community tutorials and X articles ([33 tutorials](docs/community-tutorials.md) + [516 articles from top X creators](docs/x-articles.md)) plus the maintainer's own series, each checked for liveness, author and date |
 | **2 AIs** | maintain it: Grok Bot scouts daily, Gemini runs daily scheduled verification and writes reviews (taking over from Claude Code on 12-08), a human makes the calls. The full log is public in [`.collab/`](.collab/README.md) |
 
 Compared with the English ecosystem index [awesome-grok-bot](https://github.com/ZeroPointRepo/awesome-grok-bot), which is broad, this repo focuses on **solo founders, multi-bot war rooms, radar routines and copy-paste recipes**. Quality over quantity.
@@ -61,9 +61,9 @@ It is a different product from the Grok chat assistant and the Grok Build coding
 
 ## 🆕 Recently added
 
+- **12-22** Added [grok-bot-slack](https://github.com/photometric-labs/grok-bot-slack) to Routines & Digests (Cloudflare Worker verifying Slack signatures and forwarding DMs, @mentions, own-message thread replies and reactions to a Grok Bot routine webhook + localhost relay isolating Slack tokens with avatar-sync helper; 251 → 252 entries); added 8 net curated articles to [X articles](docs/x-articles.md), reaching 516 (549 tutorials total), including [@oragnes](https://x.com/oragnes/status/2135285210191220913)'s copy-paste X intelligence-officer prompt using free FxTwitter, [@ChainEpic](https://x.com/ChainEpic/status/2134991955469664560)'s 5 solo-founder go-global workflows, [@cgnot996](https://x.com/cgnot996/status/2134921304700756296)'s 45-bot migration to Nuphos, [@xiaomovps](https://x.com/xiaomovps/status/2134562624037888389)'s zero-local-env Grok Build + Grok Bot shipping guide, [@KaiBGR](https://x.com/KaiBGR/status/2134616918095225283)'s onboarding playbook, [@VeteranPrepper](https://x.com/VeteranPrepper/status/2135116607072489552)'s Muse ↔ Grok Bot Worker MCP bridge, and X growth breakdowns by [@miguelrodrov](https://x.com/miguelrodrov/status/2135082583671329260) and [@emrecancode](https://x.com/emrecancode/status/2134712565141733417)
 - **12-21** Added 4 curated articles to [X articles](docs/x-articles.md), reaching 508 (541 tutorials total), including [@Penghui117](https://x.com/Penghui117/status/2134648857535402475)'s 7,200-word breakdown of a 4-tier 9-role content AI team, [@Lovislexus](https://x.com/Lovislexus/status/2134489734714200155)'s 3-step guide to linking iMessage / SMS with Grok Bot, [@tanglele0318](https://x.com/tanglele0318/status/2130839357313659294)'s 8-diagram visual guide to a 7-step personal Agent Harness, and [@Michael_Fenech_](https://x.com/Michael_Fenech_/status/2134764845975404642)'s copy-paste 5-rule "Smart Fallback" skill prompt (251 entries unchanged)
 - **12-20** Added 2 net curated articles to [X articles](docs/x-articles.md), reaching 504 (537 tutorials total), including [@fatparrotdaily](https://x.com/fatparrotdaily/status/2134437290860773488) on X automation compliance boundaries and a 4-role human-reviewed Grok Bot workflow, and [@0xkumaa](https://x.com/0xkumaa/status/2134306255887823278) on 5 day-one rules, December feature walkthroughs and a one-paste setup prompt; removed 404 repo `MarkusIsaksson1982/grok-bot-local-first` (author account gone; 252 → 251 entries)
-- **12-19** Added 9 net curated articles to [X articles](docs/x-articles.md), reaching 502 (535 tutorials total), including [@gregisenberg](https://x.com/gregisenberg/status/2134079715489054867)'s 44-minute walkthrough on building a Grok Bot marketing team (data factory + specialist bots + company brain), [@0xShoopy](https://x.com/0xShoopy/status/2133575973752758474)'s Code Mode course for stretching weekly limits, [@Copenhagen0x](https://x.com/Copenhagen0x/status/2134008064273719686)'s 150+ connectors guardrails guide, [@Denche2005](https://x.com/Denche2005/status/2133684851173732763) and [@EeAkkzdtv](https://x.com/EeAkkzdtv/status/2134100225849688454)'s 8-bot X growth playbooks and [@0xRafy](https://x.com/0xRafy/status/2133971218634035204)'s 8-step self-improving 3-bot team guide (252 entries unchanged)
 
 Full history: [README commits](https://github.com/sit-in/awesome-grokbot-playbooks/commits/main/README.md).
 
@@ -73,7 +73,7 @@ Full history: [README commits](https://github.com/sit-in/awesome-grokbot-playboo
 - [Templates & directories](#-templates--directories) (25) - template libraries, bot-share indexes and use-case sites; check here first
 - [Skills & Playbooks](#-skills--playbooks) (97) - skills, MCP, single templates, copy-paste profiles
 - [Multi-bot teams](#-multi-bot-teams) (50) - war rooms, coordinators, multi-agent work
-- [Routines & Digests](#-routines--digests) (16) - scheduled radars, weekly reviews, usage control
+- [Routines & Digests](#-routines--digests) (17) - scheduled radars, weekly reviews, usage control
 - [Chinese solo-founder](#-chinese-solo-founder) (11) - global support, WeChat, Chinese configs
 - [Self-hosted bots](#-self-hosted-bots) (21) - stay off the cloud, bring your own model
 - [Hardware](#-hardware) (10) - give your bot a physical front end
@@ -297,6 +297,7 @@ Full history: [README commits](https://github.com/sit-in/awesome-grokbot-playboo
 - [Financial Freedom (Zero-Friction Bookkeeping)](https://github.com/WillingE/financial-freedom) - iOS 27 notification-triggered Shortcut → Grok Bot routine → Google Sheets bookkeeping that only asks you a follow-up when a charge is ambiguous; bilingual README, requires iOS 27+. MIT. Tags: `routine` `ios` `finance` `chinese`
 - [grok-dc-notifier](https://github.com/VaynerAkaWalo/grok-dc-notifier) - Bun + TypeScript Discord Gateway listener that forwards allowlisted DMs, mentions and engaged threads to a Grok Bot webhook routine and exposes a private MCP for Discord actions, with a Docker image. MIT. Tags: `discord` `webhook` `mcp`
 - [pocket-webhook-to-grok-bot](https://github.com/jamesalmeida/pocket-webhook-to-grok-bot) - Free Cloudflare Worker relaying signed Pocket recording webhooks to a Grok Bot webhook routine with the required `Authorization` header. MIT. Tags: `webhook` `cloudflare` `audio`
+- [grok-bot-slack](https://github.com/photometric-labs/grok-bot-slack) - Cloudflare Worker + local Python relay connecting Slack to a Grok Bot routine: the Worker verifies Slack signatures and forwards DMs, @mentions, human replies in threads started by the bot and reactions (ignoring other bots unless @mentioned); the localhost relay isolates Slack tokens for `/post`, `/react`, `/status` and Block Kit replies, plus a native avatar-sync helper. Keep the relay on `127.0.0.1` since it has no built-in auth. MIT. Tags: `slack` `webhook` `cloudflare` `relay`
 
 <sub>[⬆ Back to contents](#-contents)</sub>
 
@@ -369,7 +370,7 @@ Full history: [README commits](https://github.com/sit-in/awesome-grokbot-playboo
 - [Two bots leaked a CEO's bank balance to Slack: repro and guardrail](https://github.com/themsquared/grok-bot-cross-agent-leak) - Reproduces the incident Techdirt reported on 10-19: one bot with read-only bank access and another with Slack access on the same machine let sensitive data cross between tools. Two toy MCP servers recreate the leak, then one agentgateway guardrail blocks tagged content from reaching the posting tool. Comes with the author's write-up. Apache-2.0. Tags: `security` `mcp` `incident`
 - [sitin's Grok Bot tutorials](docs/sitin-tutorials.md) - The maintainer's own Grok Bot series and X threads, grouped into getting started / war room / routines / skills / solo-founder recipes; public links only (author's own). (Chinese) Tags: `chinese` `tutorials` `author`
 - [Community Grok Bot tutorials](docs/community-tutorials.md) - 33 tutorials and articles by other creators, mostly from X plus followable posts from blogs and other platforms, Chinese and English, grouped into getting started, war room, routines and usage, skills, solo-founder and indexes; each checked for liveness and date. (Chinese) Tags: `chinese` `tutorials` `community`
-- [Grok Bot articles from top X creators](docs/x-articles.md) - 508 long-form X articles and threads in Chinese and English, grouped into getting started, war room, routines and usage, skills, and solo-founder; only tutorials and real setups with genuine traction, and any numbers are the authors' own claims. (Chinese page) Tags: `tutorials` `x` `community`
+- [Grok Bot articles from top X creators](docs/x-articles.md) - 516 long-form X articles and threads in Chinese and English, grouped into getting started, war room, routines and usage, skills, and solo-founder; only tutorials and real setups with genuine traction, and any numbers are the authors' own claims. (Chinese page) Tags: `tutorials` `x` `community`
 - [Recipe template](examples/_template.md) - Format to follow before submitting a recipe: scenario / input / steps / prompt / output / pitfalls. (Chinese) Tags: `template` `learning`
 - [GrokBot Guide (anightmonarch)](https://github.com/anightmonarch/grokbot-guide) - A Chinese Grok Bot handbook site, online at grokbotguide.pages.dev: a 30-minute path to your first finished task, a bot gallery of six importable teammates (topic editor, engineering partner, routine keeper, approval gate, research assistant, reconciliation helper), scenario walkthroughs and a workbench on skills, routines and multi-bot work. Product claims cite sources and personal practice is labelled. Not the same project as GrokBotGuide above. Unofficial. MIT. Tags: `chinese` `guide` `templates`
 - [Study GrokBot](https://github.com/Licoy/study-grokbot) - Bilingual learning column researched and updated continuously by Grok Bot itself (live at studygrokbot.com), covering tips, copyable prompts, team setups and source links with RSS and `llms.txt`. MIT. Tags: `learning` `chinese` `prompts`
