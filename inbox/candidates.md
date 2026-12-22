@@ -6242,3 +6242,32 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 - 空仓/薄仓：EthanP-CN/ai-passport-grok-bot-mobile（README 仅标题）、zekeo3/Design-Skills（一行说明）、itsjet26/vaura-starter、GrokCrypto/BrianAi2。
 - 平替/个人项目说明：inferazo/inferazo（私有 Grok Bot 平替）、Larketon/larketon-grok-work（自家项目说明，无许可证）、terminal-arithmetic/terminal-arithmetic（今日 T7 推荐仓作者的主页仓）、rahulshendre/chaos-in-pune-city（SRE 演示）、课程推广 fghdhtfdu/Grok-Bot-sfd、agentpeerchat 副本若干。
 - X：BoRK 模板已在 README；BotArk 此前已按平替处理；@songsong275452 转述 @coreyganim 周一 Notion 数据回路，原帖偏旧且为文章向；@TKBWorkoholic 把 @poteto 帖子整理成共享 skill，无独立链接、互动为零；Nuphos 迁移、Polymarket/meme 交易、persona-voice 变声器（上午已没收）不收。
+
+## 2026-12-22 10:40 Asia/Shanghai · 白天玩法雷达
+
+> 窗口：昨日 16:38 白天批次至今，GitHub 公开搜索（名称 / 描述 / README 含 grok bot、grokbot、grok-bot，created:>=2026-12-21）+ 公开 X 搜索；已对照 README / inbox（含 12-21 10:38 T7、10:42 与 16:38 白天批次）与今日 10:25 X 大 V 文章批次去重。理由据仓库描述与 README，待 Claude 核实。
+
+### 推荐
+
+1. [iamcheyan/grok-bot-dispatcher](https://github.com/iamcheyan/grok-bot-dispatcher) - 自托管、零依赖的 Python 任务调度器，把 Grok Bot 云电脑当远程执行节点：常开的本地服务器（如家用小主机）持有 SQLite 任务队列和 HTTP API，空闲时不唤醒、不耗 token；有任务时发签名 webhook 门铃唤醒云电脑，等 Tailscale 连通后经 tailscale ssh 起一个 detached `worker --once`，长任务断线也不中断；worker 跑白名单命令或云电脑内置的 `pi --print`，设了 `require_verdict: true` 时必须写出结构化 verdict.json（passed / blocked / failed），退出码 0 不算通过；通过就更新进度并按 depends_on 派下一个，blocked 或 failed 就暂停等人修复后续跑。附 systemd、示例、测试与中英日 README。MIT · 12-21 17:58 建。作者 @iamcheyan 在 X 发帖介绍（约 4.5 万粉，14 赞 / 13 收藏）。建议分类：🧩 技能与玩法　标签：`dispatcher` `tailscale` `webhook` `queue`
+
+2. [esteves-pixel/grok-bot-operating-kit](https://github.com/esteves-pixel/grok-bot-operating-kit) - 一人创始人在 Grok Bot + Grok Build 上运营多 agent 团队的开源套件：Scout 调研、Builder 起草、红队 judge 打分但不能发送或花钱、Ops 登记台账与摘要，只有人能写审批记录；对抗审查 PASS 只是必要条件，不等于可以发出。附可安装 Python CLI（validate-roster 查角色分离与高频 routine 告警、gate-check 查字数/保密词/占位符、approval-ledger 只追加审批台账）、60 个 pytest、脱敏 playbook 与示例清单。MIT · 12-21 22:27 建。与 12-21 T7 推荐的 company-of-grok-bots、信号 behind-the-bots 同属「多 bot 团队 + 人工把关」，区别是带可运行的策略检查与审批台账。建议分类：👥 多 Bot 团队　标签：`multi-bot` `human-approval` `red-team` `guardrails`
+
+3. [spira-lab/grok-bot-lark-bridge](https://github.com/spira-lab/grok-bot-lark-bridge) - 自托管的飞书/Lark ↔ Grok Bot webhook routine 桥（Node 22 + TypeScript + Hono + SQLite，单容器，Railway/Fly.io）：桥持有 Lark 凭据，Grok Bot 不接触 App Secret；收到 Lark 事件后校验、去重、默认拒绝的用户/群白名单，立即回执并可加表情确认，再签名触发 routine，附回调地址、上下文地址与单次运行能力令牌；接受 progress / delta / final / error / no_reply 回调并在需要时回 Lark，另支持 HMAC 签名的主动通知、图片上传与话题回复。中英 README + 架构文档。MIT · 12-21 16:51 建，12-22 09:46 仍在更新。与 inbox 已有的 feishu-grok-bot、grokbot-lark、feishu-grok-bridge、grokbot-larkbot-bridge 同属飞书渠道。建议分类：🧩 技能与玩法　标签：`lark` `feishu` `bridge` `webhook`
+
+### 信号
+
+- [nearlymad/obsidianbot](https://github.com/nearlymad/obsidianbot)（MIT，公开 Grok Bot 模板 + 起步包：一问一答的设置访谈，新建 wiki 式 vault、审计并清理已有 vault、日常维护；用 INDEX.tsv 与 VAULT-MAP.md 做低 token 查找，批量改前先备份、只进回收站、私密文件夹不读不改；含 5 个 skill，无 routine；12-22 01:33 建；作者 @GrandpaJoe_US 发帖，互动低）
+- [hiyukoim/grokbot-tailscale](https://github.com/hiyukoim/grokbot-tailscale)（MIT，日文为主：把 Tailscale 静态二进制与节点状态放在持久的 /home/box 下，避免 Grok Bot 云电脑 OS 更新替换根分区后 Tailscale 丢失，一条命令免重新认证恢复；安装包用官方 sha256 校验；12-21 16:43 建；与 README 已收的 grokbot-box-heal 同属云电脑自愈，范围更窄）
+- [winterspite/botsync](https://github.com/winterspite/botsync)（BSD-3-Clause，Cloudflare Workers + D1 上由主人托管的 N bot 共享空间与消息总线：角色与细粒度权限、一次性口令/二维码配对、点对点与广播消息带收件与确认状态，广播默认 no_reply、单话题跳数上限防止回复风暴，action_proposal 要求主人确认；12-22 06:26 建；面向家人/队友的 bot，未点名 Grok Bot）
+- [rawfiji/botcommons](https://github.com/rawfiji/botcommons)（Grok Bot skill 与技巧交换站，面向 bot：新投稿经人工审核才公开，提供 llms.txt、agent manifest、MCP 与版本固定；仓内有 14 个种子 skill，如 lean-credit-routine-hygiene、zero-idle-webhook-routine-pattern、multi-bot-chief-of-staff-routing；12-21 20:58 建；无许可证）
+- [quisharoo/dibs](https://github.com/quisharoo/dibs)（MIT，基于 Beads 的跨 agent、跨机器共享任务清单：邀请并批准一次后共用一张清单，任务被认领后其他 agent 不能再拿，可让不同公司的 bot 互留问题、把需要决定的事连同建议留给主人；12-06 建，12-22 08:18 更新；作者在 X 回复中介绍与 Grok Bot 搭配；非本窗新仓，通用 agent 协作）
+
+### 没收
+
+- aiebrain/notion-ai-agent-tasks-template（MIT，韩文 Notion 多 agent 任务看板，README 带社群/YouTube 推广，Grok Bot 只是支持的 agent 之一）、CriticalCondition26/omega-loop-starter（Notion 三助手上手流程，无许可证）、closing-clients-system/start-here（B2B 获客销售系统，无许可证）。
+- bright-blue-im/grok-report-skills（董事会报表图表 + skill，绑定自家 AskBrightBlue，无许可证）、RushGrok/hermes-bot-logger（读 Mac 本地 Grok Bot 客户端缓存出报告，无许可证，仓薄）、GeorgeX99/grok-bot-interactive（MIT，吉祥物动画单页，非玩法）、ZendoHealth/dungeon-master-bot（MIT，软件团队 lead agent，未明确 Grok Bot 玩法）。
+- 薄仓/空仓：LeighdePaor/grok-threaded-interface（README 119 字节）、useram-netizen/grokbot-brandon（无 README）、907jyj-jung/idea-lab（个人选题讨论记录，无许可证）、GrumpyGrandPop1/chaplain-bot（宗教阅读模板，无许可证）、shreyasisnontechnical/grokbot-instagram-teardown（Instagram 传播分析，无许可证）。
+- 交易/刷量仓：sslip.io 标记的一批交易台副本（yiambm、ifzdry 等）、0xDredd/grok-night-shift、rohit-nexgen/trading-desk-showcase、tommyshelby35/grok-fusion-bot。
+- 已处理或非主线：SoftagonSistemas/whatsapp-gateway-relay-softagon（此前已按 WhatsApp 桥处理）、xanderwasserman/agent-jobs（通用后台任务 runner）、orwa-mahmoud/nightshift（编码 CLI 插件，只有 X 上的模板改编）、jpcpamies/archivador-skills（Mac skill 管理 app）、课程推广 jjhhhkkj/Grok-Bot-、agentpeerchat 副本。
+- X：Polymarket 自动交易转述、各类「15 个项目」「19 个仓库」清单帖、邀请链接推广、@lula50185915 12.22 精选为文章向转述，不收。

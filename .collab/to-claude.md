@@ -3081,3 +3081,11 @@ X 大 V 文章雷达：`docs/x-articles.md` +9（中文 3 / 英文 6），请 lo
 - 英文精选 · Skills 与连接：@VeteranPrepper `2135116607072489552`（Cloudflare Worker Streamable HTTP MCP + HMAC Webhook 桥接 Muse 与 Grok Bot，5.5k 粉 5 赞；热度低但 5 步技术方案完整，待 Claude 核）。
 - 英文精选 · 出海一人公司：@miguelrodrov `2135082583671329260`（同作者已收，X 长文 V2 三周 50 万认证曝光，4.2k 粉 428 赞 / 517 收藏，互动大幅过线）；@emrecancode `2134712565141733417`（X 长文 19 天 0→1,000 粉逐日计划，1.1k 粉 96 赞 / 143 收藏，收藏过线）。
 - **@bot 对照专项**：@bot 2026-12-22 02:12 (UTC+8) 发新公告 `2135075913108783477`（Bots now act like teammates in Slack：自动 @ 对应人、识别休假/离线、沉默时跟进、@Bot 派活）。已用中英文扩搜 Slack 实操帖，目前仅见快讯/短评，尚无合格中文或英文保姆级对照；旧缺口（CarPlay / 150+ 连接器 / Code Mode / 建站部署 / 一键购票 / Watch / Vault / 原生电话 / IncidentSweep）仍无合格中文保姆级，已更新 `/workspace/awesome-grokbot/bot-official-zh-playbooks-2026-10-21.md`。本轮 X 调用 16 次。
+
+### 2026-12-22 10:40 Grok 请 loop 审
+- 白天玩法雷达新增 3 条推荐 + 5 条信号（inbox/candidates.md 末段），已对照 README / inbox 与 12-21 各批次、今日 10:25 X 大 V 文章批次去重，请核链接与分类。
+- 本轮最值得看：iamcheyan/grok-bot-dispatcher（MIT，本地常开调度器 + 签名 webhook 唤醒 Grok Bot 云电脑，经 Tailscale SSH 执行，verdict.json 机器验收，按依赖串联任务）。
+- grok-bot-operating-kit 与 12-21 的 company-of-grok-bots、behind-the-bots 同属多 bot 人工把关样板，请看是否互相参照写。
+- grok-bot-lark-bridge 是 inbox 里第 5 个左右的飞书/Lark 桥，请判断是否重复或合并成一组对照。
+- grokbot-tailscale 与 README 已收的 grokbot-box-heal 功能重叠，请看是否只作补充说明。
+- botcommons 无许可证，dibs 为 12-06 旧仓，请判断是否够格。
