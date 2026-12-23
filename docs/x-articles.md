@@ -70,6 +70,9 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [WaytoBot 第五场 Space 回顾：一口气实测五大 Personal Agent，重度用户在焦虑什么](https://x.com/0xlangeai/status/2133420741094002997) — @0xlangeai · 2026-12-17 · X 长文，2 小时 19 分钟讨论的结构化回顾，把 Grok Bot 与 Muse、字节小豆、Claude Duet、OpenAI Dots 放在一起交叉实测，拆解重度用户的共性痛点与可复用材料；约 1.7 万粉、21 赞 / 10 收藏 · 中文
 - [Grok Bot 不用急着装插件，先用好自带的 6 个核心能力](https://x.com/Penghui117/status/2133781803936924159) — @Penghui117 · 2026-12-18 · 整理技能库、定时任务、事件触发、连接器、多 Bot 分工和云端电脑六大自带能力的上手口令，文末附一条可复制的通用模板，让主 Bot 按你的职业挑 2 个先搭起来；约 9.8 千粉 · 中文
 - [精读 Greg Isenberg 深度长文：搭建个人 Agent Harness 的 7 步实战图解](https://x.com/tanglele0318/status/2130839357313659294) — @tanglele0318 · 2026-12-10 · X 长文（附 8 张结构化图解）：把 Grok Bot 等个人 Agent 的外围工作流拆解为 Brief、记忆、Skill、Evals、品味与能动性、多 Agent 并行、工具接入与定时运行 7 步落地路径；175 赞 / 312 收藏 · 中文
+- [常驻型 AI 智能体如何运转：斯坦福 CS146S 完整讲稿实录](https://x.com/dotey/status/2135489243652686265) — @dotey · 2026-12-22 · X 长文：整理现 SpaceX Grok Bot 核心成员 Lee Robinson 在斯坦福 CS146S 的 45 分钟讲座全稿，系统拆解能连续工作数周乃至数月的常驻型智能体运转架构；约 27.8 万粉，293 赞 / 549 收藏 · 中文
+- [别搞混 Projects 和 Bot：用「外环调度员 + 长期队友」理解 Grok Bot 正确用法](https://x.com/XPulsel/status/2135279650255339755) — @XPulsel · 2026-12-22 · 长帖附视频：借官方团队比喻理清 Bot 与 Projects 分工——Bot 通过连接器充当外环，主动收上下文、记会议、拆待办再拉起 Project 执行并录屏验收，适合新手建立工作流心智；约 5,700 粉，141 赞 / 87 收藏 · 中文
+- [小白 Personal Agent 挑选指南：Muse、Grok Bot、Hermes 怎么选](https://x.com/xiaomovps/status/2135191785005785493) — @xiaomovps · 2026-12-22 · X 长文：横评 Grok Bot、Muse、Hermes 及小豆/扣子/QwenPaw 等国内方案，按账号支付门槛与使用场景帮新手直接选型避坑；约 2.06 万粉，41 赞 / 26 收藏 · 中文
 
 ## 中文 · 多 Agent 作战室
 
@@ -203,6 +206,7 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [Grok Bot 接入 iMessage / 短信功能三步开通教程](https://x.com/Lovislexus/status/2134489734714200155) — @Lovislexus · 2026-12-20 · 三步走通电脑端 Settings → Bot → Messaging → Link Phone 绑定手机号或 Apple ID，分配专属号码存进通讯录后可在 iMessage 里直接派活或拉进群聊（分批灰度，仅作 Bot 消息入口、非通用收验证码号码）；约 1.4 万粉，1,024 赞 / 1,117 收藏 · 中文
 - [Grok Bot 开源平替：全 Bot 迁进 Nuphos 保姆级教程](https://x.com/cgnot996/status/2134921304700756296) — @cgnot996 · 2026-12-21 · X 长文：分享花两天把 45 个 Grok Bot 迁移到开源平替 Nuphos 的实操步骤与踩坑记录，可接入现有 Codex、Claude Code、AGY 订阅以缓解额度与模型限制；约 1.95 万粉，148 赞 / 124 收藏 · 中文
 - [Grok Build 零基础教程：不装本地环境，云端开发再交 Grok Bot 开源上线](https://x.com/xiaomovps/status/2134562624037888389) — @xiaomovps · 2026-12-20 · X 长文：四步跑通零本地环境开发——开云端 macOS（M4 Pro）测试机、一条提示词写代码并验算、多机型远程测排版，最后交给同账号 Grok Bot 补功能并建 GitHub 仓开 Pages 上线，附完整提示词与避坑清单；约 2.06 万粉，54 赞 / 73 收藏 · 中文
+- [把 Claude Code 接进 Grok Bot 云电脑并切换默认 Opus 5.6 的可复制提示词](https://x.com/KinGao476942/status/2135175098571366619) — @KinGao476942 · 2026-12-22 · 实操帖：给出一段可直接发给 Bot 的配置提示词，在云电脑里通过 CLI 接入并升级 Claude Code、走美区代理默认切 Opus 5.6，手机端也能稳定调用，附静态 IP 避坑链接；约 1.94 万粉，20 赞 / 31 收藏 · 中文
 
 ## 中文 · 出海一人公司与内容
 
@@ -372,6 +376,8 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [How I Made My Entire Grok Bot Team More Reliable and Trustworthy (Full Breakdown)](https://x.com/Michael_Fenech_/status/2130991587425677377) — @Michael_Fenech_ · 2026-12-10 · X 长文：让每个 Bot 交活时附上能一键核对的证据（草稿链接、客户线程、卡住的条目和原因、「未发送」说明），先写清「打开什么、看到什么才算完成」，从一个岗位开始推广，文末给出交给 Chief of Staff 的整套提示词。约 6.3 万粉、42 收藏 · 英文
 - [My CEO Grok Bot runs a team of 35 Grok Bots. Here's how it actually works.](https://x.com/MaziMarKov/status/2133505736944619594) — @MaziMarKov · 2026-12-17 · X 长文，实盘拆解「1 个 CEO Bot + 34 个项目专岗 Bot + 1 个私教 Bot」的日常运转：每 Bot 单一职责、对外动作必须人工批准两条铁律，以及晨报机制、真实翻车点与纠错做法；约 5.1k 粉 · 英文
 - [Self-Improving GrokBot Team: Build AI Agents That Get Better Every Week in 8 Steps](https://x.com/0xRafy/status/2133971218634035204) — @0xRafy · 2026-12-19 · X 长文：拆解 3 Bot 自进化团队（执行、审查、从你的纠偏里学习），给出 8 步搭建指南，避免每周一重复改同样的错；约 90 赞 / 139 收藏 · 英文
+- [Grok Bot at Scale: 40 Agents Doing Your Weekly Work for Half the Bill (Full Setup)](https://x.com/gippp69/status/2135334278263177710) — @gippp69 · 2026-12-22 · X 长文：完整拆解「5 个常驻 Team Bot + 40 个按需并发 Worker」的扩编架构，怎么在不烧穿周额度的前提下把每周工作成本压到一半以内；约 1.36 万粉，137 赞 / 119 收藏 · 英文
+- [Grok Bot Agents: How to Make Your Life 10 Times Easier (Full Guide)](https://x.com/Kiiiiira777/status/2130704656703561750) — @Kiiiiira777 · 2026-12-09 · X 长文：多 Bot 分工全指南——用 1 个主控 Bot 管专岗 Bot、定向交接每次只唤醒 1 个、用事件触发替代定时轮询，并以 1 个实时 Page 当作战室看板；约 3,667 粉，215 赞 / 568 收藏 · 英文
 
 ### Routine 雷达与额度
 
@@ -414,6 +420,7 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [How to Never Hit Your Grok Bot Limit Again (You're Wasting 80% of It)](https://x.com/0xMortyx/status/2132840554379559324) — @0xMortyx · 2026-12-15 · X 长文：结合官方文档与团队说明拆解 6 类周额度泄漏（空轮询、群聊互读、无终止条件任务等），给出事件触发迁移、单入口路由、5 分钟周审与 7 天省额计划及 6 段可复制提示词；约 5.3k 粉、48 赞 / 52 收藏 · 英文
 - [Grok Bot Usage: How to Make Every Limit Last Longer With Code Mode (Full Course)](https://x.com/0xShoopy/status/2133575973752758474) — @0xShoopy · 2026-12-17 · X 长文：详解怎么把模糊的定时任务改写成步骤清晰的脚本化例程，吃满 Code Mode 的 2 倍提速与省 30% token，附每小时调用与网页监控上限图解和防重复试错规则；约 72 赞 / 54 收藏 · 英文
 - [5 habits that make Grok Bot usage last way longer](https://x.com/TonyChanBuilds/status/2133949196956745803) — @TonyChanBuilds · 2026-12-18 · 5 条实操省额度习惯：定时改事件触发、定期查高耗能 Bot/Routine、减少 Bot 间无用回报、夜间停跑无意义巡检、小改动留在单对话里不另起后台任务，每条附对应口令；约 5.9 千粉 · 英文
+- [How to Use Grok Bot Without Burning Your Weekly Limit (Full Course)](https://x.com/0xg4tsby/status/2133653633270980659) — @0xg4tsby · 2026-12-17 · X 长文全教程：拆解老式定时轮询为什么会吃掉 80% 周额度，怎么切到事件触发与 Code Mode 提速 2 倍省 30% token，并覆盖电话、建站与 5-Bot 团队配置；约 4,279 粉，301 赞 / 1,086 收藏 · 英文
 
 ### Skills 与连接
 
