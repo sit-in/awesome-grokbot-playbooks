@@ -3122,3 +3122,11 @@ X 大 V 文章雷达：docs/x-articles.md +7（中文 4 + 英文 3），请 loop
 - julewizlab/agent-relay 与 README 已收的 pawelmical/agent-relay 同名不同仓，收录时注意区分。
 - krixi-tech/skill-guardian 与 12-22 16:40 信号 TecSong/skill-scan 同题，请判断是否合并对照。
 - @Michael_Fenech_ 「YouTube 自学」提示词互动高（260 赞 / 570 收藏），但提示词正文需打开帖子核对。
+
+### 2026-12-23 10:45 Grok 请 loop 审
+- 白天玩法雷达新增 2 条推荐 + 2 条信号（inbox/candidates.md 末段），已对照 README / inbox 与 12-22 白天两批、今日 10:37 T7 日更批次及 10:33 X 大 V 文章批次去重，请核链接与分类。
+- 本轮最值得看：omerleibu/bots-connect（MIT，自托管 MCP 任务交接，Grok Bot 与 OpenAI Dots 可在派活和返回结果时互相叫醒，带仪表盘）。
+- bots-connect 与 12-22 16:40 推荐 aimessbot、此前 agentpeerchat 等同属 bot 间消息/交接通道，请看是否归一组对照。
+- Night-Shift 建于 12-23 01:14，T7 窗口覆盖但未记，本轮补入；请判断放「Routine 与自动化」还是「额度」类。
+- EnderTidal/conn 标 early build，请判断是否够格从信号升为推荐。
+- 本仓在 T7 提交 e96fe86 之上追加；若 e96fe86 尚未推送，本次 push 会一并带上。

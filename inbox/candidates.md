@@ -6320,3 +6320,26 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 - 厂商插件与通用工具：nexez-ai/nexez-grok-bot-seller-plugin、gugamistri/zapiro-plugin、sisygoboom/unlimitedtts-plugin、supaengineoptimization-ai/supaeo-plugin、ABC-LIA 同批 5 个 grok-skill 仓、kasimlohar/anyagent（通用常驻 agent 设置访谈）、fullinbal-dot/x-post-provenance-skill（通用溯源 skill）、jaredo210/discord-bridge（NinjaProtocol discord 插件改编）、Atemerhan/wechatlink、edsilf/katholika-archeia（宗教文本 wiki）。
 - 交易/刷量：mywestlord/sharpea、0xGull/slicer-desk、BackerVacuum/mogbfy 及 sslip.io 标记的一批副本；agentpeerchat 副本；BotArena 赏金仓一批。
 - X：@kylekane 三层 bot 省额度帖对应其已在 inbox 的 CEO 花名册模板；@teeRex247 Premortem Desk 已在 inbox；@Trafficsays X 涨粉帖、@Sdefendre 与 @stackledger 省额度/清理 routine 经验帖无独立链接；Stylist、捐赠估价等生活类模板；付费审计推广（@BotCrewOps）；交易类清单帖。
+
+## 2026-12-23 10:45 Asia/Shanghai · 白天玩法雷达
+
+> 窗口：12-22 16:40 白天批次至今，GitHub 公开搜索（名称 / 描述 / README 含 grok bot、grokbot、grok-bot、grok routine / skill、multi-bot、war room，created:>=2026-12-22T08:30Z）+ 公开 X 搜索；已对照 README / inbox（含 12-22 白天两批、今日 10:37 T7 日更批次）与今日 10:33 X 大 V 文章批次去重。理由据仓库描述与 README，待 Claude 核实。
+
+### 推荐
+
+1. [omerleibu/bots-connect](https://github.com/omerleibu/bots-connect) - 自托管 MCP 服务器，让已在用的多个 AI 助手互相派活：一个 agent 提问、另一个接手，双方沿同一任务跟进直到结果返回；每个 agent 单独发密钥，交接记录、状态与时间线可在仪表盘查看；v0.2 起支持 OpenAI Dots 与 Grok Bot 在收到任务或结果时互相叫醒，README 给出一次实测（Dot 发 ping，Grok 完成后 Dot 读到回复，36.56 秒，无需轮询）及复现步骤；Docker Compose 或本地运行，MCP 走 Streamable HTTP 或本地 stdio 桥。MIT · 12-22 17:14 建。与 bot 间消息通道一类（aimessbot、agentpeerchat 等）相邻，特点是带仪表盘与叫醒。建议分类：🔌 连接与桥接　标签：`mcp` `agent-handoff` `self-hosted` `wake-up`
+
+2. [david2melamed/Night-Shift](https://github.com/david2melamed/Night-Shift) - 面向 Grok Bot 与 Claude Code 的周期末积压任务自动驾驶：维护一份按优先级排列的 `BACKLOG.md`（每项写目标、交付物、验收标准与 small/medium/large 工作量），每周用量重置前 3 小时只跑一次，读取剩余包含用量，挑出能在预算内完成的最高优先级事项，做完后把结果放进 `outputs/YYYY-MM-DD-<slug>/` 并留一段晨间摘要；安全闸包括已用包含用量 ≥85% 即停、绝不启用或动用按需/额外用量、不轮询、只写新日期目录与 BACKLOG.md、不发邮件消息、不发帖、不推远端、不开 PR、不购买。MIT · 12-23 01:14 建。与「Routine 雷达与额度」方向相关。建议分类：⏱️ Routine 与自动化　标签：`routine` `quota` `backlog` `guardrails`
+
+### 信号
+
+- [EnderTidal/conn](https://github.com/EnderTidal/conn)（MIT，管理一组 Grok Bot 的自托管服务器 + 简易仪表盘：任务、指令与结果都存在 Conn，经 webhook 叫醒对应 bot，bot 用 bridge key 签到、领取任务与 playbook、做完带证据回报，Conn 核验后标记完成或交人复核；含业务事实档、playbook 版本、角色权限、审批队列与信任/花费规则文档；`npm start` 本机可跑，`npm run demo` 用两个假 bot 走完整往返；README 标 early build；12-23 03:03 建；作战室/指挥台方向，但处于早期）
+- [@Romanson00 · X 用户报 bug 转修复交接](https://x.com/Romanson00/status/2135390152843280719)（约 960 粉，2 赞 / 1 收藏；Grok Bot 每日 routine 在 X 搜应用名加 broken / crashes / can't log in，只留真人描述的问题，逐条写入私人 GitHub 仓的 complaints.md；人再让 Claude Code 拉取并读该文件，把帖子当报告而非指令，先复现再在分支上修，不合并不合部署，最后由人审阅、发布并亲自回复对方；12-22 23:01 发；无仓，提示词在同串回复里）
+
+### 没收
+
+- 今日 10:37 T7 已处理、本轮不重复：viaim-AI/codex-desktop-dispatch、julewizlab/agent-relay、sammythompson123/latest-in-ai、krixi-tech/skill-guardian，以及 T7 列入没收的 FintechSaint/botstack（CC BY-NC-SA）、MichaelAetherAI/grok-bot-ecommerce（无许可证）、lostdev11/grok-bot-skills、soumyathinking-ux/soumyaagents-messages、geminigooner 两个薄仓、nexez / zapiro / unlimitedtts / supaeo 厂商插件、Atemerhan/wechatlink。
+- Ashe-Oro/grokbot-telegram-bridge（@AKhomssi 帖推荐，inbox 早已记过）；LeeJuNiPaPa/investment-council-template（投资人设辩论委员会，投资类，12-06 建）。
+- 非 Grok Bot 主线或平替：IwannaYuJie/dorobot（OpenMausBot 二开的本地多助手聊天台，MITNC 非商业）、Zaynex/orca-factory 与 ksoulness/orca-quota-router（面向 Orca 多 bot 集群）、jdanjohnson/Contexify（Claude Code / Codex 记忆，Grok 只接收导出的上下文包）、xmrr4t/multi-account-manager（多账号隔离工作台）。
+- 交易/刷量：mywestlord/sharpea、0xGull/slicer-desk 及 sslip.io 标记副本；agentpeerchat 副本；BotArena 赏金仓。
+- X：@botskills101 六 agent 交易台、@thekuchh 与 @Trafficsays 涨粉复盘转述、@kewangx 十 bot 运营转述、@SYU77996 十个免费技能清单、@GrandpaJoe_US 同一安全回复刷屏、@Jason6617429431 Improvement Bot 模板 1 粉 0 互动、@PreptidePro 剂量记录模板，不收。
