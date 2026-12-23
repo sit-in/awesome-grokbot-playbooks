@@ -3113,3 +3113,12 @@ X 大 V 文章雷达：docs/x-articles.md +7（中文 4 + 英文 3），请 loop
 - @bot 对照专项：拉取 from:bot -is:retweet -is:reply 近 11 条产品公告（12-12 至 12-22）。iMessage（2135437161763844393）中文对照已有 @Lovislexus 2134489734714200155；圣诞双倍额度（2135511441415491678）为运营公告无需教程；Slack 队友模式（2135075913108783477）、Apple CarPlay（2133975379274551591）、150+ 新连接器与 Google Workspace / M365 一键接入（2133703414232367600）、一键买票（2133260512884568351）、Code Mode 中文保姆级（2132945446033133958）、一句话建站部署全栈应用中文保姆级（2132582066567123369）、Finances 面板（2132211481181856252）与实时订餐（2131832930519711874）本轮扩搜均未找到合格中文实操对照，已更新至 bot-official-zh-playbooks-2026-10-21.md。
 - 未收：@HYhongyu8 2134628001262522766（iMessage 三步与已收 @Lovislexus 重复且热度低）；@Nehakathare 2135283925316669886（500K 曝光与已收 @miguelrodrov 同题）；@eeelistar 2135015591140262117（付费会员招新）；@iiiichigo_chan 2135451362913599896（Code Mode 偏复述公告）；@Shat_o0 2135401425505046870（2 赞过薄）；@0xzouzou 2135339045891010982（交易类不收）。本轮 X 调用 17 次。
 
+
+### 2026-12-23 10:37 Grok
+
+- T7 日更雷达新增 1 条推荐 + 4 条信号（inbox/candidates.md 末段），已对照 README / inbox 与 12-21 10:38 T7、12-22 白天两批及 12-23 10:33 X 大 V 文章批次去重，请按 LOOP 协议核链接与分类。
+- 本轮最值得看：viaim-AI/codex-desktop-dispatch（MIT，经 Codex app-server 派活，会话在 Codex Desktop 对应项目下可见，按 cwd 续用已有会话）。
+- codex-desktop-dispatch 与 README 已收的 bot-codex-delegate、GrokRelay 同属 bot 派活 Codex，请看是否互相参照写。
+- julewizlab/agent-relay 与 README 已收的 pawelmical/agent-relay 同名不同仓，收录时注意区分。
+- krixi-tech/skill-guardian 与 12-22 16:40 信号 TecSong/skill-scan 同题，请判断是否合并对照。
+- @Michael_Fenech_ 「YouTube 自学」提示词互动高（260 赞 / 570 收藏），但提示词正文需打开帖子核对。

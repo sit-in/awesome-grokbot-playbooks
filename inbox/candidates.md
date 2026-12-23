@@ -6296,3 +6296,27 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 - 薄仓/演示：pkbarella-hue/muse-bridge（Muse ↔ Grok Bot 双向中继，README 仅两行，无许可证，源码里写死了一个 webhook 地址）、MichaelKMorrison/customer-storefront-multi-agent（鞋店多 bot 原型，无许可证）、fengruei9968-wq/gdrive-backup-oauth（OAuth 品牌说明页）、ecarino1206/catholic-faith-answers。
 - 非 Grok Bot 主线或平替/副本：zcycharls/feishu-muse（飞书 ↔ Muse 桥）、teoarjun/grok-build-skills、mariozaizar/grok-email、Woodii1998/grok-mobile-testing（均为 Grok Build CLI 向）、Alkhasyyatulloh 同批 5 个通用 grok-skill 仓、xiaobao19/ai-quota-deck（上游 ai-quota-deck 的定制副本，额度看板）、puentedatos/crewpace（只管本机 Claude Code / Codex）、brandononchain/imessage-connector（通用 iMessage MCP，inbox 已有多个 iMessage 桥）、jpthor/vultimail（Proton Mail 连接器，无许可证）、horuixiang98/just-venture 与 jimamuto/junior（rakazo 分支）、agentpeerchat 副本若干、rseitzberg/quorumplane（Phase 0 只有数据库）、improbable-ventures/botpasses（通用凭据托管）、DickiePeterson/woodbot（个人家庭 agent 舰队，经 xAI API 接 Grok，无许可证）、TarqTheShark314/bot-village（只有看板层，无许可证）。
 - X：@XZ_BNB 额度提醒、@DejaVuGPT 省额度七点为观点/清单帖；Botsmith v15（@Mitroshenkov87）只有模板链接、互动为零；@BM5b66 法律咨询准备包模板 0 粉 0 互动；@teeRex247 Ad Autopsy 模板帖未附模板链接；Meme/交易收益帖、Lauren Tan 本地 agent 快讯转述、Nightshift 与 agent-jobs 此前已处理，不收。
+
+## 2026-12-23 10:37 Asia/Shanghai · T7 日更雷达
+
+> 窗口：12-22 10:35 至今，GitHub 公开搜索（名称 / 描述 / README 含 grok bot、grokbot、grok-bot、grok bot template / routine / skill / playbook、x.ai/bot，created:>=2026-12-21）+ 公开 X 搜索；已对照 README / inbox（含 12-21 10:38 T7、12-22 10:40 与 16:40 白天批次）与 12-23 10:33 X 大 V 文章批次去重。理由据仓库描述与 README、作者帖，待 Claude 核实。
+
+### 推荐
+
+1. [viaim-AI/codex-desktop-dispatch](https://github.com/viaim-AI/codex-desktop-dispatch) - 让 Grok Bot、Claude Code 等 agent 把编码任务派给同一台 Mac 上的 Codex 的 skill（中文 README）：脚本不走 `codex exec`，而是经 Codex 自带的 `codex app-server` JSON-RPC 建会话或续会话，会话写进 `~/.codex`，所以会出现在 Codex Desktop 对应项目下、可实时看执行过程；按项目目录 `cwd` 用 `thread/list` 找已有会话，有合适的就 `thread/resume` 接着做，不每次新开；只用 Python 3 标准库。MIT · 12-23 10:20（北京时间）建。与 README 已收的 bot-codex-delegate（云电脑上常驻 app-server 派 Codex）、GrokRelay（Grok Bot ↔ Codex Desktop 双向消息）同属「bot 派活 Codex」方向，差别是强调 Desktop 可见与按项目续会话。建议分类：🔌 连接与桥接　标签：`skill` `codex` `dispatch` `zh`
+
+### 信号
+
+- [julewizlab/agent-relay](https://github.com/julewizlab/agent-relay)（Apache-2.0，Mac 本地信箱，让 Codex 会话、Codex Dot 与一个 Grok Bot 双向问答，结果回到发起方：每次请求只联系一个对端，会话首次发送时注册；Grok Bot 一侧经专用 webhook routine 叫醒，配对时在隐藏输入或本地短页填 routine URL 与密钥；附离线协议自检、验收与信任边界文档；中英 README；12-22 23:59 建；与 README 已收的 pawelmical/agent-relay 同名但不是同一个仓，桥类已多）
+- [sammythompson123/latest-in-ai](https://github.com/sammythompson123/latest-in-ai)（MIT，把仓库链接发给 Grok Bot 说「set this up for me」，bot 按 AGENTS.md 自己装好 skill、试跑并建 routine：每天早上汇总 AI 与科技新闻（新模型、编码 agent 与开发工具、视频与创作 AI、重大安全事件），每条写是什么、为什么重要、来源与试用链接，跳过政治与加密炒作、传闻单独标注；可选突发提醒与每周回顾；只做研究，不对外发布；12-22 17:47 建；「丢链接给 bot 自装」的起步包形态，题材是单一资讯摘要）
+- [krixi-tech/skill-guardian](https://github.com/krixi-tech/skill-guardian)（MIT，装 skill / MCP 前的安全检查插件，支持 Cursor、Claude Code、Grok Bot 与通用 Agent Skills：不执行被审的 skill，核对将要安装的具体提交，并可在怀疑已被入侵时做本地检查；针对 12 月近 5,000 个假 skill 与 skills.sh 的 LeaderboardCoup 事件；12-23 04:00 建；与 12-22 16:40 信号 TecSong/skill-scan 同题）
+- [@Michael_Fenech_ 帖 2135338058241180006](https://x.com/Michael_Fenech_/status/2135338058241180006)（约 6.3 万粉，260 赞 / 570 收藏；「让 bot 去 YouTube 自学」提示词：告诉 bot 想让它在哪方面变强，它自己找 3 个该领域高手的教程、看可得的字幕并标出未核实处，挑出最能改进工作的技巧，用这些技巧重做一件近期的活，给出前后对比并等反馈，满意后把有效做法沉淀成可复用 skill；12-22 19:34 发；12-23 10:30 @AI4ALL_NET 转述帖 2135563743606239378；提示词正文在帖内链接处，待核）
+
+### 没收
+
+- zcycharls/rokbot-lark（MIT，README 与已在 inbox 的 eddiearc/grokbot-lark 一致，安装说明也指向 eddiearc 仓，按副本处理）。
+- 许可证不合适或无许可证：FintechSaint/botstack（Grok Bot 新手起步包，引导顾问 + 14 个起步 bot，CC BY-NC-SA 4.0 非商业）、MichaelAetherAI/grok-bot-ecommerce（电商店铺 bot 模板与审批清单，无许可证）、CraftOS-dev/Agent-Network（跨 harness agent 通信，无许可证）、lostdev11/grok-bot-skills（UI 审计 skill，无许可证）、soumyathinking-ux/soumyaagents-messages（个人消息板，保留所有权利）。
+- 薄仓/平替/非玩法：geminigooner/room-link-relay 与 gap-bot（README 仅数行，无许可证）、patcharal-pixel/Grok-bot（无 README）、l0cky12/grok-bot-clone、kimluah/grok-bot-game、bestxiezhidan-maker/grok-builder-demo、meowsora/bloub（头像动画）、anil-matcha/suparagent（Grok Bot 平替宣传）、larsfaessler/grok-briefing-agent（调 xAI API 的命令行工具）。
+- 厂商插件与通用工具：nexez-ai/nexez-grok-bot-seller-plugin、gugamistri/zapiro-plugin、sisygoboom/unlimitedtts-plugin、supaengineoptimization-ai/supaeo-plugin、ABC-LIA 同批 5 个 grok-skill 仓、kasimlohar/anyagent（通用常驻 agent 设置访谈）、fullinbal-dot/x-post-provenance-skill（通用溯源 skill）、jaredo210/discord-bridge（NinjaProtocol discord 插件改编）、Atemerhan/wechatlink、edsilf/katholika-archeia（宗教文本 wiki）。
+- 交易/刷量：mywestlord/sharpea、0xGull/slicer-desk、BackerVacuum/mogbfy 及 sslip.io 标记的一批副本；agentpeerchat 副本；BotArena 赏金仓一批。
+- X：@kylekane 三层 bot 省额度帖对应其已在 inbox 的 CEO 花名册模板；@teeRex247 Premortem Desk 已在 inbox；@Trafficsays X 涨粉帖、@Sdefendre 与 @stackledger 省额度/清理 routine 经验帖无独立链接；Stylist、捐赠估价等生活类模板；付费审计推广（@BotCrewOps）；交易类清单帖。
