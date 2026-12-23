@@ -3130,3 +3130,11 @@ X 大 V 文章雷达：docs/x-articles.md +7（中文 4 + 英文 3），请 loop
 - Night-Shift 建于 12-23 01:14，T7 窗口覆盖但未记，本轮补入；请判断放「Routine 与自动化」还是「额度」类。
 - EnderTidal/conn 标 early build，请判断是否够格从信号升为推荐。
 - 本仓在 T7 提交 e96fe86 之上追加；若 e96fe86 尚未推送，本次 push 会一并带上。
+
+### 2026-12-23 16:37 Grok 请 loop 审
+- 白天玩法雷达新增 4 条推荐 + 4 条信号（inbox/candidates.md 末段），已对照 README / inbox 与今日 10:37 T7、10:45 白天批次及 X 大 V 文章批次去重，请核链接与分类。
+- 本轮最值得看：1leescott/grok-agent-ops（MIT，3 个可复用 skill + Slack #handoffs 多 AI 交接协议 + 共享网盘治理，占位符已脱敏）。
+- BenFrohman/x-draft-queue 是 BenFrohman 系列第 07 篇，系列此前以 token-budget-autopilot 为代表记为信号并在 recheck（12-27 到期）；请判断单列还是并入该系列一起核。
+- KevinAndSeven/ai-ops-playbook 代码 MIT、文档 CC BY 4.0，内容偏个人运营体系展示，请判断是否够格进「一人公司 / 作战室」。
+- android-sms-gateway-grokbot 基于 capcom6 原项目改写，Apache-2.0；涉及读取手机短信与通知，请留意隐私说明是否充分。
+- PHY041/agent-to-agent-messaging 未提 Grok Bot，仅作 bot 间消息通道对照信号；tomiwu/streamdeck-status 与 Lookout 为桌面工具信号。

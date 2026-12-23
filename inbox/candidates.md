@@ -6343,3 +6343,33 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 - 非 Grok Bot 主线或平替：IwannaYuJie/dorobot（OpenMausBot 二开的本地多助手聊天台，MITNC 非商业）、Zaynex/orca-factory 与 ksoulness/orca-quota-router（面向 Orca 多 bot 集群）、jdanjohnson/Contexify（Claude Code / Codex 记忆，Grok 只接收导出的上下文包）、xmrr4t/multi-account-manager（多账号隔离工作台）。
 - 交易/刷量：mywestlord/sharpea、0xGull/slicer-desk 及 sslip.io 标记副本；agentpeerchat 副本；BotArena 赏金仓。
 - X：@botskills101 六 agent 交易台、@thekuchh 与 @Trafficsays 涨粉复盘转述、@kewangx 十 bot 运营转述、@SYU77996 十个免费技能清单、@GrandpaJoe_US 同一安全回复刷屏、@Jason6617429431 Improvement Bot 模板 1 粉 0 互动、@PreptidePro 剂量记录模板，不收。
+
+## 2026-12-23 16:37 Asia/Shanghai · 白天玩法雷达
+
+> 窗口：今日 10:45 白天批次至今，GitHub 公开搜索（名称 / 描述 / README 含 grok bot、grokbot、grok-bot、multi-bot、agent-to-agent messaging，created:>=2026-12-23T02:00Z，另查 pushed 更新的旧仓）+ 公开 X 搜索；已对照 README / inbox（含今日 10:37 T7 与 10:45 白天批次）与今日 X 大 V 文章批次去重。理由据仓库描述与 README，待 Claude 核实。
+
+### 推荐
+
+1. [1leescott/grok-agent-ops](https://github.com/1leescott/grok-agent-ops) - 用一小队 AI agent（含 Grok Bot）做真实项目的可复用 skill 与协作模式：3 个 `SKILL.md`（anti-slop-design 反 AI 味设计与渲染复查、email-standards 六步代拟邮件且不授予发送权、project-team-run 以最小团队从简报到验收的完成闸与交接报告），外加两份文档：经 Slack `#handoffs` 频道、每个交付物一个线程的多 AI 交接协议（统一交接/结果格式、角色分离、审批闸、用不同厂商 AI 做研究与独立复核），以及共享网盘治理（目录结构、日期文件名、只补充不覆盖、不放密钥）。作者说明已把具体 owner 与账号替换为占位符。MIT · 12-23 14:40 建。建议分类：🧑‍🤝‍🧑 多 Agent 协作　标签：`skills` `handoff` `slack` `governance`
+
+2. [BenFrohman/x-draft-queue](https://github.com/BenFrohman/x-draft-queue) - GBS Playbook 07：X 每日选题研究与起草 routine。drop-in Grok Bot skill 配零依赖 Python CLI：`ingest` 读话题表与本地 feed 或只读 X 搜索，剔除转发、抽奖、自己的帖、重复、已见或已回、过期与跑题帖后打分排序；`draft`/`lint` 按 voice_profile 校验 280 加权字数、主帖不带外链、话题标签与夸张用语上限，并查重；`export` 把通过的草稿（独立帖、主帖无链接 + 首条回复带链接的轮播、回复草稿）写成 x-carousel-publisher 审批队列可接收的清单，默认 dry run。README 明确不发帖、不回复、不点赞、不读写私信，发布仍由人在审批弹窗点 Approve & post。MIT · 12-23 11:30 建。同作者 BenFrohman 系列此前以 token-budget-autopilot 为代表记入信号并列入 recheck，本仓为系列新增第 07 篇。建议分类：🐦 X 运营　标签：`x` `drafting` `guardrails` `human-approval`
+
+3. [KevinAndSeven/ai-ops-playbook](https://github.com/KevinAndSeven/ai-ops-playbook) - 一位硬件公司 CEO 把 Grok Bot 当幕僚长、配合一组 agent 当操作系统的公开 playbook：六个主题目录（组织与治理：决定助手能自主做什么；效率与路由：按任务选模型并设成本上限；效率工具：本地 Get After It 清单与计划器；看板与汇报：把实时状态压成晨间简报；可靠性与安全：恢复演练与公开副本检查；运营与流程：异步会议、邮件分拣、决策记录），另有 CHANGELOG、逐条记录「问题—改动—测试」的 improvements 与发布前扫描脚本 `scripts/scan-public.sh`。原则是幕僚长一次只带一个决策、长任务交给本地算力或获批工具并复核结果，花费、公开发布与对外邮件由本人决定。附「明早就能试」的晨间提示词。代码 MIT、文档 CC BY 4.0 · 12-23 11:59 建。建议分类：🏢 一人公司 / 作战室　标签：`chief-of-staff` `governance` `morning-brief` `playbook`
+
+4. [fnewbrough2/android-sms-gateway-grokbot](https://github.com/fnewbrough2/android-sms-gateway-grokbot) - 把安卓手机收到的短信直接转给 Grok Bot 的网关 App：「给 Grok Bot 发短信」。手机收到的 SMS、MMS、RCS 直接 POST 到 Grok Bot webhook routine，中间不经中转服务器；一个号码对多个 bot，按消息前缀（如 `Atlas: ...`）或联系人/群映射路由，其余进默认 bot；RCS/MMS 群消息从 Google/Samsung Messages 通知读取。配置由 Grok Bot 生成 webhook routine 与加密的 bots 配置文件（附可安装的 setup skill），密钥存 Android Keystore，请求用 HMAC-SHA256 或 Bearer 签名；手机端可按发件人、关键词、短号、验证码过滤，失败重试并有投递日志。基于 capcom6/android-sms-gateway 改写。Apache-2.0 · 12-23 14:25 建。建议分类：🔌 连接与桥接　标签：`sms` `webhook` `android` `routing`
+
+### 信号
+
+- [tomiwu/streamdeck-status](https://github.com/tomiwu/streamdeck-status)（MIT，macOS Apple Silicon 上不用 Elgato 官方软件的 Stream Deck 守护进程：15 键显示 Grok Bot 实时状态，等待中的 bot 数、活跃 bot 与循环数、崩溃/卡住/磁盘告警，bot 格子按紧急度排序、点按经 `grokbot://` 打开对应 bot，另有 Handy 按住说话键与发送键；含 src、测试与 PRD；12-23 15:38 建；桌面硬件小工具，受众窄）
+- [kangarooking/Lookout](https://github.com/kangarooking/Lookout)（Apache-2.0，Mac 桌面「语音监工」：用自然语言给 Codex、Claude Code、Antigravity、OpenCode、Cursor、Muse 和 Grok Bot 派单，本机核对收件人、任务与权限，任务页显示回执与结果，需要决定时来问人；对 Muse 与 Grok Bot 走桌面应用辅助功能操作；语音依赖 MOSS API；12-23 14:53 建；多助手派单方向，但 Grok Bot 只是支持对象之一）
+- [getsentry/agent-recipes](https://github.com/getsentry/agent-recipes)（MIT，Sentry 官方 agent 配方：每个 agent 一个 `prompt.md`，配合 Sentry MCP 且要求只读权限；其中「Judd the Bug」在 Grok Bot 上运行，回答关于应用与 Sentry 配置的问题，另两个面向 Claude/Codex/Grok Build；12-23 12:49 建；厂商官方出品，Grok Bot 相关只有一个配方）
+- [PHY041/agent-to-agent-messaging](https://github.com/PHY041/agent-to-agent-messaging)（MIT，面向 Claude Code、Codex 等本地 agent 的互相提问工具：一个 SQLite 文件保存会话，按角色收件，会话退出后仍可取回回复，区分 pending / acknowledged / answered，附 MCP 工具、文件交接与离线 A2A v1 适配器，有中文 README；12-23 14:01 建；bot 间消息通道一类，但 README 未提 Grok Bot）
+
+### 没收
+
+- 许可证不合适：optiqlabs/agent-relay（Claude Projects 与 Grok Bots 互相叫醒的中继，PolyForm Noncommercial 1.0.0）、AndiBird/job-search-relay（source-available）、relayferry/relayferry（@DomainPoly 帖推广的跨平台 agent 协作托管通道，无许可证）。
+- 薄仓/无 README：nameplz/orca-grok-bridge（README 仅一句，无许可证）、evjacktse-sudo/grok-bot-demo、rDPcRQ7GmoViyAftm8j/grokbotworkdir、geminigooner/gap-bot（已记过）。
+- 非玩法或非 Grok Bot 主线：ctripcorp/trip-grok-plugin（携程机票搜索厂商插件）、AtlasTheGrey/nightshift-desk（联盟营销内容流水线简介）、ruiyaoe-hash/ai-research-radar（静态 AI 情报站，无许可证，仅接收 Grok Bot 导出的 JSONL）、risabhgupta/product-research-skills（通用选品研究 skill）、NullAITech/zoth-relay、sayid008/Mausbot（平替）、yushi-javatoai/cursor-pstack-zh-CN（pstack 又一译本，inbox 已记 AndyDingdingDong/pstack-zh）、0gop/alive-hub-showcase、zhaotiefu/SpareRemote（备用机远程点击）。
+- SebastienElet/agent-supervisor（本机监督编码 agent、只在需要决策时叫醒 Grok Bot，思路相关，但 12-14 建且 README 标 bootstrap，命令均为未实现骨架）。
+- 交易/刷量：agentpeerchat 副本一批（含 agentpeerchat999、-cf）、sslip.io 标记的交易/量化 skill 仓。
+- X：@KawaiiSamizu 三条 X 选题/评论区提示词（3 赞）、@CrisSL0617 Code Mode routine 先用旧输入跑草稿的验收建议（1 赞）、@Frank_SI_Lab 轮询 routine 改事件触发省额度（与已收 Code Mode / 事件触发内容重复）、@WilliamUmstattd 书签转 bot 作业提示词（回复，低互动）、@TalkwithAI 多 bot X 工作流 5 天指南（61 粉 0 互动）、@alexhraber Memoria 私有 Git 仓共享知识（无公开仓）、@Jayzhao720「J V2M」营销帖（1 粉）；meme 币交易刷屏帖、Grok Bot 平替开源宣传帖，不收。
