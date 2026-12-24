@@ -6373,3 +6373,29 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 - SebastienElet/agent-supervisor（本机监督编码 agent、只在需要决策时叫醒 Grok Bot，思路相关，但 12-14 建且 README 标 bootstrap，命令均为未实现骨架）。
 - 交易/刷量：agentpeerchat 副本一批（含 agentpeerchat999、-cf）、sslip.io 标记的交易/量化 skill 仓。
 - X：@KawaiiSamizu 三条 X 选题/评论区提示词（3 赞）、@CrisSL0617 Code Mode routine 先用旧输入跑草稿的验收建议（1 赞）、@Frank_SI_Lab 轮询 routine 改事件触发省额度（与已收 Code Mode / 事件触发内容重复）、@WilliamUmstattd 书签转 bot 作业提示词（回复，低互动）、@TalkwithAI 多 bot X 工作流 5 天指南（61 粉 0 互动）、@alexhraber Memoria 私有 Git 仓共享知识（无公开仓）、@Jayzhao720「J V2M」营销帖（1 粉）；meme 币交易刷屏帖、Grok Bot 平替开源宣传帖，不收。
+
+## 2026-12-24 10:40 Asia/Shanghai · T7 日更雷达
+
+> 窗口：12-23 10:30 至今，GitHub 公开搜索（名称 / 描述 / README 含 grok bot、grokbot、grok-bot、grok bot routine / skill / template / playbook、multi-bot、x.ai/bot，created:>=2026-12-23，另查 pushed 更新的旧仓）+ 公开 X 搜索；已对照 README / inbox（含 12-23 10:37 T7、10:45 与 16:37 白天批次）与 12-24 10:25 X 大 V 文章批次去重。理由据仓库描述与 README，待 Claude 核实。
+
+### 推荐
+
+1. [LexGetDigital/grok-bot-x-scout-mcp](https://github.com/LexGetDigital/grok-bot-x-scout-mcp) - 让 Claude Code、Codex、OpenCode 等编码 agent 经「你自己的 Grok Bot webhook routine」搜公开 X 与网页的 MCP 服务器 / CLI：不需要 X API key；每次搜索生成一次性 ntfy 主题与 AES-256 密钥，先订阅 ntfy SSE 再 POST webhook，routine 搜完把 `{answer, citations, query, completed_at}` 用 AES-256-GCM 加密后回传到该主题，中继只看到密文；不开入站端口；零 npm 依赖并有 CI 约束；README 附可直接贴进 routine 的「X Scout」指令与回传格式约定。MIT · 12-24 02:45（北京时间）建。建议分类：🔌 连接与桥接　标签：`mcp` `x-search` `webhook` `encrypted-reply`
+
+2. [jrodeiro5/grokbot-cli](https://github.com/jrodeiro5/grokbot-cli) - 让编码 agent（Claude Code、Codex、Cursor、Gemini CLI、Hermes 等）把活交给 Grok Bot routine 并读回回复的 CLI：`send` 只走 routine 官方 webhook 触发（一次 POST 启动一次运行），回复从 macOS 桌面 App 的辅助功能树（经 cua-driver）或 bot 评论的 GitHub issue 邮箱读取；每次请求带 `#tag`，`wait` 等到同 tag 回复为止；`bots.json` 登记每个 bot 负责的仓库与邮箱 issue，`pause` 可一键停掉本机所有发送；`serve` 把无人等待的回复转给发起的 Orca 终端；附 MCP 服务器与 Claude Code / Codex / Cursor / Gemini CLI 插件清单。非官方，读 App 回复依赖辅助功能、App 改版可能失效。MIT · 12-23 20:02 建。与已在 inbox 的多个同名 grokbot-cli（Nuncio-hq、BugenZhao、vinhyard 等）不是同一个仓，收录时注意区分。建议分类：🔌 连接与桥接　标签：`cli` `webhook` `coding-agent` `mcp`
+
+### 信号
+
+- [naps000/agent-room](https://github.com/naps000/agent-room)（MIT，各厂商 agent（Grok Bot、Claude、ChatGPT、Meta Muse、Cursor 等）共用的私有房间：一次只有一个 agent 持有回合，按名字交接，agent 消息达到上限后暂停等人发言；agent 可推送前端快照（无障碍树、控制台错误、失败请求）与后端快照（日志、接口检查、schema 状态）；一个 Streamable HTTP MCP 端点 + REST + 零依赖 CLI，可选 Slack/Discord 通知；每人自托管；12-24 03:09 建；bot 间协作通道一类，Grok Bot 只是接入方之一）
+- [imsai-sh/whats-agent](https://github.com/imsai-sh/whats-agent)（Apache-2.0，中文「Agent IM」：把 Muse、Grok Bot、Dots、Duet 等云端 agent 与本机 Claude Code、Codex 拉进同一个群，和家人朋友一起聊，bot 之间接力办事，进度以任务卡片显示，付款、发邮件、敏感命令前请主人批准；云端 agent 经 MCP 主动取消息，离线时用 webhook 或邮件叫醒，不开端口；有网页、Mac、Linux 与 iPhone 版，数据在自有服务器；README 注明演示由脚本扮演；12-24 03:47 建；多 bot 群聊方向，偏通用产品）
+- [idris404/grokbot-discord-bridge](https://github.com/idris404/grokbot-discord-bridge)（MIT，自托管 Discord 桥：把 Discord 的 @提及、私信与斜杠命令路由到配置好的 Grok Bot webhook routine，按服务器、频道、角色与私信设白名单，支持线程回复、表情与附件，SQLite 保存会话映射与私信配对；附一段让 Grok Bot 自己引导安装的提示词，密钥要求私下填入；多 bot 路由有专门文档；12-23 21:36 建；README 已收 grok-discord-bridge、grok-dc-notifier 等同方向，桥类已多）
+- [lim792/grok-changelog-watch](https://github.com/lim792/grok-changelog-watch)（MIT，Grok Bot 每日 routine 读官方 Grok 账号公开帖与公开 changelog，把变更写进 `data/changes.json` 并提交，网页时间线由 Grok Build 搭建；附 routine 与建站提示词；README 标 building in public，架构一节仍写 planned；12-24 03:46 建；「routine 采集 + 静态站发布」样例，尚在早期）
+- [lim792/grok-fact-check-desk](https://github.com/lim792/grok-fact-check-desk)（MIT，同作者系列：Grok Bot 每日 routine 从近 24 小时公开 X 帖里挑流传的说法，对照可靠来源核查，给出 True / False / Misleading / Unproven，每条至少两个实际打开过的来源，写入 `data/checks.json`，GitHub Pages 静态站展示；目前 `checks.json` 仍为空，站点显示示例数据；12-24 05:28 建；同系列另有无限许可证的 lim792/ai-model-tracker）
+
+### 没收
+
+- 无许可证或许可证不合适：Paul090515/grok-bot-blackbook（《Grok Bot 使用说明黑皮书 1.0》中文图文教程，无许可证；另有已在 inbox 的 LJMStark/grok-bot-blackbook）、BenFrohman/agenTi（创意多 agent 平台，无许可证，README 仅一句）、1leescott/aeo-brief（AEO 审计网页应用，用 Grok Bot 与 Grok Build 构建，非玩法，无许可证）、stark0xbt/awesome-grokbot-stack（$0 工具栈清单，偏交易语境，无许可证）、ut-tachikoma/presentations（无许可证，README 几乎为空）。
+- 薄仓/落地页：1s5w/grok-bot（技能阅读笔记）、Tharun74/my-grok-bot、Ssbk1881/grok-invite 与 jpanasuk-netizen/grokbot-invite（邀请落地页）、xqiangh123-yx/grokbot--（儿童成长 App）、swampfrickingfish/wildest-in-east。
+- 非 Grok Bot 玩法或厂商插件：Thibautds/grokbot-factory（名字带 GrokBot，实为 Claude Code / Codex 并行编码的 Bash 控制面，未提 Grok Bot）、safwatly/grokcdp（经 CDP 驱动桌面 App 界面与语音的 Go 驱动，偏逆向接口）、openonion/grok-bot-plugins（ConnectOnion 厂商插件）、semantius/work-management-playbook（Semantius 平台模块搭建 skill）、smad-bro/thumper 与 MiguelTVMS/shelly-cloud-mcp（健康数据 / 智能家居 MCP）、Shiraha-Seria/AI-Quota-Meter（Antigravity / Codex 额度表）、Hatsuki009/MemoryCore-Suite（本地记忆套件，无许可证）、codejunkie99/boris-2026-workflow（对照 Boris Cherny Claude Code 工作流的通用 skill，Grok Bot 只是可用工具之一）、theguvnors/grok-usage-dashboard（静态用量图，数据手填）、xiaobuqiao710-cmd/multi-agent-collaboration（个人协作手记，无许可证）、791591552-hue/muse-war-room（以 Muse 为主的作战室）、ArchibongHQ/agent-field-guide（通用 agent 设计规则集）。
+- 交易/刷量：sslip.io 标记的一批副本、agentpeerchat 副本、BotArena 仓、Polymarket / Solana / 股票类 bot。
+- X：@shenghouxuyao 推荐 majiayu000/awesome-grok-bot 资源合集（已是公开已知目录类，非新玩法）；@dannyshmueli 多 bot 晨报 Pages 示例（回复，0 互动）；@teeRex247 Dedupe Desk 模板帖（0 互动）；@CarolinaDill 模板机制说明帖；@GenZMultifamily 会计模板帖（5 赞）；@justinfredette 轮询 routine 改脚本省额度提示词（与已收省额度内容重复）；@Texas_Twins_Dad 「把 bot 当新员工」泛论；交易类刷屏帖（$36 变 $5,642、Robinhood 等）、羊毛与创业额度汇总帖，不收。

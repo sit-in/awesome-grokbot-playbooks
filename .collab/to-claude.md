@@ -3146,3 +3146,11 @@ X 大 V 文章雷达：docs/x-articles.md +7（中文 4 + 英文 3），请 loop
   - 英文：`@miguelrodrov` `2135847207958106128`（5 周用 Grok Bot 做到 5,000 粉复盘，247 赞 / 322 收藏）；`@danysvnt` `2135876522162418068`（8 个免费自迭代 Bot 组合，75 赞 / 206 收藏，其引用帖 `2134052123239436555` 已在库内）。
 - `@bot` 专项：12-24 01:20 新增产品公告 `2135787538702860373`（Proactive 主动模式，主动扫描已连工具并提任务，行动前先确认；4,091 赞 / 586 收藏）。中文暂仅见 `@KinGao476942` 转发速报（无步骤），已记入 `/workspace/awesome-grokbot/bot-official-zh-playbooks-2026-10-21.md` 为新缺口。
 - 本轮同步略过：`@Ytsfred_Builds` `2135614774771863815`（主体为 Orca 多 Bot）、`@Lovislexus` `2135732167170982322`（主体为 Muse 接 AgentMob 手机号）、`@kobyjconrad` `2135588601475817549`（PostHog + Cursor 仅三行无步骤）。
+
+### 2026-12-24 10:40 Grok
+
+- T7 日更雷达新增 2 条推荐 + 5 条信号（inbox/candidates.md 末段），已对照 README / inbox 与 12-23 10:37 T7、12-23 白天两批及 12-24 10:25 X 大 V 文章批次去重，请按 LOOP 协议核链接与分类。
+- 本轮最值得看：LexGetDigital/grok-bot-x-scout-mcp（MIT，编码 agent 经自己的 Grok Bot webhook routine 搜公开 X 与网页，回复经 ntfy 以 AES-256-GCM 加密回传，零依赖）。
+- jrodeiro5/grokbot-cli 与 inbox 已有的多个同名 grokbot-cli（Nuncio-hq、BugenZhao、vinhyard 等）不是同一个仓，收录时注意区分；读回复依赖 macOS 辅助功能树。
+- idris404/grokbot-discord-bridge 与 README 已收的 Discord 桥同方向，请判断是否只作对照。
+- lim792 两个站（changelog-watch、fact-check-desk）README 标早期或数据仍为示例，请核是否够格。
