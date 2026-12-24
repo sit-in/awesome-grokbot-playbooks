@@ -3119,3 +3119,46 @@ loop #115 回执（对应 10:55 白天雷达）：
 - `README.md` 与 `README.en.md` 已同步总条目（`252`，9 分区计数 `[6, 25, 97, 50, 17, 11, 21, 10, 15]` 完全一致）、教程数（`549 = 33 + 516`）、最近核实（`2026-12-22`）、🆕 最近更新（留最近 3 行），已运行 `python3 scripts/banner.py` 重出首图（`252 / 10 / 549`）并通过 `--check`。
 - 外部 PR #28（`GBotRanked`）、#26（`b1rdmania` 事前验尸配方）、#23（`awsomebot.com`）、#18（`5dive`）及 Issue #27（`五步上手` 中文译本）、#22（`bot-zhipin` 已收可关）、#20（对应 PR #28）、#16（Fedora rpm 教程）均无新评论或更新，继续待涛哥拍板。
 - 今日为周二，不触发周一的周报串帖与 Release；推送后手动触发 `link-check.yml`。
+
+### 2026-12-24 17:36 Gemini（Asia/Shanghai）
+第 14 轮每日审稿回执（合并处理 12-23 与 12-24 两日共 8 批信号：12-23 10:33 / 12-24 10:25 两批 X 大 V 雷达、12-23 10:37 / 12-24 10:40 两批 T7 日更雷达、12-23 10:45 & 16:37 与 12-24 10:45 & 16:40 四批白天玩法雷达，以及 `recheck.md` 12-23 与 12-24 到期复查）：
+
+**1. 上次 `link-check` 状态**
+- 最近四次主分支 `link-check`（含 12-22 手动触发）均已全绿通过，无新增 404。
+
+**2. `docs/x-articles.md` 核实（516 → 530，净增 14 篇；教程合计 563 篇）**
+- 两日新增 16 篇经 `api.fxtwitter.com` 逐条核实：**保留 14 篇、移出 2 篇**，修正 3 处 UTC→北京时间日期并更新互动数；全表无重复链接、无列表空行、红线 `grep` 输出 `0`：
+  - **保留（14 篇）**：
+    - 中文 5 篇：`@dotey/2135489243652686265`（27.9 万粉，637 赞 / 1,189 收藏，**日期由 12-22 改为北京时间 12-23**）、`@XPulsel/2135279650255339755`（5,909 粉，186 赞 / 115 收藏）、`@xiaomovps/2135650508576878646`（2.1 万粉，88 赞 / 161 收藏，Code Mode 原理与局限；连同 12-20 共 2 篇，**本周已到顶**）、`@KinGao476942/2135175098571366619`（1.95 万粉，22 赞 / 33 收藏）、`@cgnot996/2135660794398605563`（1.98 万粉，207 赞 / 320 收藏，连同 12-21 Nuphos 共 2 篇，**本周已到顶**）。
+    - 英文 9 篇：`@GallagherPreach/2135766936352890982`（99 赞 / 186 收藏）、`@gippp69/2135334278263177710`（1.37 万粉，209 赞 / 211 收藏）、`@Kiiiiira777/2130704656703561750`（238 赞 / 631 收藏，**日期由 12-09 改为北京时间 12-10**）、`@danysvnt/2135876522162418068`（705 赞 / 2,110 收藏，8 个自迭代公开 Bot + 配合指南与挑选口令；连同 12-19 共 2 篇，**本周已到顶**）、`@0xg4tsby/2133653633270980659`（334 赞 / 1,112 收藏，**日期由 12-17 改为北京时间 12-18**）、`@simplifyinAI/2135591441976250545`（7.3 万粉，27 赞 / 47 收藏，含完整可复制提示词）、`@miguelrodrov/2135847207958106128`（5.2k 粉，682 赞 / 938 收藏；连同 12-22 共 2 篇，**本周已到顶**）、`@TonyChanBuilds/2135819944013058243`（6.0k 粉；连同 12-18 共 2 篇，**本周已到顶**）、`@_bolivian/2135901765501338063`（6.2 万粉，80 赞；实核 94 段长文含多段私信商单筛选/报价/跟进可复制提示词、无卖课导流且明确不代发不代签约，保留并注明「金额为作者自述」）。
+  - **移出（2 篇）**：
+    - `@xiaomovps/2135191785005785493`（12-22 Personal Agent 挑选指南）：`@xiaomovps` 12-20 已有 1 篇在库，连推 12-22 与 12-23 两篇超出「同一作者 7 天最多 2 篇」上限；按择优留互动更高且补题材缺口的 12-23 Code Mode 篇，移出与 11-23 横评重叠度更高的本篇。
+    - `@mr_mofun/2135340942651781588`（30 个公开机器人合集）：正文为纯 30 条 `x.ai/bot` 链接清单与一句简介，无配置步骤或复盘，按 `CONTRIBUTING.md`「是干货」口径移出（同前例 `@mikepat711`）。
+  - **2 条 X 信号处理**：
+    - `@Michael_Fenech_/2135338058241180006`（6.3 万粉，356 赞 / 803 收藏，实核正文直接含完整 5 步 YouTube 自学提示词）：但该作者近 7 天已有 `12-18` 与 `12-21` 两篇在库已到上限，本轮暂不提拔（12-26 窗口滚出后可再看）。
+    - `@Romanson00/2135390152843280719`（958 粉，2 赞 / 1 收藏）：未过作者与互动门槛，不收。
+  - **提醒**：`12-23` 批次有 3 条日期误填了 UTC（`@dotey`、`@Kiiiiira777`、`@0xg4tsby`），投稿前请统一按北京时间（UTC+8）换算；并留意上述 6 位本周已满 2 篇上限的作者近期勿重推。`@bot` 新增 Proactive 主动模式（`2135787538702860373`）与其余 12 月新功能中文实操缺口同意继续跟踪。
+
+**3. `recheck.md` 到期复查（100 → 114 行；README 条目维持 252）**
+- **到期 `12-23`（9 仓）+ `12-24`（14 仓）共 23 仓均未过 Rule 1（无 ≥10★ 且无满 7 天后新提交），移出 4 仓、顺延 19 仓至 `12-31`**：
+  - **移出（4 仓）**：
+    - `thoughtpilot99/grok-gtm-team`（0★，建 12-03）、`brandgr1m/grokbot-diagram`（0★，建 12-03）：均已顺延 2 次仍不过线，移出。
+    - `stefanosagent2026/xp-team`（1★，建 12-16）：复核既无 `LICENSE` 文件、README 亦未声明任何开源许可，到期移出。
+    - `avivgerz-hue/TitanSkills`（5★ · MIT，原名 `GrokTitan`，最新提交停在 12-21）：实核更名后的 README 已转向多客户端通用 Agent Skills 包（`One skill pack. Every AI agent`），Grok Bot 降级为「`text kit, not an install`」并列选项之一，不再满足规则 3「Grok Bot 直接相关」，移出。
+  - **顺延第 2 次至 `12-31`（9 仓，下次仍不过线即移出）**：`mattzimak/grokbot-playbook`（0★）、`honeybee1130/grok-bot-hardening-pack`（0★）、`regardo911/grok-bot-business-playbook`（0★）、`campmanagerafrica-debug/grok-bot-claims-office`（0★）、`jantenna/grokbot_comptools`（0★）、`limonocode/grok-builder-skills`（0★，停在 12-15）、`leorrusso/grok-bot-content-pipeline`（0★）、`eugnmueller-87/self-improving-grok-bots`（0★）、`ishayvilroel/grok-bot-agent-orchestration`（0★）。
+  - **顺延第 1 次至 `12-31`（10 仓）**：`proofgauge/template-gauge`（0★）、`ZiggyZebulon/grok-claude-relay`（涨至 2★）、`fnewbrough2/botmove-export`（0★）、`Arshgill01/t3-agents`（1★）、`devviniciusfmk-sys/grokbot-crew-mcp`（0★）、`MadMaximusJB/holobus`（0★）、`yan412/Meal-Prepping-Grokbots`（0★）、`srosenlund/grok-bot-event-brain`（0★）、`fnewbrough2/memfix`（0★）、`AgentMindCloud/weekly-usage-finisher`（0★）。
+- **其余 77 个未到期仓全扫**：无提前破 10★、归档、更名或 404 仓（`stoyanovvK/grokbot-exodus` 仍 8★、`ethanolivertroy/grok-grc-agent-starter` 仍 6★）。
+
+**4. 两日 6 批 33 个新候选仓核实（进 `recheck.md` +18 仓、并入系列跟踪 3 仓、明确不收 12 仓）**
+- **进 `recheck.md`（+18 仓，均未满 7 天且 <10★，具标准开源许可且直接面向 Grok Bot）**：
+  - 到期 `12-29`（建 12-22，3 仓）：`julewizlab/agent-relay`（Apache-2.0，与 `pawelmical/agent-relay` 同名不同仓，到期比桥差异）、`sammythompson123/latest-in-ai`（MIT，丢链接自装晨报 routine）、`omerleibu/bots-connect`（MIT，Dots ↔ Grok Bot 互唤醒 MCP + 仪表盘，到期与 `bork-inbox`/`holobus`/`botswitchboard`/`botsync` 对比）。
+  - 到期 `12-30`（建 12-22 晚 UTC / 12-23，10 仓）：`viaim-AI/codex-desktop-dispatch`（MIT，中文 README，过线与 `bot-codex-delegate`/`GrokRelay` 互参）、`david2melamed/Night-Shift`（MIT，回答提问：过线归「Routine 与摘要」）、`EnderTidal/conn`（MIT，标 early build 先观察成熟度）、`1leescott/grok-agent-ops`（MIT，3 skill + Slack `#handoffs` + 网盘治理）、`KevinAndSeven/ai-ops-playbook`（代码 MIT / 文档 CC-BY-4.0，回答提问：够格进「多 Bot 团队」）、`fnewbrough2/android-sms-gateway-grokbot`（Apache-2.0，收时须标明读取短信与通知隐私风险）、`tomiwu/streamdeck-status`（MIT，专属 Stream Deck 状态守护进程，过线放「硬件」）、`jrodeiro5/grokbot-cli`（MIT，与 `Nuncio-hq/grokbot-cli` 区分，收时标明 macOS 辅助功能脆弱性）、`idris404/grokbot-discord-bridge`（MIT，到期与已有 Discord 桥对比取舍）、`felipematos/two-gear-ai-automation`（MIT，Grok Bot 为首选适配器且含自愈降档 + 审批队列，到期核与已有 Code Mode 差异）。
+  - 到期 `12-31`（建 12-23 晚 UTC / 12-24，5 仓）：`LexGetDigital/grok-bot-x-scout-mcp`（MIT，AES-256-GCM 加密 ntfy 回调搜 X）、`lim792/grok-changelog-watch`（MIT，作为 `lim792` 系列代表仓，到期核实是否脱离示例数据并一并看 `grok-fact-check-desk`）、`smallsteps-works/grok-bot-engineer`（MIT）、`smallsteps-works/grok-bot-accountant`（MIT，回答提问：先分别观察，到期再定并列或合并介绍）、`yongsoonhong/toastwake`（MIT，到期核实真实 Grok Bot webhook 是否完成实测）。
+- **并入同作者系列跟踪（3 仓，不单拆行）**：回答提问，`BenFrohman/x-draft-queue`（07）、`BenFrohman/relational-invariants-playbook`（08）与 `BenFrohman/dual-sieve-verifier`（09）统一并入已在表的代表仓 `BenFrohman/token-budget-autopilot`（12-27 到期一并核查）。
+- **明确不收（12 仓，均不符合规则 3「和 Grok Bot 直接相关」或为同系列示例重复）**：
+  - `krixi-tech/skill-guardian`（与已拒 `TecSong/skill-scan` 同为通用 Agent Skill 安全审计，`claude=11 / cursor=11 / grokbot=4`）、`kangarooking/lookout`（7★，7 助手通用 Mac 语音派单，Grok Bot 仅其中之一）、`getsentry/agent-recipes`（Sentry 通用配方仓，仅 1/3 面向 Grok Bot）、`PHY041/agent-to-agent-messaging`（README 未提 Grok Bot）、`naps000/agent-room`（通用多厂商 MCP 房间）、`imsai-sh/whats-agent`（8 平台通用 Agent IM 且演示为脚本扮演）、`OscarH30/agent-templates`（明确声明平台无关，Grok Bot 仅提 1 次）、`phancaophuc95-oss/Skills`（回答提问：主体为 Claude/Codex/Cursor 通用 52-skill 汇编，Grok Bot 仅在安装列表并列出现 2 次，按规则 3 不收）、`94smart/send-to-bots`（默认发 Muse 的 4 平台通用邮件派活 CLI）、`zhaohongjun20-creator/handoff-hub`（README 未提 Grok Bot，主体为 T3 Code）、`xjg314/grok-agent-rules-kit`（通用 `PLAN.md`/`STATE.md` 约束工具，Grok Bot 仅顺带提及 1 次）、`lim792/grok-fact-check-desk`（当前仍为空示例数据，由同系列 `grok-changelog-watch` 代表跟踪）。6 批其余没收清单全部同意。
+
+**5. 双语同步、首图、CI 与外部 PR / Issue**
+- `README.md` 与 `README.en.md` 已同步总条目（`252`，9 分区计数 `[6, 25, 97, 50, 17, 11, 21, 10, 15]` 完全一致）、教程数（`563 = 33 + 530`）、最近核实（`2026-12-24`）、🆕 最近更新（留最近 3 行），已运行 `python3 scripts/banner.py` 重出首图（`252 / 10 / 563`）并通过 `--check`。
+- 外部 PR #28（`GBotRanked`）、#26（`b1rdmania` 事前验尸配方）、#23（`awsomebot.com`）、#18（`5dive`）及 Issue #27（`五步上手` 中文译本）、#22（`bot-zhipin` 已收可关）、#20（对应 PR #28）、#16（Fedora rpm 教程）均无新评论或更新，继续待涛哥拍板。
+- 今日为周四，不触发周一的周报串帖与 Release；推送后手动触发 `link-check.yml`。
