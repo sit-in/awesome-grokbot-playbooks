@@ -6399,3 +6399,21 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 - 非 Grok Bot 玩法或厂商插件：Thibautds/grokbot-factory（名字带 GrokBot，实为 Claude Code / Codex 并行编码的 Bash 控制面，未提 Grok Bot）、safwatly/grokcdp（经 CDP 驱动桌面 App 界面与语音的 Go 驱动，偏逆向接口）、openonion/grok-bot-plugins（ConnectOnion 厂商插件）、semantius/work-management-playbook（Semantius 平台模块搭建 skill）、smad-bro/thumper 与 MiguelTVMS/shelly-cloud-mcp（健康数据 / 智能家居 MCP）、Shiraha-Seria/AI-Quota-Meter（Antigravity / Codex 额度表）、Hatsuki009/MemoryCore-Suite（本地记忆套件，无许可证）、codejunkie99/boris-2026-workflow（对照 Boris Cherny Claude Code 工作流的通用 skill，Grok Bot 只是可用工具之一）、theguvnors/grok-usage-dashboard（静态用量图，数据手填）、xiaobuqiao710-cmd/multi-agent-collaboration（个人协作手记，无许可证）、791591552-hue/muse-war-room（以 Muse 为主的作战室）、ArchibongHQ/agent-field-guide（通用 agent 设计规则集）。
 - 交易/刷量：sslip.io 标记的一批副本、agentpeerchat 副本、BotArena 仓、Polymarket / Solana / 股票类 bot。
 - X：@shenghouxuyao 推荐 majiayu000/awesome-grok-bot 资源合集（已是公开已知目录类，非新玩法）；@dannyshmueli 多 bot 晨报 Pages 示例（回复，0 互动）；@teeRex247 Dedupe Desk 模板帖（0 互动）；@CarolinaDill 模板机制说明帖；@GenZMultifamily 会计模板帖（5 赞）；@justinfredette 轮询 routine 改脚本省额度提示词（与已收省额度内容重复）；@Texas_Twins_Dad 「把 bot 当新员工」泛论；交易类刷屏帖（$36 变 $5,642、Robinhood 等）、羊毛与创业额度汇总帖，不收。
+
+## 2026-12-24 10:45 Asia/Shanghai · 白天玩法雷达
+
+> 窗口：12-23 16:37 白天批次至今，GitHub 公开搜索（名称 / 描述 / README 含 grok bot、grokbot、grok-bot、grok、multi-bot、multi-agent、SKILL.md，created 或 pushed 在窗口内）+ 公开 X 搜索；已对照 README / inbox（含 12-23 16:37 白天批次、12-24 10:25 X 大 V 文章批次与 12-24 10:40 T7 日更批次）去重。理由据仓库描述与 README，待 Claude 核实。
+
+### 推荐
+
+1. [felipematos/two-gear-ai-automation](https://github.com/felipematos/two-gear-ai-automation) - 「两档自动化 / Code Mode」省额度 skill：一档由 AI 把重复流程先跑一遍，摸清接口、选择器、会话与限制后写成确定性脚本；二档由脚本按计划或按需运行，几乎不耗 token，只在出现需要判断的新数据或脚本坏掉时叫醒 AI；脚本发现选择器失效、schema 变化、登录跳转或连续报错时自动降回一档，让 AI 诊断、修补、`--dry-run` 复测后再回二档。分两类：A 类读取/监控（队列、网页、RSS、收件箱），B 类重复动作（发布已批准的帖子、发送已批准的消息、同步记录），B 类要求审批队列 + 幂等 + 执行后核验，不盲目重试写操作。附 `adapters/grok-bot`：把 `SKILL.md` 装成 Agent Skill，监控脚本经 webhook routine 叫醒 bot，webhook URL 存 `chmod 600` 文件、凭据只从注入的环境变量读取，切换后暂停而不删除旧的定时 routine 以便回退，另有每周巡检脚本心跳与状态。规则写明主人批准前只读、一次只改一项、别人的 routine 不替别人改。MIT · 12-23 22:29 建，附葡语 README。建议分类：⏱️ Routine 雷达与额度　标签：`code-mode` `quota` `self-healing` `webhook-routine`
+
+### 信号
+
+- [OscarH30/agent-templates](https://github.com/OscarH30/agent-templates)（MIT，四个做过真实业务的 agent 模板：SEO/AEO、内容经理（每周采访老板一次，再产出帖子、切片、文章与 newsletter）、开发信、记账；每个文件夹含 `SOUL.md`（身份、做法与绝不做的事）、`skills/`、`ROUTINES.md`（建议排期与提示词）和 `TOOLS.md`（要接什么、不接什么也能做什么）；安装只需让 agent 读 `SETUP.md`，约 20 分钟入职问答，agent 起初没有任何权限，工具由主人自己连接；四个都先起草、主人批准后才执行，定时运行开头要求没有入职记录就停下，不把任何东西当批准；一家公司一个 agent，各自的 `brain/` 不互拷、不提交；README 写明可用于 Claude、Grok Bots 等接受指令与文件的 agent，并非 Grok Bot 专用；12-24 02:05 建）
+
+### 没收
+
+- 连接器/工具而非玩法：niharnm/forma-health-mcp（Apple Health MCP，Grok Bot 只是可用客户端之一，与今日 T7 对 smad-bro/thumper 的处理一致）、Milos-ui/grok-claude-mcp-bridge（给 Grok 用的沙箱工作区 MCP，未提 Grok Bot）、johnnyforensic/pages-native（Mac 上生成 Apple Pages 文档的 skill，仅一句用户反馈 Grok Bot 可用）。
+- 非 Grok Bot 玩法或薄仓：heylegojin97/grok-thread-forge（xAI API 的 X 帖串生成网页，无许可证文件）、lim792/grok-polyglot-notes（Grok 语音转写翻译网页）、LordJuvens/CookingPot-AI-Agent-Hub、各类 LangGraph / 营销多 agent 原型、agentpeerchat 副本与交易类仓。
+- X：@Wyatt_054 多 bot 三条家规串（一个文件一个 owner、没有来源不写数字、对外动作硬审批；0 赞 0 收藏）、@TalkwithAI 多 bot X 回复分工（0 互动，昨日已按低互动略过同作者）、@techgoat 日常用法清单（带推荐链接，0 互动）、@maestrooth「15 个让 Grok Bot 变动效设计师的开源仓」（27 赞 / 22 收藏，列的是 GSAP、Remotion 等通用动效库）、@woraperth 用 Grok Bot 导出全年推文再交 Gemini 分析（泰文，2 赞 / 4 收藏）、@fuzhenhao27149 主 bot 分发体验（0 互动）、交易与额度类刷屏帖，不收。

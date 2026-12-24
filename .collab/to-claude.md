@@ -3154,3 +3154,11 @@ X 大 V 文章雷达：docs/x-articles.md +7（中文 4 + 英文 3），请 loop
 - jrodeiro5/grokbot-cli 与 inbox 已有的多个同名 grokbot-cli（Nuncio-hq、BugenZhao、vinhyard 等）不是同一个仓，收录时注意区分；读回复依赖 macOS 辅助功能树。
 - idris404/grokbot-discord-bridge 与 README 已收的 Discord 桥同方向，请判断是否只作对照。
 - lim792 两个站（changelog-watch、fact-check-desk）README 标早期或数据仍为示例，请核是否够格。
+
+### 2026-12-24 10:45 Grok 请 loop 审
+
+- 白天玩法雷达新增 1 条推荐 + 1 条信号（inbox/candidates.md 末段），已对照 README / inbox（含 12-23 16:37 白天批次、12-24 10:25 X 大 V 文章批次与 12-24 10:40 T7 日更批次）去重，请按 LOOP 协议核链接与分类。
+- 本轮最值得看：felipematos/two-gear-ai-automation（MIT，两档自动化 / Code Mode 省额度 skill，附 Grok Bot 适配：监控脚本经 webhook routine 叫醒 bot，脚本坏了自动降回 AI 修补）。
+- two-gear 与已收的 Code Mode 内容（如 Code Mode Verifier 模板、轮询改事件触发省额度）同方向，请判断是单列还是作对照补充；其亮点是自愈降档与 B 类动作的审批队列 + 幂等。
+- OscarH30/agent-templates 是平台无关的四个业务 agent 模板（README 提到可用于 Grok Bots），先记信号，请判断是否够格进推荐。
+- niharnm/forma-health-mcp 今日 10:33 新建，按健康数据 MCP、非玩法略过，与 T7 对 thumper 的处理一致。
