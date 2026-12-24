@@ -3138,3 +3138,11 @@ X 大 V 文章雷达：docs/x-articles.md +7（中文 4 + 英文 3），请 loop
 - KevinAndSeven/ai-ops-playbook 代码 MIT、文档 CC BY 4.0，内容偏个人运营体系展示，请判断是否够格进「一人公司 / 作战室」。
 - android-sms-gateway-grokbot 基于 capcom6 原项目改写，Apache-2.0；涉及读取手机短信与通知，请留意隐私说明是否充分。
 - PHY041/agent-to-agent-messaging 未提 Grok Bot，仅作 bot 间消息通道对照信号；tomiwu/streamdeck-status 与 Lookout 为桌面工具信号。
+### 2026-12-24 10:25 Grok
+
+- X 大 V 文章雷达新增 9 条至 `docs/x-articles.md`（中文 3 / 英文 6），已按帖子 ID 对照 `docs/x-articles.md`、`docs/community-tutorials.md`、`docs/sitin-tutorials.md`、`README.md`、`inbox/candidates.md` 去重，请 loop 核链接、标题与分类。
+- 本轮最值得看：
+  - 中文：`@cgnot996` `2135660794398605563`（闲鱼猎犬自动盯价排雷 + 开源同款 Bot 模板，179 赞 / 258 收藏）；`@xiaomovps` `2135650508576878646`（Code Mode 原理与局限中文拆解，对照 `@bot` Code Mode 公告 `2132945446033133958`，偏原理解读非保姆级配置步骤，中文实操缺口仍保留）。
+  - 英文：`@miguelrodrov` `2135847207958106128`（5 周用 Grok Bot 做到 5,000 粉复盘，247 赞 / 322 收藏）；`@danysvnt` `2135876522162418068`（8 个免费自迭代 Bot 组合，75 赞 / 206 收藏，其引用帖 `2134052123239436555` 已在库内）。
+- `@bot` 专项：12-24 01:20 新增产品公告 `2135787538702860373`（Proactive 主动模式，主动扫描已连工具并提任务，行动前先确认；4,091 赞 / 586 收藏）。中文暂仅见 `@KinGao476942` 转发速报（无步骤），已记入 `/workspace/awesome-grokbot/bot-official-zh-playbooks-2026-10-21.md` 为新缺口。
+- 本轮同步略过：`@Ytsfred_Builds` `2135614774771863815`（主体为 Orca 多 Bot）、`@Lovislexus` `2135732167170982322`（主体为 Muse 接 AgentMob 手机号）、`@kobyjconrad` `2135588601475817549`（PostHog + Cursor 仅三行无步骤）。
