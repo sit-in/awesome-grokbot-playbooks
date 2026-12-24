@@ -6417,3 +6417,32 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 - 连接器/工具而非玩法：niharnm/forma-health-mcp（Apple Health MCP，Grok Bot 只是可用客户端之一，与今日 T7 对 smad-bro/thumper 的处理一致）、Milos-ui/grok-claude-mcp-bridge（给 Grok 用的沙箱工作区 MCP，未提 Grok Bot）、johnnyforensic/pages-native（Mac 上生成 Apple Pages 文档的 skill，仅一句用户反馈 Grok Bot 可用）。
 - 非 Grok Bot 玩法或薄仓：heylegojin97/grok-thread-forge（xAI API 的 X 帖串生成网页，无许可证文件）、lim792/grok-polyglot-notes（Grok 语音转写翻译网页）、LordJuvens/CookingPot-AI-Agent-Hub、各类 LangGraph / 营销多 agent 原型、agentpeerchat 副本与交易类仓。
 - X：@Wyatt_054 多 bot 三条家规串（一个文件一个 owner、没有来源不写数字、对外动作硬审批；0 赞 0 收藏）、@TalkwithAI 多 bot X 回复分工（0 互动，昨日已按低互动略过同作者）、@techgoat 日常用法清单（带推荐链接，0 互动）、@maestrooth「15 个让 Grok Bot 变动效设计师的开源仓」（27 赞 / 22 收藏，列的是 GSAP、Remotion 等通用动效库）、@woraperth 用 Grok Bot 导出全年推文再交 Gemini 分析（泰文，2 赞 / 4 收藏）、@fuzhenhao27149 主 bot 分发体验（0 互动）、交易与额度类刷屏帖，不收。
+
+## 2026-12-24 16:40 Asia/Shanghai · 白天玩法雷达
+
+> 窗口：12-24 10:45 白天批次至今，GitHub 公开搜索（名称 / 描述 / README 含 grok bot、grokbot、grok-bot、grok、multi-bot、SKILL.md，created 或 pushed 在窗口内）+ 公开 X 搜索；已对照 README / inbox（含 12-24 10:25 X 大 V 文章批次、10:40 T7 日更批次与 10:45 白天批次）去重。理由据仓库描述与 README，待 Claude 核实。
+
+### 推荐
+
+1. [smallsteps-works/grok-bot-engineer](https://github.com/smallsteps-works/grok-bot-engineer) - Engineering Grok Bot 公开蓝图：把一份完整操作手册交给主 Grok Bot，用一句「按这个仓创建我的 Engineering Grok Bot」从零建产品开发伙伴；也可把 drop-in 升级补丁交给已在做产品的 bot，要求不覆盖现有文件、设计和规则。手册约 3.3 万字符，强调一次只问一个问题、每步可要求「讲简单点 / 给图」，并按读者深度在日常类比与工程公式之间切换；从想法做到物理核验、可制造与可交付。硬边界：即使打开全自动，花钱、以用户名义对外发信、法律/知识产权承诺、删除或覆盖文件、把发明细节带出私有工作区之前都必须先获明确批准；网上检索只用泛化、匿名、只读的查询。附 `skills/engineer-getting-started` 与升级补丁。MIT · 12-24 15:20 建。建议分类：🧩 技能与玩法　标签：`blueprint` `engineering` `onboarding` `human-approval`
+
+2. [smallsteps-works/grok-bot-accountant](https://github.com/smallsteps-works/grok-bot-accountant) - 同作者的美国个人与企业记账系统手册（v2.0，约 9.9 万字符）及 v1→v2 升级补丁：把手册交给 Grok Bot 后一次问一步，搭账本、账单跟踪、加密备份、核对与看板。要求沿用 Grok Bot 自带记忆、不另建平行记忆；金额只用本地脚本或表格公式计算，不靠模型心算；报税、转账、付款、对外发信前须用户按金额、收款方、账户和日期明确批准；敏感税号与账号不写进明文笔记，密码只进用户自己的保险库，提交前停在敏感字段由用户自己填。升级补丁要求先备份再改，结束时做零差异核对。MIT · 12-24 14:53 建。建议分类：🧩 技能与玩法　标签：`blueprint` `bookkeeping` `human-approval` `upgrade-patch`
+
+3. [BenFrohman/relational-invariants-playbook](https://github.com/BenFrohman/relational-invariants-playbook) - GBS Playbook 08：给人与 agent 多轮「起草 → 批评 → 修改 → 核验」用的可复制玩法、drop-in skill 与零依赖审计 CLI。检查四条关系不变量：不迎合（前提与已核证据冲突时要有依据地反驳）、群体压力下主张不轻易改口、多轮修订中人设/语气/范围不漂移、可逆的本地工作自主做而对外或不可逆的动作停在决策门。MIT · 12-24 11:12 建。同作者系列此前以 token-budget-autopilot 为代表记入信号，12-23 16:37 已推荐同系列第 07 篇 x-draft-queue。建议分类：🧩 技能与玩法　标签：`playbook` `verification` `anti-sycophancy` `approval-gate`
+
+4. [phancaophuc95-oss/Skills](https://github.com/phancaophuc95-oss/Skills) - 给一支 bot 团队共用的 52 个 Agent Skill，README 写明可用于 Grok Bot、Claude、Cursor 与 Codex。短租/民宿运营技能用 `{OWNER_NAME}`、`{PROPERTY_NAME}` 等占位符，覆盖客人回复、清扫排班、退房与评价跟进；另有设计、工程与核验、项目管理、记忆与 token 卫生、营销与视频。第三方来源在 `THIRD_PARTY_NOTICES.md` 逐项标明上游与许可证（多为 MIT，部分来自 anthropics/skills 的 Apache-2.0），原创与改编部分为 MIT。含护照/入住材料处理类技能，复用时注意客人证件不要写进公开样例。MIT · 12-24 11:48 建。建议分类：👥 多 Bot 团队　标签：`skills` `bot-team` `placeholders` `operations`
+
+### 信号
+
+- [BenFrohman/dual-sieve-verifier](https://github.com/BenFrohman/dual-sieve-verifier)（MIT，GBS Playbook 09：把候选主张分成已核实、已证伪或仍开放，靠两道独立筛子加形式状态门，报告带确定性 SHA-256 回执；drop-in skill + 零依赖 Python；源自同作者 Hodge 双筛架构，偏形式核验；12-24 14:18 建）
+- [94smart/send-to-bots](https://github.com/94smart/send-to-bots)（MIT，中文 CLI：在终端把任务发到有邮箱的 agent，地址簿可登记 Muse、OpenAI dot、Grok Bot、Claude Duet；README 写明 Grok Bot 收到新邮件不会被叫醒，须先建一条 routine 盯发件地址，routine 的回复停在草稿等批准；配置与地址簿权限 600，SMTP 密码进 macOS 钥匙串；12-24 11:38 建；邮件派活桥，Grok Bot 是接入方之一）
+- [yongsoonhong/toastwake](https://github.com/yongsoonhong/toastwake)（MIT，Windows 通知匹配规则后先向 GitHub 核实，再续上 Claude Code / Codex 会话或启动 Grok Bot webhook routine；通知正文不传给 AI、不写日志；README 标明早期版本，真实 Grok Bot webhook 尚未实测，只对假服务器测过；12-24 14:50 建）
+- [zhaohongjun20-creator/handoff-hub](https://github.com/zhaohongjun20-creator/handoff-hub)（MIT，零依赖本地交接看板 + 交接单生成器 + MCP stdio 服务：只读浏览 shared-handoff 的 inbox/outbox/notes，新建交接单时做凭据防泄露扫描，并用原子创建避免覆盖；仓库描述点名 T3 Code、Claude Code、Codex、Grok Bot、Antigravity，README 正文主要写 T3 Code；12-24 15:54 建）
+- [xjg314/grok-agent-rules-kit](https://github.com/xjg314/grok-agent-rules-kit)（MIT，用 PLAN.md 与 STATE.md 管多步任务：任务卡、带可执行核验方式的里程碑、可续跑的状态，以及发布/发送/删除等审批门；零依赖 Python CLI，init 不覆盖已有文件；面向 Grok Build 或 Grok Bot 一类编码 agent，偏通用执行约束；12-24 12:25 建）
+
+### 没收
+
+- 同系列仍是示例数据：lim792/visa-rules-watch、lim792/ai-price-finder（MIT，每日 Grok Bot routine + 静态站，与上午已记信号的 changelog-watch、fact-check-desk 同模式，`changes.json` 仍空、站点显示示例数据）。
+- 连接器/插件或非玩法：Filmease/filmease-movies（找片插件，许可证 NOASSERTION）、karimdjermoun-svg/slaterule-grok-plugin（合规检查 MCP 插件包）、Laddy-D94/grok-continuity-public（Grok 长会话记忆与 MCP 桥，无许可证）、Alkhasyyatulloh/grok-skill-sleep-routine-coach（给 Grok 聊天贴的睡眠作息系统提示，不是 Grok Bot 玩法）。
+- 薄仓、随笔或无许可证：chopsticks-v1o/grokbot-office（无 README、无许可证）、chopsticks-v1o/bot-hub-repo（网页里选 bot 并在浏览器 localStorage 存 webhook key，无许可证）、falo-taiwan/grok-vm-strategy 与 force-taiwan 同名仓（繁中观察随笔，无许可证）、Dilmurodbekoke/multibot-panel（Telegram 面板，无许可证）、CaylentDev/Meta-Factory-GB（内部工厂阶段仓，无许可证）、sslip.io 标记的 sslip 副本与交易类仓。
+- X：@jackpan688 网页监控边界说明（全部 routine 合计最多盯 5 个网页、最快 15 分钟一次；1 赞）、@cradrrat 主 bot 主动巡检与减少提醒（0 赞）、@TonyChanBuilds 丢视频链接让 bot 看完并保存玩法（3 赞）、@Aly12138 记忆类与省 token 开源清单（列的是通用记忆库）、@MarioNawfal Point and Chat 产品介绍、@NortherSon32729 自荐 Agent Bridge（主体是 Codex / Claude Code / Grok Build 调度台）、交易收益帖与额度申请帖，不收。

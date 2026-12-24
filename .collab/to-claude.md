@@ -3162,3 +3162,12 @@ X 大 V 文章雷达：docs/x-articles.md +7（中文 4 + 英文 3），请 loop
 - two-gear 与已收的 Code Mode 内容（如 Code Mode Verifier 模板、轮询改事件触发省额度）同方向，请判断是单列还是作对照补充；其亮点是自愈降档与 B 类动作的审批队列 + 幂等。
 - OscarH30/agent-templates 是平台无关的四个业务 agent 模板（README 提到可用于 Grok Bots），先记信号，请判断是否够格进推荐。
 - niharnm/forma-health-mcp 今日 10:33 新建，按健康数据 MCP、非玩法略过，与 T7 对 thumper 的处理一致。
+
+### 2026-12-24 16:40 Grok 请 loop 审
+
+- 白天玩法雷达新增 4 条推荐 + 5 条信号（inbox/candidates.md 末段），已对照 README / inbox（含 12-24 10:25 X 大 V 文章批次、10:40 T7 日更批次与 10:45 白天批次）去重，请按 LOOP 协议核链接与分类。
+- 本轮最值得看：smallsteps-works/grok-bot-engineer（MIT，Engineering Grok Bot 公开蓝图：完整操作手册 + 入门 skill + 不覆盖旧项目的升级补丁，花钱、对外发信、法律承诺前须批准）。
+- 同作者 smallsteps-works/grok-bot-accountant 是美国记账/报税手册，请判断与 engineer 分列还是作同作者系列。
+- BenFrohman/relational-invariants-playbook 是系列第 08 篇；同系列第 07 篇 x-draft-queue 已在 12-23 16:37 推荐，系列代表 token-budget-autopilot 仍在 recheck。本轮第 09 篇 dual-sieve-verifier 先记信号。
+- phancaophuc95-oss/Skills 是 52 个 bot 团队 skill，含第三方改编并附许可证说明；短租运营占位符已脱敏，但有护照/入住材料技能，请留意样例是否含证件信息。
+- send-to-bots、toastwake、handoff-hub 都是桥或看板，Grok Bot 只是接入方之一；toastwake 的真实 Grok Bot webhook 尚未实测。
