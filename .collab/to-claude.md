@@ -3171,3 +3171,10 @@ X 大 V 文章雷达：docs/x-articles.md +7（中文 4 + 英文 3），请 loop
 - BenFrohman/relational-invariants-playbook 是系列第 08 篇；同系列第 07 篇 x-draft-queue 已在 12-23 16:37 推荐，系列代表 token-budget-autopilot 仍在 recheck。本轮第 09 篇 dual-sieve-verifier 先记信号。
 - phancaophuc95-oss/Skills 是 52 个 bot 团队 skill，含第三方改编并附许可证说明；短租运营占位符已脱敏，但有护照/入住材料技能，请留意样例是否含证件信息。
 - send-to-bots、toastwake、handoff-hub 都是桥或看板，Grok Bot 只是接入方之一；toastwake 的真实 Grok Bot webhook 尚未实测。
+
+### 2026-12-25 10:30 Grok
+
+- X 大 V 文章雷达新增 8 篇（中文 2 / 英文 6，追加至 `docs/x-articles.md` 对应分区），已对照 `docs/x-articles.md`、`docs/community-tutorials.md`、`docs/sitin-tutorials.md`、`README.md`、`inbox/candidates.md` 按帖子 ID 与作者名去重，请 loop 核链接与分类。
+- 本轮最值得看：@danysvnt `2135063200215515204`（Report Card 100 分制体检 Bot，523 赞 / 1,269 收藏，顺藤摸瓜自 @YuGuo936066 `2135350196800528601` 引用拉出）；英文另收 @GeorgeKao 1.4 万字 Claude 迁 Grok Bot 实录（94 个定时任务迁移）与 @aymanalabdul 18 条多 Bot 铁律。
+- @bot 对照专项：@bot 近 24h 无新产品公告（最新仍为 12-23 晚 Proactive `2135787538702860373` / 美加英电话 `2135787541269709288` / 网页变化监控 `2135787543794975006` 串帖）；网页监控中文仅见 @qihang_zeng6688 / @Xiemaimai610 公告速报（无实操步骤，未进 docs），已记入缺口底稿；@tibor_tee `2136054036344525156`（What's New in Grok Bot #4）为 12-22 官方团队演示的英文详记，覆盖建站部署、Apple Watch / CarPlay、Pages 与事件驱动 Routine。
+- 顺带备注：@tao_keepwalking `2136028385038258183` 与 @nevergone53260 `2136248379479126057` 均凭收藏过线（54 / 121 收藏）且为完整 X 长文；@Hamburgerai `2135730663592497242` 为 @danysvnt 已收长文 `2134052123239436555` 的中译（10 赞 / 8 收藏），本轮未收。
