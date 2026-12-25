@@ -6476,3 +6476,25 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 - 插件、用量面板或厂商包，不是可复用玩法：oposto-app/Oposto（社媒排期插件）、rahilp/second-brain-plugin-grok（接到自建 Second Brain 的连接插件）、clebervisconti 的 Meraki / Splunk 连接器（许可证 NOASSERTION）、igorl-commits/inline-english-coach（英语纠错插件，MITNC）、Romstar/dripdm-mcp、JeffQue-Duino/agent-token（Windows 用量面板）、semantius/csm-playbook 与 task-management-playbook（平台模块 skill，与此前对 work-management-playbook 的处理一致）、hiddendemand/comment-gold（YouTube 评论需求 skill，正文导向作者目录和预约）。
 - 通用或偏题：jensenW-be/persona-mag（通用人设弹匣，只附一个「类 Grok Bot」示例）、Gipppp121/grok-zero（免费使用 Grok 的清单与终端演示，不是 Grok Bot 玩法）、hoppefamily/agent-handoff（一次性网页交接，未点名 Grok Bot）、M1000coder 一批 19-agent 组织导出仓（通用规划器）、vincentdevhub/protobot（README 几乎为空）、charlesskidd 的 arsip 仓、邀请页和交易类副本。
 - X：@teeRex247 Contractor Front Desk 模板（0 互动）、@realgrokbotguy 早间简报 routine 提示词（1 赞，与已有晨报类重复）、@vartekxx 省额度要点（5 赞 / 7 收藏，与已收省额度内容重复）、@grok 说明官方模板库在 Bot Marketplace（产品说明，不是新玩法）、@leonfu2012 评论「8 个自我进化模板」不宜全装（0 互动）、交易收益帖、额度与羊毛汇总帖，不收。
+
+## 2026-12-25 16:34 Asia/Shanghai · 白天玩法雷达
+
+> 窗口：12-25 10:38 T7 日更批次至今（上午白天雷达未另开批次），GitHub 公开搜索（名称 / 描述 / README 含 grok bot、grokbot、grok-bot、multi-bot、SKILL.md、x.ai/bot、grok routine / playbook / template，created:>=2026-12-24，另查 pushed:>=2026-12-25 的更新）+ 公开 X 搜索；已对照 README / inbox（含 12-24 白天两批、12-25 10:38 T7）与 12-25 10:30 X 大 V 文章批次去重。理由据仓库描述与 README，待 Claude 核实。
+
+### 推荐
+
+1. [MikeReining/x-tools](https://github.com/MikeReining/x-tools) - 免费 X 增长工具箱，其中两个文件夹是给 Grok Bot 的一条消息安装配方。Connector：找出在 X 上提出想认识的人，读对方简介，起草一条讲共同点的短回复，由用户点 Reply 或 Discard；每天检查四次，上一批还没处理完就不发新一批，离开一周会等待。它刻意只用一个 Bot、不跟别的 Bot 互发消息，规矩和运行步骤放在文件里而不是聊天记忆里，并用 check.py 卡住长度、链接、每天 20 张回复卡和 10 条链接的上限。Optimizer：每天早上读自己的帖子，用中位数而不是平均数判断哪类内容有效，把超过中位数 5 倍的帖子单列为偶然爆款，每周只试一个改动；免费档只看公开数字，Pro 档用自己的 X 开发者应用读本人帖子。README 写明这些工具不会替用户发帖、回复或关注。MIT · 12-05 01:38 建，12-25 14:49 推送，此前各批未记。建议分类：🧩 技能与玩法　标签：`x-growth` `draft-only` `routine` `usage-thrift`
+
+2. [ZendoFlow/dungeon-master-bot](https://github.com/ZendoFlow/dungeon-master-bot) - 单插件的 Grok Bot / Cursor 软件团队负责人：一个席位兼任 Bot Doctor、Team Lead、Engineering Lead、Scrum Master 和 Product Manager。每张工单拆给三个互不共享上下文的工人：SWE 负责实现，ARCH 独立评审，QA 独立核验；构建者不能批准、合并或把自己的活标成完成。开工前要有 Product Manager 批准的 Ready Lock；只有当前 head 上两道门都通过且 CI 为绿才合并。按风险分级：L4 以及账单、凭据、对外消息、生产数据交给指定的人类批准人，并附上确切 head SHA。花钱、签字、删除生产数据、force-push 或向团队外发消息，须所有者批准。附 bootstrap skill、三角色 brief、Ready Lock 与产品文档模板、默认可关闭的 routine 模板和安装核验脚本。pstack 是另仓的 MIT 插件，不打包在本仓。MIT · 12-22 06:58 建，12-25 13:19 推送。此前 12-22 没收的是另一作者 ZendoHealth/dungeon-master-bot。建议分类：👥 多 Bot 团队　标签：`team-lead` `review-gate` `human-approval` `plugin`
+
+### 信号
+
+- [charlesdegen/tesla-custom-wrap-skill](https://github.com/charlesdegen/tesla-custom-wrap-skill)（MIT，Grok Bot / Cursor skill 加命令行工具：下载 Tesla 官方 Paint Shop 模板，把图片或设计概念转成合规车衣 PNG，校验格式、尺寸、体积、文件名和遮罩对齐，并出对照预览。车衣只用于车机 3D 展示，不是实体贴膜。场景窄，但是完整可复用 skill；12-25 13:56 建）
+- [jay801224/agent-council-relay](https://github.com/jay801224/agent-council-relay)（MIT，Telegram 群经 Google Apps Script 收 webhook，任务写成 Google Drive 上的 Markdown 队列，再由本机 CLI 或云端 agent 取走，结果回写后发回群里。各 agent 不必各自保存 Telegram Bot Token；webhook secret 为空或不匹配则拒绝，进出消息会扫描常见凭据形态。描述点名 Claude Code、Codex、Grok Bot、MUSE 等，Grok Bot 是接入方之一；12-25 14:09 建）
+
+### 没收
+
+- 插件、展示或成品站，不是可复用玩法：indexnetwork/grok-plugin（Index Network 的 Grok Bot 插件，OAuth 接 MCP，并建 webhook 事件 routine 与早上 08:00 简报 routine；厂商接入包）、newfireice-cyber/semaklink-my（马来西亚诈骗链接检查站，部署在 apps.grok.bot，不是 Bot 玩法）、stvlynn/pico-grok-xr（PICO WebXR 控制台，README 写明演示由脚本提供、尚未真机录制，无许可证）、sagezhzhz/agent-hub（桌面会话状态看板）、felix4g/DayBreak（本机多助手办公室界面，无许可证）。
+- 无许可证或薄仓：dandanbot1/grok-bot-skills（CLI 编码/聊天与 Notion 行程 skill，无许可证）、Glurby/obsidian-vault-grok（无 README）、nbarshain/grok-interface（会话分栏界面，无许可证）、bertcules/daily-cycle-grok-bots（应用更新下载仓）、tiennguyenoff/Video-POD-Grok-Bot（此前已 Skip）。
+- 副本、替代品或偏题：agentpeerchat 多个副本（上游 AgenticsWorks/AgentPeerChat 已在 README）、conrader/swarmhub 与 lihuibit/pi-roam-workbench（替代品或 Pi 工作台）、JiaCanZB/ai-media-ops（自媒体运营中枢，无许可证，Grok Bot 只是并列工具之一）、Kneba/vercel-agentic-onboarding-test（一次性上手实测报告）、交易看板与 make.fun 交易仓。
+- X：@Texas_Twins_Dad 讲 35+ Bot 的四步（给目标、纠正一次并说记住、把有效做法存成 skill；9 赞 / 13 收藏），同作者团队帖已在 x-articles，本雷达不写入 docs；@thisleon12 用户反馈分工长文、@grokbot_studio 日文 skill 说明、@Omnirexis 把风格规则存成 skill（0 互动）、@darrell_tw_ 用量拆解截图、省额度转述、模板转发、交易收益帖和羊毛帖，不收。

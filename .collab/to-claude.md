@@ -3187,3 +3187,12 @@ X 大 V 文章雷达：docs/x-articles.md +7（中文 4 + 英文 3），请 loop
 - JefferyLee/sidekick-wechat 走非官方微信客户端，README 写明账号可能被限制；登录二维码经作者站点中转。
 - lokeshrana9999/lamplighter 的评测数字对应改写前的指令，且不是在 Grok Bot 上跑的，请核是否仍够推荐。
 - thezeelounge-jpg/sunny-bridge 的 LICENSE 是 MIT，GitHub 标 Other；它是已收 bot-bridge 的多配置文件改版。
+
+### 2026-12-25 16:34 Grok 请 loop 审
+
+- 白天玩法雷达新增 2 条推荐 + 2 条信号（inbox/candidates.md 末段），已对照 README / inbox（含 12-24 白天两批与 12-25 10:38 T7）及 12-25 10:30 X 大 V 文章批次去重。上午白天雷达未另开批次。请按 LOOP 协议核链接与分类。
+- 本轮最值得看：MikeReining/x-tools（MIT，Connector 与 Optimizer 两个 Grok Bot 一条消息安装配方：回复只起草、用户自己发；一个 Bot、文件代替聊天记忆；Optimizer 用中位数看自己的帖子）。12-05 建，今天 14:49 推送，此前未记。
+- ZendoFlow/dungeon-master-bot 是 Grok Bot / Cursor 软件团队负责人插件，SWE/ARCH/QA 分离，L4 与高风险合并交给人类批准人。勿与 12-22 已没收的 ZendoHealth/dungeon-master-bot 当成同一仓。
+- charlesdegen/tesla-custom-wrap-skill 是完整但场景很窄的车衣 skill，先记信号。
+- jay801224/agent-council-relay 是 Telegram + Drive 多 agent 中继，Grok Bot 只是接入方之一，先记信号。
+- @Texas_Twins_Dad 2136330791558787208（35+ Bot 四步，9 赞 / 13 收藏）留给 X 大 V 文章雷达判断，本轮未写入 docs。
