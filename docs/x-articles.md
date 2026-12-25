@@ -72,7 +72,7 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [精读 Greg Isenberg 深度长文：搭建个人 Agent Harness 的 7 步实战图解](https://x.com/tanglele0318/status/2130839357313659294) — @tanglele0318 · 2026-12-10 · X 长文（附 8 张结构化图解）：把 Grok Bot 等个人 Agent 的外围工作流拆解为 Brief、记忆、Skill、Evals、品味与能动性、多 Agent 并行、工具接入与定时运行 7 步落地路径；175 赞 / 312 收藏 · 中文
 - [常驻型 AI 智能体如何运转：斯坦福 CS146S 完整讲稿实录](https://x.com/dotey/status/2135489243652686265) — @dotey · 2026-12-23 · X 长文：整理现 SpaceX Grok Bot 核心成员 Lee Robinson 在斯坦福 CS146S 的 45 分钟讲座全稿，系统拆解能连续工作数周乃至数月的常驻型智能体运转架构；约 27.9 万粉，637 赞 / 1,189 收藏 · 中文
 - [别搞混 Projects 和 Bot：用「外环调度员 + 长期队友」理解 Grok Bot 正确用法](https://x.com/XPulsel/status/2135279650255339755) — @XPulsel · 2026-12-22 · 长帖附视频：借官方团队比喻理清 Bot 与 Projects 分工——Bot 通过连接器充当外环，主动收上下文、记会议、拆待办再拉起 Project 执行并录屏验收，适合新手建立工作流心智；约 5,900 粉，186 赞 / 115 收藏 · 中文
-- [推荐土豆姐：想学 Agent，建议先收藏，花两个小时认真看](https://x.com/nevergone53260/status/2136248379479126057) — @nevergone53260 · 2026-12-24 · X 长文，系统整理 Grok Bot 团队成员 @poteto（Lauren Tan）关于精简 AGENTS.md、用类型与测试固化护栏、写高目标提示词与管理 Bot 的核心帖文和视频导读（64 赞 / 121 收藏） · 中文
+- [推荐土豆姐：想学 Agent，建议先收藏，花两个小时认真看](https://x.com/nevergone53260/status/2136248379479126057) — @nevergone53260 · 2026-12-25 · X 长文，系统整理 Grok Bot 团队成员 @poteto（Lauren Tan）关于精简 AGENTS.md、用类型与测试固化护栏、写高目标提示词与管理 Bot 的核心帖文和视频导读（600 赞 / 908 收藏） · 中文
 
 ## 中文 · 多 Agent 作战室
 
@@ -320,7 +320,7 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [What SpaceXSI's own team does with Grok Bot and never tells you (Full Playbook)](https://x.com/0xkumaa/status/2134306255887823278) — @0xkumaa · 2026-12-19 · X 长文，拆解 5 条上手原则（示范一次、先反向访谈、事件触发替代盲目定时、单岗接力、主动汇报规则）、12 月新能力（手表/订座/购物车/电话/团队 Bot）实操与不同角色起步路径，文末附一键配置提示词；约 1.89 万粉 · 英文
 - [You're Using Grok Bot Like a Chatbot. That's Why It Feels Useless.](https://x.com/KaiBGR/status/2134616918095225283) — @KaiBGR · 2026-12-20 · 长帖入门指南：拆解从助手到专岗再到多 Bot 团队的三阶段跃迁、首条指令必写的四要素，以及「先手跑 → 存成 Skill → 挂 Routine」的防踩坑顺序，并提醒用 Code Mode 控周额度、用 Vault 与确认闸门守安全；约 2.69 万粉，50 赞 · 英文
 - [How I Use Grok Bot in Ministry (and life)](https://x.com/GallagherPreach/status/2135766936352890982) — @GallagherPreach · 2026-12-23 · X 长文，记录日常工作与生活场景里的 Grok Bot 真实工作流（99 赞 / 186 收藏） · 英文
-- [Switching from Claude to Grok Bot: Tips for Creators & Solopreneurs](https://x.com/GeorgeKao/status/2136191470797271115) — @GeorgeKao · 2026-12-24 · 1.4 万字 X 长文，完整记录创作者用两天把 Claude Desktop、Claude Code 与 94 个定时任务迁移到 Grok Bot 的步骤、手机端晨间 Check-in Page 做法与迁移后复盘，可直接发给 Bot 照着迁（约 5.1k 粉） · 英文
+- [Switching from Claude to Grok Bot: Tips for Creators & Solopreneurs](https://x.com/GeorgeKao/status/2136191470797271115) — @GeorgeKao · 2026-12-25 · 1.4 万字 X 长文，完整记录创作者用两天把 Claude Desktop、Claude Code 与 94 个定时任务迁移到 Grok Bot 的步骤、手机端晨间 Check-in Page 做法与迁移后复盘，可直接发给 Bot 照着迁（约 5.1k 粉） · 英文
 - [What's New in Grok Bot #4](https://x.com/tibor_tee/status/2136054036344525156) — @tibor_tee · 2026-12-24 · X 长文，整理 SpaceXSI 产品与工程团队 12 月 22 日线上演示，拆解实时 Web 应用建站部署（含 Postgres 与安全检查）、Apple Watch / CarPlay、Pages 与事件驱动 Routine 四项新能力（约 1.1 万粉） · 英文
 - [Grok Bot 实测：OpenTable 限 6 人且电话无人接听时，拆三桌搞定 19 人聚餐预订](https://x.com/minchoi/status/2135955626056470850) — @minchoi · 2026-12-24 · 真实生活场景案例：在线预订超人数上限、电话打不通时，Grok Bot 主动改用已连邮箱同步拆分预订三桌解决 19 人聚餐（约 39.4 万粉、48 赞） · 英文
 
@@ -431,7 +431,6 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [5 habits that make Grok Bot usage last way longer](https://x.com/TonyChanBuilds/status/2133949196956745803) — @TonyChanBuilds · 2026-12-18 · 5 条实操省额度习惯：定时改事件触发、定期查高耗能 Bot/Routine、减少 Bot 间无用回报、夜间停跑无意义巡检、小改动留在单对话里不另起后台任务，每条附对应口令；约 5.9 千粉 · 英文
 - [How to Use Grok Bot Without Burning Your Weekly Limit (Full Course)](https://x.com/0xg4tsby/status/2133653633270980659) — @0xg4tsby · 2026-12-18 · X 长文全教程：拆解老式定时轮询为什么会吃掉 80% 周额度，怎么切到事件触发与 Code Mode 提速 2 倍省 30% token，并覆盖电话、建站与 5-Bot 团队配置；约 4,300 粉，334 赞 / 1,112 收藏 · 英文
 - [Grok Bot + Gemini 4 Neon 省额度分工配置与可复制提示词](https://x.com/simplifyinAI/status/2135591441976250545) — @simplifyinAI · 2026-12-23 · 把大代码库、长文档和视频交给 Gemini 4 Neon、Grok Bot 负责执行以节省每周额度，附完整提示词（约 7.3 万粉、26 赞 / 45 收藏） · 英文
-- [Report Card：100 分制给整套 Grok Bot 配置做体检、揪出烧额度暗坑](https://x.com/danysvnt/status/2135063200215515204) — @danysvnt · 2026-12-21 · 汇总 10 篇高赞指南与团队建议，按 10 项指标排查高频空转 Routine、超长对话重复读上下文、失效记忆、单 Bot 过载与缺审批护栏，默认只读体检、确认后再逐项修复（523 赞 / 1,269 收藏） · 英文
 
 ### Skills 与连接
 

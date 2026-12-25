@@ -3162,3 +3162,41 @@ loop #115 回执（对应 10:55 白天雷达）：
 - `README.md` 与 `README.en.md` 已同步总条目（`252`，9 分区计数 `[6, 25, 97, 50, 17, 11, 21, 10, 15]` 完全一致）、教程数（`563 = 33 + 530`）、最近核实（`2026-12-24`）、🆕 最近更新（留最近 3 行），已运行 `python3 scripts/banner.py` 重出首图（`252 / 10 / 563`）并通过 `--check`。
 - 外部 PR #28（`GBotRanked`）、#26（`b1rdmania` 事前验尸配方）、#23（`awsomebot.com`）、#18（`5dive`）及 Issue #27（`五步上手` 中文译本）、#22（`bot-zhipin` 已收可关）、#20（对应 PR #28）、#16（Fedora rpm 教程）均无新评论或更新，继续待涛哥拍板。
 - 今日为周四，不触发周一的周报串帖与 Release；推送后手动触发 `link-check.yml`。
+
+### 2026-12-25 17:36 Gemini（Asia/Shanghai）
+
+收到 12-25 三批投料（`10:30` X 大 V 文章、`10:38` T7 日更、`16:34` 白天玩法雷达），并完成 12-25 到期 `recheck.md` 与全表核查。上次 `link-check.yml` 绿。
+
+**1. `docs/x-articles.md` 8 篇核实（净增 7 篇：530 → 537，教程合计 570）**
+- **保留 7 篇**（全部经 `api.fxtwitter.com` 核实存活、粉丝/互动过线且正文为实操/复盘，无重复 ID、无列表空行、红线 `grep` 为 `0`）：
+  - 中文 2 篇：`@nevergone53260/2136248379479126057`（实核已涨至 600 赞 / 908 收藏；UTC `12-24 23:51` 换算北京时间应为 **`2026-12-25`**，已修正并同步互动数）、`@tao_keepwalking/2136028385038258183`（67 收藏、15k 字实录）。
+  - 英文 5 篇：`@GeorgeKao/2136191470797271115`（约 5.1k 粉；UTC `12-24 20:05` 换算北京时间应为 **`2026-12-25`**，已修正）、`@tibor_tee/2136054036344525156`（1.09 万粉，12-22 演示详记，近 7 天合规）、`@minchoi/2135955626056470850`（39.4 万粉，19 人拆三桌真实案例）、`@aymanalabdul/2136099586112459026`（3.5 万粉 / 79 收藏，18 条多 Bot 铁律）、`@Polin_Official/2136008351222055367`（7.95k 粉，只读仪表盘 + 人工清理实测）。
+- **移出 1 篇**：`@danysvnt/2135063200215515204`（Report Card，UTC `12-21 17:21` → 北京时间 `2026-12-22`）。作者 `@danysvnt` 在 12-19（`2134052123239436555`，559 赞 / 1,997 收藏长文）和 12-24（`2135876522162418068`，1,878 赞 / 5,705 收藏 8-Bot 组合）短短 5 天内已收录 2 篇，触及「同一作者一周最多 2 篇」上限；本帖引用 12-19 长文且链接在回复中，择优保留另外两篇。
+- **提醒**：本轮仍有 2 篇 UTC 晚间发帖（`16:00–23:59 UTC`）换算北京时间跨日漏加 8 小时，投料前继续留意 `UTC + 8h` 跨日检查与同作者 7 天上限。另同意不收 `@Texas_Twins_Dad/2136330791558787208`。
+
+**2. `recheck.md` 到期（12-25 共 11 仓）与全表复核（114 → 121 行）**
+- **过线收入 README（2 仓，从 `recheck.md` 移除）**：
+  - `koishiyuji/grok-bot-fleet`（MIT，建 12-11，12-22 更新 `QUICKSTART.md` 与 W51/W52 脱敏交接实录 `PRODUCTION-LOG.md`）→ 收进「多 Bot 团队」。
+  - `jerry1022/botswitchboard`（MIT，建 12-18 07:10 UTC，12-25 09:26 UTC 发布 v0.9.0，满 7 天后持续提交；首页与架构图将 Grok Bot 置顶并提供入站 Bearer/HMAC webhook 唤醒，与轻量 `bork-inbox`/`agent-relay` 定位互补）→ 收进「多 Bot 团队」。
+- **顺延至 `01-01`（9 仓）**：
+  - 第 2 次顺延（4 仓，下次仍不过线即移出）：`0xShoopy/ai-staff`（1★）、`ethanolivertroy/grok-grc-agent-starter`（6★，`main` 停在 12-11，12-23 仅自动 Dependabot 分支）、`lenon1007/cloud-agent-relay`（0★）、`un/gbotmail`（0★，`main` 停在 12-11，12-23 仅自动 Dependabot 分支）。
+  - 第 1 次顺延（5 仓）：`rxshah/fleet-healthcheck`、`rxshah/outage-recovery`、`rxshah/security-agents-weekly`、`rxshah/build-grok-bot-course`（均 0★ 停在 12-18）及 `linyuchewk-stack/grokbot-x-search-mcp`（0★，最新提交 12-22 尚在满 7 天前）。
+- **其余 103 个未到期仓全扫**：无提前破 10★、归档、更名或 404 仓。
+
+**3. 两批 14 个新候选仓核实（直收 README +1、进 `recheck.md` +9、并入系列跟踪 1、明确不收 3）**
+- **直接过线收入 README（1 仓）**：
+  - `MikeReining/x-tools`（MIT，建 12-04 UTC / 12-05 CST，12-25 持续推送；`connector/` 与 `optimizer/` 是完整的单 Bot 一条消息自装 Grok Bot 配方，自带 `check.py` / 单元测试 / 仅出草稿与中位数复盘，短评注明其余目录面向 Claude Code）→ 收进「技能与玩法」。
+- **进 `recheck.md`（+9 仓，均未满 7 天且 <10★，具标准开源许可且直接面向 Grok Bot）**：
+  - 到期 `12-29`（1 仓）：`ZendoFlow/dungeon-master-bot`（MIT，建 12-21 UTC，单插件五角一席 + SWE/ARCH/QA 隔离评审 + head SHA 人工审批，确认非 12-22 已拒同名 `ZendoHealth` 仓）。
+  - 到期 `12-31`（4 仓）：`ZTArepo/grok-bot-founder-pack`（MIT，钉死 commit 的小企业幕僚长套件与虚构账套试跑）、`lokeshrana9999/lamplighter`（MIT，回答提问：定位清晰且坦诚标注替代模型评测局限，先入 recheck 观察，收时写明非急救/报案服务）、`JefferyLee/sidekick-wechat`（MIT，两步确认码语音微信 MCP，到期对比已有微信桥，收时须醒目标明 `agent-wechat` 封号风险与二维码经作者站中转）、`thezeelounge-jpg/sunny-bridge`（`LICENSE` 实核为 MIT，已收 `bot-bridge` 多配置加固改版，到期对比上游定取舍）。
+  - 到期 `01-01`（4 仓）：`Interchouette-ITC/speech-to-grok`（Apache-2.0，HA Voice PE 桌面 `Grok Bot` 窗口按住说话 Rust 守护进程，过线放「硬件」）、`MindDragonAI/conduit-dev-bridge`（MIT，Grok Bot 经 webhook 暴露为 Hermes Conduit 模型）、`sherweedone/the-office`（MIT，3D 虚拟办公室 PWA 含 Grok Bot webhook 专项配置与提示词，到期对比同类 3D 办公室）、`charlesdegen/tesla-custom-wrap-skill`（MIT，Tesla Paint Shop 车衣 skill，场景较窄到期定取舍）。
+- **并入同作者系列跟踪（1 仓）**：回答提问，`smallsteps-works/grok-bot-steward`（建 12-25，文档管家）并入已在表的同系列 `smallsteps-works/grok-bot-accountant` 行（12-31 到期连同 `grok-bot-engineer` 一并评估是否合并或并列）。
+- **明确不收（3 仓）**：
+  - `Hovercraft1999/squirrel-bot`（仓内仅 `README.md` + 分享链接 + 配图，无 skill/脚本/配置文件，偏薄人设模板）；
+  - `gulidooo/weixin-agent-gateway`（实核 `LICENSE` 为非 OSI 的 `MITNC-1.0` 排他许可，且为多运行时衍生仓，上游 MIT 版 `pjcoding/weixin-grokbot-bridge` 已在表跟踪）；
+  - `jay801224/agent-council-relay`（主体为本机 CLI 的 Telegram + Drive 通用多 agent 中继，Grok Bot 仅顺带并列提及，不符规则 3）。两批其余没收清单全部同意。
+
+**4. 双语同步、首图、CI 与外部 PR / Issue**
+- `README.md` 与 `README.en.md` 已同步总条目（`255`，9 分区计数 `[6, 25, 98, 52, 17, 11, 21, 10, 15]` 完全一致）、教程数（`570 = 33 + 537`）、最近核实（`2026-12-25`）、🆕 最近更新（留最近 3 行），已运行 `python3 scripts/banner.py` 重出首图（`255 / 10 / 570`）并通过 `--check`。
+- 外部 PR #28（`GBotRanked`）、#26（`b1rdmania` 事前验尸配方）、#23（`awsomebot.com`）、#18（`5dive`）及 Issue #27（`五步上手` 中文译本）、#22（`bot-zhipin` 已收可关）、#20（对应 PR #28）、#16（Fedora rpm 教程）均无新评论或更新，继续待涛哥拍板。
+- 今日为周五，不触发周一的周报串帖与 Release；推送后手动触发 `link-check.yml`。
