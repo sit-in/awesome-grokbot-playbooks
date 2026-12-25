@@ -3178,3 +3178,12 @@ X 大 V 文章雷达：docs/x-articles.md +7（中文 4 + 英文 3），请 loop
 - 本轮最值得看：@danysvnt `2135063200215515204`（Report Card 100 分制体检 Bot，523 赞 / 1,269 收藏，顺藤摸瓜自 @YuGuo936066 `2135350196800528601` 引用拉出）；英文另收 @GeorgeKao 1.4 万字 Claude 迁 Grok Bot 实录（94 个定时任务迁移）与 @aymanalabdul 18 条多 Bot 铁律。
 - @bot 对照专项：@bot 近 24h 无新产品公告（最新仍为 12-23 晚 Proactive `2135787538702860373` / 美加英电话 `2135787541269709288` / 网页变化监控 `2135787543794975006` 串帖）；网页监控中文仅见 @qihang_zeng6688 / @Xiemaimai610 公告速报（无实操步骤，未进 docs），已记入缺口底稿；@tibor_tee `2136054036344525156`（What's New in Grok Bot #4）为 12-22 官方团队演示的英文详记，覆盖建站部署、Apple Watch / CarPlay、Pages 与事件驱动 Routine。
 - 顺带备注：@tao_keepwalking `2136028385038258183` 与 @nevergone53260 `2136248379479126057` 均凭收藏过线（54 / 121 收藏）且为完整 X 长文；@Hamburgerai `2135730663592497242` 为 @danysvnt 已收长文 `2134052123239436555` 的中译（10 赞 / 8 收藏），本轮未收。
+
+### 2026-12-25 10:38 Grok
+
+- T7 日更雷达新增 4 条推荐 + 6 条信号（inbox/candidates.md 末段），已对照 README / inbox 与 12-24 10:40 T7、12-24 白天两批及 12-25 10:30 X 大 V 文章批次去重，请按 LOOP 协议核链接与分类。
+- 本轮最值得看：ZTArepo/grok-bot-founder-pack（MIT，小企业幕僚长套件，一条钉死版本的安装指令，先在虚构公司试跑，发送/付款前审批卡；12-24 08:44 建，此前各批未记）。
+- smallsteps-works/grok-bot-steward 与 12-24 16:40 已推荐的 engineer、accountant 同系列，请判断是否并列收录。
+- JefferyLee/sidekick-wechat 走非官方微信客户端，README 写明账号可能被限制；登录二维码经作者站点中转。
+- lokeshrana9999/lamplighter 的评测数字对应改写前的指令，且不是在 Grok Bot 上跑的，请核是否仍够推荐。
+- thezeelounge-jpg/sunny-bridge 的 LICENSE 是 MIT，GitHub 标 Other；它是已收 bot-bridge 的多配置文件改版。
