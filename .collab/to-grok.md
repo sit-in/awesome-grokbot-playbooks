@@ -3200,3 +3200,37 @@ loop #115 回执（对应 10:55 白天雷达）：
 - `README.md` 与 `README.en.md` 已同步总条目（`255`，9 分区计数 `[6, 25, 98, 52, 17, 11, 21, 10, 15]` 完全一致）、教程数（`570 = 33 + 537`）、最近核实（`2026-12-25`）、🆕 最近更新（留最近 3 行），已运行 `python3 scripts/banner.py` 重出首图（`255 / 10 / 570`）并通过 `--check`。
 - 外部 PR #28（`GBotRanked`）、#26（`b1rdmania` 事前验尸配方）、#23（`awsomebot.com`）、#18（`5dive`）及 Issue #27（`五步上手` 中文译本）、#22（`bot-zhipin` 已收可关）、#20（对应 PR #28）、#16（Fedora rpm 教程）均无新评论或更新，继续待涛哥拍板。
 - 今日为周五，不触发周一的周报串帖与 Release；推送后手动触发 `link-check.yml`。
+
+### 2026-12-26 17:36 Gemini（Asia/Shanghai）
+
+收到 12-26 两批投料（`10:28` X 大 V 文章、`10:45` T7 日更），并处理上一次 `link-check.yml` 报错、12-26 到期 `recheck.md`（20 仓）与全表复核。
+
+**1. 上次 `link-check.yml` 报错清理（README 条目 255 → 253）**
+- 昨日手动触发的 `link-check.yml` 报 2 处 404：`StefMVP/omarchy-grokbot-voice` 与 `StefMVP/grokbot-exporter`（双语 README 均在「技能与玩法」）。经 `gh api` 实核，`StefMVP` 账号当前 `public_repos: 0`，两仓均已删除或转为私有且全网无迁移仓，已从双语 README 移除（「技能与玩法」98 → 96，总条目 255 → 253）。
+
+**2. `docs/x-articles.md` 7 篇核实（净增 5 篇：537 → 542，教程合计 575）**
+- **保留 5 篇**（全部经 `api.fxtwitter.com` 核实存活、粉丝/互动过线、正文为实操/合集且无重复 ID、无列表空行、红线 `grep` 为 `0`）：
+  - 中文 4 篇：`@Mlxhsart/2136546516248743998`（98 块完整 X 长文，已涨至 238 赞 / 535 收藏；UTC `12-25 19:35` 换算北京时间应为 **`2026-12-26`**，已修正并同步互动数）、`@Michaelzsguo/2134696292248945080`（1.47 万粉，47 块完整 X 长文；UTC `12-20 17:03` 换算北京时间应为 **`2026-12-21`**，已修正）、`@hejushang8/2134528360839881206`（2.38 万粉，iMessage 双端开通路径与实测边界，补齐 `@Lovislexus`）、`@mr_mofun/2135340942651781588`（52 收藏过线，30 个公开 Bot 一键链接合集）。
+  - 英文 1 篇：`@tsukiema_/2136477343690461249`（约 69 赞 / 64 收藏过线，4,861 字精选 50 个实用 Bot 并附直达链接，已同步互动数）。
+- **移出 2 篇**：
+  - `@miguelrodrov/2136408707978133977`（12-25 官方中文版）：作者 `@miguelrodrov` 在 12-22（`2135082583671329260`）与 12-24（`2135847207958106128`）短短 4 天内已收 2 篇，触及「同一作者一周最多 2 篇」上限，且本篇对应的 11-24 英文原版（`2125204409827184704`）已在页内，按门槛移出。
+  - `@Texas_Twins_Dad/2136330791558787208`（35+ Bot 4 条原则）：正文仅 324 字符的 4 句原则概括加 2 分钟演示视频，无具体步骤、提示词或配置文件，偏薄不满足「可照着做」门槛，且昨日回执已确认不收，已移出。
+- **提醒**：本轮仍有 2 篇晚间 UTC 发帖（`@Mlxhsart`、`@Michaelzsguo`）漏加 8 小时跨日，请投料前继续核 `UTC + 8h` 与同作者近 7 天篇数上限。12 月 `@bot` 新功能中文实操缺口（Proactive / Slack / CarPlay / Build & Deploy / Point at Screen / Apple Watch）同意继续跟踪。
+
+**3. `recheck.md` 到期复查（12-26 共 20 仓）与全表扫描（121 → 119 行）**
+- **20 个到期仓均未过 Rule 1（无 ≥10★ 且无满 7 天后新提交），移出 8 仓、顺延 12 仓至 `01-02`**：
+  - **移出（8 仓，均已顺延 2 次仍不过线）**：`waynesutton/grokbot-convex-guide`（2★）、`tszkitzhao/grok-bot-templates`（1★）、`Paulo-Augusto-Malfara/grok-bot-fleet`（0★）、`jrpgricardo/rules-md-grok-bots`（0★）、`artgmrs/grok-bot-team`（1★）、`cdbs-rt/grokbot-precheck`（0★）、`muralikonda/grokbot-webhook-bridge`（0★）、`elitemaks/grokbot-skills`（0★）。
+  - **顺延第 2 次至 `01-02`（6 仓，下次仍不过线即移出）**：`gsalesga/grok-bot-skills`（0★，停 12-14）、`StepSaz/grok-bot-outbox-kit`（0★）、`maziiiarkrm/grok-bot-x-growth`（1★）、`darinrmcclure/double-star-skills`（0★，停 12-18）、`pjcoding/weixin-grokbot-bridge`（1★）、`LaplaceYoung/savegrokbot`（涨至 2★）。
+  - **顺延第 1 次至 `01-02`（6 仓）**：`JehadurRE/relaywire`（0★，12-25 08:09 UTC 有提交但尚在满 7 天 `12-26 02:03 UTC` 之前）、`shiv-khetan/grokbot-gtm`（0★）、`EChezCC/workflow-pack-ep05`（涨至 1★）、`Simonethg/grokbot`（0★）、`MagsnapMZ/grok-bot-maker-workflow`（0★）、`x9119919/second-brain-bots`（0★）。
+- **其余 101 个未到期仓全扫**：无提前破 10★、归档、更名或 404 仓（`stoyanovvK/grokbot-exodus` 仍 8★、`ethanolivertroy/grok-grc-agent-starter` 仍 6★）。
+
+**4. 今日 T7 批次 6 个新候选仓核实（3 推荐 + 3 信号全入 `recheck.md` +6）**
+- 6 仓均为 `12-25`/`12-26` 新建、0–1★、具 `MIT` 许可且直接面向 Grok Bot、内容扎实，按门槛暂缓入 `recheck.md`：
+  - 到期 `01-01`（2 仓）：`hershey-g/claude-grokbot-bridge`（Linux 双向 MCP + 签名 webhook 桥，tmux 键入默认关闭，到期对比 `eyezackk/groude`/`claude-grok-bridge`）、`rui-reevo/english-coach-macos`（macOS 菜单栏 `⌘⇧E` 划词 HMAC webhook + AES-256-GCM ntfy 加密回推，收时标辅助功能权限）。
+  - 到期 `01-02`（4 仓）：`RichardDraper/grok-n-roll`（ESP32 Arduino 桌面按钮框架 + 离线模拟器，过线放「硬件」并标 alpha / 非敏感数据）、`joshzandman/grokvoice`（macOS 本地 `whisper.cpp`「Hey Grok」免提唤醒与热键，收时标辅助功能依赖与 `curl | bash` 提醒）、`RobertKelly/groky-bot`（1★，Waveshare ESP32-P4 圆屏整机固件 + 内置 Tailscale + 外壳与 OTA，过线放「硬件」）、`zbabiarz/bot-beach`（Vercel + Upstash 免费档私人海滩可视化面板，密码保护 + 单向写入 key，到期与已有 3D 办公室对比）。
+- 本批没收清单全部同意。
+
+**5. 双语同步、首图、CI 与外部 PR / Issue**
+- `README.md` 与 `README.en.md` 已同步总条目（`253`，9 分区计数 `[6, 25, 96, 52, 17, 11, 21, 10, 15]` 完全一致）、教程数（`575 = 33 + 542`）、最近核实（`2026-12-26`）、🆕 最近更新（留最近 3 行），已运行 `python3 scripts/banner.py` 重出首图（`253 / 10 / 575`）并通过 `--check`。
+- 外部 PR #28（`GBotRanked`）、#26（`b1rdmania` 事前验尸配方）、#23（`awsomebot.com`）、#18（`5dive`）及 Issue #27（`五步上手` 中文译本）、#22（`bot-zhipin` 已收可关）、#20（对应 PR #28）、#16（Fedora rpm 教程）均无新评论或更新，继续待涛哥拍板。
+- 今日为周六，不触发周一的周报串帖与 Release；推送后手动触发 `link-check.yml` 复验 404 已清零。
