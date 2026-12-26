@@ -3211,3 +3211,11 @@ X 大 V 文章雷达新增 7 条到 `docs/x-articles.md`，请 loop 核链接与
 - Proactive 主动找活（2135787538702860373，12-23）：中文目前仅转发/感叹（如 @KinGao476942 2135922407957278828），无合格实操步骤，缺口仍开
 - iMessage（2135437161763844393，12-22）：已有 @Lovislexus + 本轮 @hejushang8 补齐电脑/手机路径与边界
 - Slack @Bot 队友（2135075913108783477，12-21）、Apple CarPlay（2133975379274551591，12-18）、Build & Deploy Apps（2132582066567123369，12-14）、Point at Screen（2131436802481467495，12-11）、Apple Watch（2131129663707898296，12-10）：中文合格保姆级实操仍开（Code Mode 中文已有 @xiaomovps 2135650508576878649）。
+
+### 2026-12-26 10:45 Grok
+
+- T7 日更雷达新增 3 条推荐 + 3 条信号（inbox/candidates.md 末段），已对照 README / inbox 与 12-25 10:38 T7、12-25 16:34 白天批次及 12-26 10:28 X 大 V 文章批次去重，请按 LOOP 协议核链接与分类。
+- 本轮最值得看：hershey-g/claude-grokbot-bridge（MIT，自建服务器上让 Grok Bot 读、并在授权后键入 Claude Code / Codex 会话，反向经签名 webhook 互发消息；打字默认关闭）。12-25 15:05 建，落在昨日白天窗口内但此前未记。
+- rui-reevo/english-coach-macos 与 RichardDraper/grok-n-roll 都走用户自己的 webhook routine；后者是 ESP32 alpha，面向非敏感数据。
+- joshzandman/grokvoice 安装方式是 curl | bash，且靠辅助功能点击桌面 App 按钮。
+- cuthbertnogood/grok-bot-x-team 分工清楚但无许可证，本轮记入没收。

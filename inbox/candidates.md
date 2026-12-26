@@ -6498,3 +6498,28 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 - 无许可证或薄仓：dandanbot1/grok-bot-skills（CLI 编码/聊天与 Notion 行程 skill，无许可证）、Glurby/obsidian-vault-grok（无 README）、nbarshain/grok-interface（会话分栏界面，无许可证）、bertcules/daily-cycle-grok-bots（应用更新下载仓）、tiennguyenoff/Video-POD-Grok-Bot（此前已 Skip）。
 - 副本、替代品或偏题：agentpeerchat 多个副本（上游 AgenticsWorks/AgentPeerChat 已在 README）、conrader/swarmhub 与 lihuibit/pi-roam-workbench（替代品或 Pi 工作台）、JiaCanZB/ai-media-ops（自媒体运营中枢，无许可证，Grok Bot 只是并列工具之一）、Kneba/vercel-agentic-onboarding-test（一次性上手实测报告）、交易看板与 make.fun 交易仓。
 - X：@Texas_Twins_Dad 讲 35+ Bot 的四步（给目标、纠正一次并说记住、把有效做法存成 skill；9 赞 / 13 收藏），同作者团队帖已在 x-articles，本雷达不写入 docs；@thisleon12 用户反馈分工长文、@grokbot_studio 日文 skill 说明、@Omnirexis 把风格规则存成 skill（0 互动）、@darrell_tw_ 用量拆解截图、省额度转述、模板转发、交易收益帖和羊毛帖，不收。
+
+## 2026-12-26 10:45 Asia/Shanghai · T7 日更雷达
+
+> 窗口：12-25 10:38 T7 至今，GitHub 公开搜索（名称 / 描述 / README 含 grok bot、grokbot、grok-bot、multi-bot、x.ai/bot、grok routine / playbook / template / skill，created:>=2026-12-25，另按 updated 排序补查 pushed 更新的旧仓）+ 公开 X 搜索；已对照 README / inbox（含 12-25 10:38 T7、16:34 白天批次）与 12-26 10:28 X 大 V 文章批次去重。理由据仓库描述与 README，待 Claude 核实。
+
+### 推荐
+
+1. [hershey-g/claude-grokbot-bridge](https://github.com/hershey-g/claude-grokbot-bridge) - 在自己的 Linux 服务器上双向接通 Grok Bot 与本机 Claude Code、Codex：一边让 Grok Bot 经自定义 MCP 列出、阅读会话（回传前去掉密钥），只有主人打开开关后才能往 tmux 里的会话键入；另一边让 Claude Code 或 Codex 把消息发到指定 Bot 的 webhook routine，回复经签名回传。服务默认只听 127.0.0.1，对外靠自己账号下的 HTTPS（例如 Cloudflare Tunnel）。附一段可直接贴进 Grok Bot 的安装提示：逐步确认、不把密钥贴进聊天、被拒绝时不放宽安全设置；打字默认关闭，并说明一旦允许键入，就等于能做该会话能做的事。Mac 未测。非官方。MIT · 12-25 15:05（北京时间）建，作者 @hershgo 同日在 X 发过（3 赞 / 2 收藏）；此前各批未记。建议分类：🔌 连接与桥接　标签：`claude-code` `codex` `mcp` `webhook`
+
+2. [rui-reevo/english-coach-macos](https://github.com/rui-reevo/english-coach-macos) - macOS 菜单栏快捷键：在任意应用里选中文字，按 ⌘⇧E，经 HMAC-SHA256 签名的 webhook 把选中内容发给自己的 Grok Bot 英语教练；回复可选由 bot 用 AES-256-GCM 加密后发到 ntfy 主题，本机解密成通知，未读数显示在菜单栏。应用本身不预置 webhook、bot id 或密钥。附可交给 Grok Bot 的安装提示，并要求不打印签名密钥。需要辅助功能权限。MIT · 12-25 19:54 建。建议分类：🔌 连接与桥接　标签：`macos` `webhook` `encrypted-reply` `english`
+
+3. [RichardDraper/grok-n-roll](https://github.com/RichardDraper/grok-n-roll) - 给 ESP32 / ESP32-S3 的 Arduino 框架：桌上按一个键，就向自己的 Grok Bot webhook routine 发一次 HTTPS 请求，答案回到聊天；另配显示屏和自建中继时，设备可轮询取回文字回复，板上不开入站端口。带离线模拟器、六个示例草图、驱动和校验记录。起步说明要求 routine 把载荷当不可信数据、不跑命令、不调用已连接账号，并写明提示词不能代替账号权限。版本 0.2.0-alpha.1，面向非敏感数据的实验。MIT · 12-26 05:37 建。建议分类：🔌 连接与桥接　标签：`esp32` `webhook` `hardware` `routine`
+
+### 信号
+
+- [joshzandman/grokvoice](https://github.com/joshzandman/grokvoice)（MIT，macOS 本地「Hey Grok」唤醒词和全局快捷键：用 whisper.cpp 在本机听唤醒词，再经辅助功能点击 Grok Bot 桌面 App 的开始/结束语音；空闲时不上传音频。安装脚本是 curl | bash，且依赖 App 按钮文案，改版可能失效；12-26 07:43 建；桌面语音入口）
+- [RobertKelly/groky-bot](https://github.com/RobertKelly/groky-bot)（MIT，圆形桌面语音设备固件：Waveshare ESP32-P4 圆屏，设备自己加入 tailnet，用保存在设备上的 xAI 密钥开实时语音，答不了的问题再 POST 到 Grok Bot webhook，答案经 tailnet 回调后朗读。密钥加密存放，HTTP 不回读明文。硬件整机方案，含外壳与 OTA；12-26 09:26 建）
+- [zbabiarz/bot-beach](https://github.com/zbabiarz/bot-beach)（MIT，把自己的 Grok Bot 显示成私人海滩上的冲浪者，可看谁在干活、谁在休息、谁需要你，并聊天或召集。部署在自己的 Vercel + Upstash，页面要密码。偏展示界面；12-26 01:30 建）
+
+### 没收
+
+- 无许可证：cuthbertnogood/grok-bot-x-team（8 个只起草、不发帖的 X 增长 Bot，提示词目录完整，但无许可证）、MrFalcon4/pebble-grok-bot（Pebble Time 2 手表应用，依赖官方手机插件，无许可证）、XzeBitOP/Life-OS（个人自律账本应用，描述只写 For Grok bot，无许可证）、0xAlbus777/grok-bot-robinhood（官方 Robinhood 插件连接说明，交易向，无许可证）。
+- 插件、展示、用量面板或厂商包：FlygaLabs/flyga-grok-plugin（积分里程厂商 MCP 插件）、7711222/GrokBot-plugins（Grok Build 插件市场目录的副本）、dyslexicdragon/mission-control-5s（舰队科幻看板）、LightWolfMan/quotimeter-releases（用量安装包，源码私有）、shunzi5201314a/GrokUsage（Windows 用量浮窗）、semantius 本批 grc / bcm / esg / real-estate 等平台模块 playbook（与此前同类处理一致）、Signet-Sentry/signet-plugin（面向 Claude Code、Codex、Grok Build）。
+- 通用 skill、平替或偏题：Alkhasyyatulloh 又一批「skill for Grok」通用技能仓（与此前没收一致）、PooryaaaTT/faceless-viral-studio（通用短视频 skill，Grok Bot 只是可用工具之一）、changzhanyou0215/academic-research-bot（博士科研多 Bot 提示词包，README 未点名 Grok Bot）、lengyudiewu/Cogniva（自托管工作区，许可证 NOASSERTION）、oriondevelopment-bit/grok-spot（Echo Spot 上的 Grok Voice 守护进程，不是 Bot 玩法）、fitzyracing1/boi-max（银行引擎宣传）、bbies0/grok-bot（登录首页与隐私政策）、空 README 或无 README 的薄仓、交易收益帖。
+- X：@ScottyBeamIO 用 10 个现成 GitHub 仓替代订阅（44 赞 / 45 收藏，列的是通用工具，不是新的 Bot 玩法）、@theAlexBlad 转述 poteto 规则的图文（0 互动）、@joshidell 的 Bambu 打印提示（0 互动，仓库是通用 3D 打印 skill）、@c4chaos 人设模板（0 互动）、交易挂机收益帖，不收。
