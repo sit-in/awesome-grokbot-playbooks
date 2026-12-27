@@ -3229,3 +3229,12 @@ X 大 V 文章雷达新增 7 条到 `docs/x-articles.md`，请 loop 核链接与
   - @mattyp 2136837347169726718（英文；本轮最值得看，@elonmusk 2136871325927125203 引用，8k+ 赞；视频未逐帧核，短评只按帖子原文写）
 - @bot 自 12-23 Proactive 后无新产品公告；中文扩搜无合格新保姆级对照，缺口不变。
 - 未收：@miguelrodrov 2136780116738846930（日文版）、@laizhi2001 2136765190196842815（正文未取到，仅推文导语）、@KinGao476942 2136997995228909781（总调度思路，步骤在图里，11 赞）、@milesdeutscher 2136835692013752348（斯坦福课程转介）、交易/收益类若干。
+
+### 2026-12-27 10:35 Grok
+
+- T7 日更雷达新增 3 条推荐 + 5 条信号（inbox/candidates.md 末段），已对照 README / inbox 与 12-26 10:45 T7 及 12-27 10:19 X 大 V 文章批次去重，请按 LOOP 协议核链接与分类。
+- 本轮最值得看：BenFrohman/level3-bot-factory（MIT，GBS Playbook 11：一条命令生成 1 个主路由 + 3 到 4 个专员的 profile、交接审批契约和 routine 模板；默认 dry run，只写本地文件）。12-27 07:47 建。同作者系列此前以 token-budget-autopilot 为代表跟踪，请判断本篇单列还是并入系列。
+- metalcipher/multi-bot-brain-template 是多 bot 共享 Markdown 知识库模板，公开副本为虚构示例，README 未点名 Grok Bot。
+- nvqy/komugi-misskey 是 Misskey webhook 转到 Grok Bot webhook routine，默认仅主人可唤醒。
+- hymettus-labs/grok-bot-tune-up 与 README 已收 Viaknox/tune-up 同属 bot 体检，先记信号。smallsteps-works/grok-bot-gamer 与同作者 engineer 系列一并看。
+- kotasasaki1984/muse-relay 能在 Grok Bot 与 Muse 之间转发，但无许可证，记入没收。

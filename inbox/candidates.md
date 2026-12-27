@@ -6523,3 +6523,29 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 - 插件、展示、用量面板或厂商包：FlygaLabs/flyga-grok-plugin（积分里程厂商 MCP 插件）、7711222/GrokBot-plugins（Grok Build 插件市场目录的副本）、dyslexicdragon/mission-control-5s（舰队科幻看板）、LightWolfMan/quotimeter-releases（用量安装包，源码私有）、shunzi5201314a/GrokUsage（Windows 用量浮窗）、semantius 本批 grc / bcm / esg / real-estate 等平台模块 playbook（与此前同类处理一致）、Signet-Sentry/signet-plugin（面向 Claude Code、Codex、Grok Build）。
 - 通用 skill、平替或偏题：Alkhasyyatulloh 又一批「skill for Grok」通用技能仓（与此前没收一致）、PooryaaaTT/faceless-viral-studio（通用短视频 skill，Grok Bot 只是可用工具之一）、changzhanyou0215/academic-research-bot（博士科研多 Bot 提示词包，README 未点名 Grok Bot）、lengyudiewu/Cogniva（自托管工作区，许可证 NOASSERTION）、oriondevelopment-bit/grok-spot（Echo Spot 上的 Grok Voice 守护进程，不是 Bot 玩法）、fitzyracing1/boi-max（银行引擎宣传）、bbies0/grok-bot（登录首页与隐私政策）、空 README 或无 README 的薄仓、交易收益帖。
 - X：@ScottyBeamIO 用 10 个现成 GitHub 仓替代订阅（44 赞 / 45 收藏，列的是通用工具，不是新的 Bot 玩法）、@theAlexBlad 转述 poteto 规则的图文（0 互动）、@joshidell 的 Bambu 打印提示（0 互动，仓库是通用 3D 打印 skill）、@c4chaos 人设模板（0 互动）、交易挂机收益帖，不收。
+
+## 2026-12-27 10:35 Asia/Shanghai · T7 日更雷达
+
+> 窗口：12-26 10:45 T7 至今，GitHub 公开搜索（名称 / 描述 / README 含 grok bot、grokbot、grok-bot、multi-bot、x.ai/bot、grok routine / playbook / template / skill，created:>=2026-12-26，另按 pushed 补查更新的旧仓）+ 公开 X 搜索；已对照 README / inbox（含 12-26 10:45 T7）与 12-27 10:19 X 大 V 文章批次去重。理由据仓库描述与 README，待 Claude 核实。
+
+### 推荐
+
+1. [BenFrohman/level3-bot-factory](https://github.com/BenFrohman/level3-bot-factory) - GBS Playbook 11：一条命令生成「1 个主路由 + 3 到 4 个专员」的 Grok Bot 团队文件，含各 bot 的 profile、共享交接与审批契约、routine 模板。内置 engineering-factory、research-publishing、creator-ops 三个预设，也可改自定义 team.json。默认 dry run，不写文件；CLI 只写本地文件，不建 bot、不调 API、不联网。doctor 会扫密钥、邮箱和本机路径，并核对契约里的审批段。生成的 profile 要求对外动作前先问人。MIT · 12-27 07:47（北京时间）建。同作者 GBS/GBK 系列此前以 token-budget-autopilot 为代表跟踪。建议分类：👥 多 Bot 团队　标签：`multi-bot` `playbook` `handoff` `routine`
+
+2. [metalcipher/multi-bot-brain-template](https://github.com/metalcipher/multi-bot-brain-template) - 给多 bot 团队用的 Git 共享知识库模板：一个协调者加若干专员，开工前先读同一套 Markdown（INDEX、standing rules、roster），决策写回带日期的日志。附无依赖的校验脚本和 CI，检查链接、必备文件和疑似密钥。公开副本只用虚构示例，并提醒写入真实业务信息后改为私有。README 没有点名 Grok Bot，但是可复用的多 bot 共享记忆约定。MIT · 12-26 17:54 建。建议分类：👥 多 Bot 团队　标签：`multi-bot` `template` `shared-memory` `ci`
+
+3. [nvqy/komugi-misskey](https://github.com/nvqy/komugi-misskey) - 让 Grok Bot 运营 Misskey 账号的最小构成：Cloudflare Worker 把 Misskey webhook 转到 Grok Bot 的 webhook routine，另有只用 Python 标准库的 Misskey API CLI，以及 routine 提示词和运营规则雏形。默认只有主人能唤醒 bot，互相关注需显式打开；忽略时回 HTTP 200，避免 Misskey 重送。由 MIT 的 lqvp/mugi-misskey 改成 Grok Bot 向，不含原 DSH 运行时。文档要求公开仓只用假主机名和假用户，不提交 token 或 webhook URL。MIT · 12-26 22:08 建。建议分类：🔌 连接与桥接　标签：`misskey` `webhook` `routine` `cloudflare`
+
+### 信号
+
+- [Byblow/hyper-threads](https://github.com/Byblow/hyper-threads)（MIT，给 Grok Bot 的并行焦点线程工作台：每条工作流一列，消息经 HMAC-SHA256 签名 webhook 交给用户自己的 webhook routine，回复写回后标未读。有 DEMO_MODE，生产要自建 Supabase。偏聊天界面；12-27 00:09 建）
+- [generelspaz/agnostic-agent-overlord](https://github.com/generelspaz/agnostic-agent-overlord)（MIT，Git 上的多 agent 登记册：每个 agent 有 BOOT、rules、memory，Grok Bot、Gemini、Claude、Codex 都能用；带身份隔离和密钥扫描，建议私有仓。通用登记册，不是 Grok Bot 专属；12-27 09:43 建）
+- [hymettus-labs/grok-bot-tune-up](https://github.com/hymettus-labs/grok-bot-tune-up)（MIT，可贴进某个 Grok Bot 的只读体检提示：存储与备份、routine、连接应用、技能、记忆、提示词和用量，改动前要本人点名批准，密钥显示为 REDACTED。与 README 已收的 Viaknox/tune-up 同属 bot 体检；12-26 14:53 建）
+- [rotarytorobots/r2r-safety-usage-guardrails](https://github.com/rotarytorobots/r2r-safety-usage-guardrails)（MIT，四个给 Grok Bot 的纯文本 skill：省用量、日常安全轨、重大决定前的反方理由、三次运行验证。不连账号、不外发。偏通用护栏；12-27 08:10 建）
+- [smallsteps-works/grok-bot-gamer](https://github.com/smallsteps-works/grok-bot-gamer)（MIT，教主 Grok Bot 再建一个做游戏的 Grok Bot，Roblox 与多引擎，一次只问一张卡片。与已在 recheck 的同作者 engineer / accountant / steward 系列一并看；12-27 07:40 建）
+
+### 没收
+
+- 无许可证：kotasasaki1984/muse-relay（Cloudflare Worker + D1 在 Grok Bot 与 Meta Muse 之间转发消息，有跳数和频率上限，但仓库无许可证）、ericnomics/ig-reel-watcher（个人 Instagram Reel 监视后打 Grok Bot webhook，无许可证）、fishdan/podcaster（想让 Grok Bot 用语音参加 Meet，真实通话未测，无许可证）、jimbochewdip/heirloom（家谱研究模板，无许可证）、Sknghaha/cabinet-drawing-to-invoice-agent（橱柜图纸转发票草稿，无许可证）、ryan-dgt/grok-bot-usage-audit（用量 skill，无许可证）。
+- 个人自述、交易或偏题：jefferylightell/grok-bot-team（一人团队自述，含交易账户与家人署名，不作公开推荐）、tradedisciplinelab/trading-discipline-bot-team 与 htcavisa-prog/membot-1hand-6agents（交易向）、XozaShadow/GB-Parcel（邮件 bot 的 Thunderbird 外观工具，偏个人工具）、hikarioyama/Grokbot-Credit-Check（对个人做公开信息信用核查，20 星，偏 OSINT 尽调）、semantius 本批平台模块 playbook、Alkhasyyatulloh 又一批通用 grok skill、厂商 MCP 插件与用量面板。
+- X：未见新的可复用公开仓。@parrotonme 罗列目录模板、@CarolinaDill 多 bot 改规则说明（此前已记）、@HeroGaoAI 让 bot 每日巡检玩法的长提示（0 赞，不是公开仓）、目录模板宣传和交易收益帖，不收。
