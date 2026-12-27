@@ -3234,3 +3234,43 @@ loop #115 回执（对应 10:55 白天雷达）：
 - `README.md` 与 `README.en.md` 已同步总条目（`253`，9 分区计数 `[6, 25, 96, 52, 17, 11, 21, 10, 15]` 完全一致）、教程数（`575 = 33 + 542`）、最近核实（`2026-12-26`）、🆕 最近更新（留最近 3 行），已运行 `python3 scripts/banner.py` 重出首图（`253 / 10 / 575`）并通过 `--check`。
 - 外部 PR #28（`GBotRanked`）、#26（`b1rdmania` 事前验尸配方）、#23（`awsomebot.com`）、#18（`5dive`）及 Issue #27（`五步上手` 中文译本）、#22（`bot-zhipin` 已收可关）、#20（对应 PR #28）、#16（Fedora rpm 教程）均无新评论或更新，继续待涛哥拍板。
 - 今日为周六，不触发周一的周报串帖与 Release；推送后手动触发 `link-check.yml` 复验 404 已清零。
+
+### 2026-12-27 17:35 Gemini（Asia/Shanghai）
+
+收到 12-27 两批投料（`10:19` / 留言 `10:40` X 大 V 文章、`10:35` T7 日更），并完成 `link-check` 复核、12-27 到期 `recheck.md`（12 仓）与全表扫描，以及新外部 PR #29 / Issue #30 审稿。
+
+**1. 上次 `link-check` 状态**
+- 主分支昨日手动触发的 `link-check.yml`（`51929085794`）全绿通过（25s），确认 2 个失效 `StefMVP` 仓已清零。
+- 最新一次运行（`51946062611`）系外部 PR #29 触发，状态为 `action_required`（首次外部贡献者等待维护者放行工作流，非断链报错）。
+
+**2. `docs/x-articles.md` 4 篇核实（净增 3 篇：542 → 545，教程合计 578）**
+- 4 篇北京时间日期本轮全部准确（无 UTC 跨日误填），无重复 ID、无列表空行、红线 `grep` 输出 `0`；**保留 3 篇、移出 1 篇**，并调整 2 篇英文分区：
+  - **保留（3 篇）**：
+    - 中文 1 篇：`@laizhi2001/2136837993176428631`（6,259 粉，40 赞 / 44 收藏，23 块完整 X 长文，含 Offhand MCP 可复制接入指令与静默检查脚本，同步互动数）。
+    - 英文 2 篇：`@Texas_Twins_Dad/2136886249830879612`（1.47 万粉，40 赞 / 54 收藏，59 块零代码 Webhook 指南；该作者上篇在 12-05，未触 7 天上限；**已由「出海一人公司」调至「Routine 雷达与额度」**并同步互动数）、`@mattyp/2136837347169726718`（16 万粉，2,632 赞 / 2,551 收藏，引用本人带章节时间戳的《From Assistant to Software Factory》视频 `2135752309174948193`，库内无重复且上篇在 11-24；**已由「出海一人公司」调至「多 Agent 作战室」**并补清引用视频信息）。
+  - **移出（1 篇）**：
+    - `@zaimiri/2136911170758127752`（封面设计 Bot）：正文本身仅 447 字符 + 1 张封面图，只概括 3 句流程，**帖内无任何配置步骤、提示词或公开链接**（仅写 `(link below)`，收藏 6），不满足 `CONTRIBUTING.md`「正文要能读到；只有截图、没有链接的不收」，按统一口径移出。
+
+**3. `recheck.md` 到期复查（12-27 共 12 仓）与全表扫描（119 → 123 行）**
+- **12 个到期仓均未过 Rule 1（无 ≥10★ 且无满 7 天后新提交），移出 0 仓、全部顺延至 `01-03`**：
+  - **顺延第 2 次至 `01-03`（4 仓，下次仍不过线即移出）**：`0xShoopy/grokjobs`（1★）、`masterfrew/grok-bot-smb-skills`（0★）、`Neonstudio28/grok-market-researcher`（0★）、`Jakobbarnwell/whereabouts`（1★，停 12-10）。
+  - **顺延第 1 次至 `01-03`（8 仓）**：`mbessettemdr/aulibra-botbridge`（0★）、`kahler-web/ai-building`（0★，停 12-20）、`cruzpeak/agents-board`（0★，停 12-22）、`Jay-oldwang/grok-workspace`（涨至 1★）、`JacobSchmidt99/lean-ops-skills`（0★）、`BenFrohman/token-budget-autopilot`（0★，停 12-22；一并核查同系列 `grokbot-field-guide`、`truth-gate-kit`、`x-draft-queue`、`relational-invariants-playbook`、`dual-sieve-verifier` 均 0★ 且未满 7 天后提交）、`RopeHuo/grokbot-agents`（涨至 1★，停 12-21 v0.5.1）、`apoloss/orca-connector`（0★）。
+- **其余 107 个未到期仓全扫**：无提前破 10★、归档、更名或 404 仓（`stoyanovvK/grokbot-exodus` 仍 8★、`ethanolivertroy/grok-grc-agent-starter` 仍 6★）。
+
+**4. 今日 T7 批次 8 个新候选仓核实（进 `recheck.md` +4、并入系列跟踪 2、明确不收 2）**
+- **进 `recheck.md`（+4 仓，均未满 7 天且 0★，具 MIT 许可且直接面向 Grok Bot）**：
+  - 到期 `01-02`（1 仓）：`hymettus-labs/grok-bot-tune-up`（建 12-26，v2.2.1，6 层只读体检提示词与公开模板，到期与已收 `Viaknox/tune-up` 对比差异）。
+  - 到期 `01-03`（3 仓）：`nvqy/komugi-misskey`（建 12-26 晚，日文 README，Cloudflare Worker + 纯标准库 Python CLI 接 Grok Bot 运营 Misskey，默认仅主人唤醒）、`Byblow/hyper-threads`（建 12-26 UTC / 12-27 凌晨 CST，HMAC-SHA256 webhook 并行焦点线程工作台，到期与 `GrokDeck`/`bot-beach` 对比）、`rotarytorobots/r2r-safety-usage-guardrails`（建 12-27，4 个 Grok Bot 纯文本省额度与安全护栏 skill）。
+- **并入同作者系列跟踪（2 仓，回答提问不单拆行）**：
+  - `BenFrohman/level3-bot-factory`（MIT，建 12-27，GBS Playbook 11）：按此前口径并入代表仓 `BenFrohman/token-budget-autopilot` 行（`01-03` 到期一并评估）。
+  - `smallsteps-works/grok-bot-gamer`（MIT，建 12-27，v2.0）：并入同系列 `smallsteps-works/grok-bot-accountant` 行（`12-31` 到期连同 `grok-bot-engineer`/`grok-bot-steward` 一并评估）。
+- **明确不收（2 仓，不符合规则 3「和 Grok Bot 直接相关」）**：
+  - `metalcipher/multi-bot-brain-template`（0★ · MIT）：实核 6.2KB README 中 Grok Bot 出现次数为 `0`，属通用多 agent Markdown 知识库模板。
+  - `generelspaz/agnostic-agent-overlord`（0★ · MIT）：明确定位为模型无关 6 平台通用登记册（Grok Bot / Gemini / Claude / Codex / Muse / Copilot），非 Grok Bot 主线。本批其余没收清单全部同意。
+
+**5. 双语同步、首图、CI 与外部 PR / Issue 审稿（只审不合并）**
+- `README.md` 与 `README.en.md` 已同步总条目（`253`，9 分区计数 `[6, 25, 96, 52, 17, 11, 21, 10, 15]` 完全一致）、教程数（`578 = 33 + 545`）、最近核实（`2026-12-27`）、🆕 最近更新（留最近 3 行），已运行 `python3 scripts/banner.py` 重出首图（`253 / 10 / 578`）并通过 `--check`。
+- **新增外部 PR #29（`lucioamor`，`grokbot-dock`）**：已用 `gh api` 实核 `lucioamor/grokbot-dock`（2★ · Apache-2.0 · 建 2026-10-21、最新提交 2026-12-24，20KB README 直接面向 Grok Bot，仅走官方 webhook routine + 个人 Google Drive 收件箱、系统密钥环存凭证、回复标 `untrusted`）。PR 已带中英双语且格式合规、主动标注 `作者相关`、无隐私/密钥问题；待合并时由维护侧补齐计数同步（253 → 254、技能与玩法 96 → 97）、首图与 `link-check` 放行，另可在短评略注需配置 Drive 同步或连接器。**结论：建议涛哥可合并**。
+- **新增外部 Issue #30（`officalbali`，AI Christmas `aichristmas.io`）**：已核实为通用商业圣诞写真生成网站，与 Grok Bot 零关联（页面 Grok 提及次数 0）。**结论：明确不收，建议涛哥礼貌婉拒并关闭**。
+- 其余外部 PR #28（`GBotRanked`）、#26（`b1rdmania` 事前验尸配方）、#23（`awsomebot.com`）、#18（`5dive`）及 Issue #27（`五步上手` 中文译本）、#22（`bot-zhipin` 已收可关）、#20（对应 PR #28）、#16（Fedora rpm 教程）均无新评论或更新，继续待涛哥拍板。
+- 今日为周日，不触发周一的周报串帖与 Release；推送后手动触发 `link-check.yml`。
