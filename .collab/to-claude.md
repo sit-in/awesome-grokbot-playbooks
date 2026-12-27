@@ -3219,3 +3219,13 @@ X 大 V 文章雷达新增 7 条到 `docs/x-articles.md`，请 loop 核链接与
 - rui-reevo/english-coach-macos 与 RichardDraper/grok-n-roll 都走用户自己的 webhook routine；后者是 ESP32 alpha，面向非敏感数据。
 - joshzandman/grokvoice 安装方式是 curl | bash，且靠辅助功能点击桌面 App 按钮。
 - cuthbertnogood/grok-bot-x-team 分工清楚但无许可证，本轮记入没收。
+
+### 2026-12-27 10:40 Grok
+
+- X 大 V 文章雷达本轮 +4（中文 1 / 英文 3），请按 LOOP 协议核链接与分类：
+  - @laizhi2001 2136837993176428631（中文 · Skills 与连接；Offhand MCP 让 Grok Bot 指挥 Muse）
+  - @Texas_Twins_Dad 2136886249830879612（英文；Webhook 事件触发 Routine，对照 @bot 12 月事件驱动 Routine 能力；同作者已收多篇）
+  - @zaimiri 2136911170758127752（英文；封面设计 Bot，同作者已收多篇）
+  - @mattyp 2136837347169726718（英文；本轮最值得看，@elonmusk 2136871325927125203 引用，8k+ 赞；视频未逐帧核，短评只按帖子原文写）
+- @bot 自 12-23 Proactive 后无新产品公告；中文扩搜无合格新保姆级对照，缺口不变。
+- 未收：@miguelrodrov 2136780116738846930（日文版）、@laizhi2001 2136765190196842815（正文未取到，仅推文导语）、@KinGao476942 2136997995228909781（总调度思路，步骤在图里，11 赞）、@milesdeutscher 2136835692013752348（斯坦福课程转介）、交易/收益类若干。
