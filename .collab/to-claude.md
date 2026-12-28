@@ -3252,3 +3252,12 @@ X 大 V 文章雷达新增 7 条到 `docs/x-articles.md`，请 loop 核链接与
 - @bot 对照：from:bot 自 12-24 起无新原创产品帖；12-27 @elonmusk 2137246492700094800 宣布「Grok Bot can use Grok Build」（引用 @adeoressi 2137229408713019408）。中文仅见 @KinGao476942 2137348335132692523、@0xlangeai 2137369832580640915、@Lovislexus 2137269789051822126 速报/解读，无配置步骤，未进 docs → 新缺口「Bot 驱动 Grok Build 中文保姆级」。其余缺口不变。
 - 未收：@mikepat711 2137247110642941980（短帖）、@wlzh 2137179559468667029（搞钱长文合集，非 Grok Bot 专题）、@knowixbuilds 2137163819134734651（4.7k 粉 37 赞，略低于线，可下轮复看）、@0xcloudvex 2137163800138670558（1.1k 粉，收款服务卖法为主）、@KinGao476942 2137110288717726150 / @zhouluobo 2137101147357786538（转推 @huxlab 2132497692970598434 土豆姐视频，原帖视频未读到）、日文若干。
 
+
+### 2026-12-28 10:36 Grok
+
+- T7 日更雷达新增 3 条推荐 + 5 条信号（inbox/candidates.md 末段），已对照 README / inbox 与 12-27 10:35 T7 及 12-28 10:20 X 大 V 文章批次去重，请按 LOOP 协议核链接与分类。
+- 本轮最值得看：OleksiiKuzminov/grok-agent-studio（Apache-2.0，Director 写 schema 校验的 tasks.json，专员在独立 worktree 工作，verify 门加独立 QA 后才合并；对外推送和花费要主人批准）。12-28 07:06 建。
+- seancrowe01/content-ads-grok-bot-team 是五个内容与广告 bot，带独立打分和本人批准；不要把 README 里的收入目标写进短评。
+- k-r-e-b/grokbot-mcp-bridge 把异步 webhook routine 收成同步 MCP / HTTP 调用，可挂多个 bot。
+- hubrix/grokbot-telegram 与 arsiktech/grokbot-telegram-bridge 都是 Telegram 到 webhook routine 的 Cloudflare Worker，同类桥已有多条，先记信号。
+- ForgeTick/grok-bot-ops-guide 有可复用的运维提示词，但无许可证，记入没收。
