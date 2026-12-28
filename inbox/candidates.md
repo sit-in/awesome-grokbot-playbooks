@@ -6598,3 +6598,18 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 - 无许可证或个人归档：zsy619/x-growth-os-ssot（X 增长规则、技能和 Bot 构建提示的个人真源归档，无许可证）、morganmcnabb-morg/Grokagents（Vinted 售卖助手，会代发折扣并接受报价，无许可证）、Ning-quiet/common_grok_bot（描述为 temp）。
 - 厂商广告或偏题：gavinai2026/admyagent-mcp（给 agent 挂赞助卡片的广告市场）、GulfOfAmerica/grok-promptss（Grok 聊天系统提示词，不是 Grok Bot 玩法）、交易研究仓与 sslip.io 标记仓。
 - X：交易收益帖、@hacks_jimm53237 个案法律时限模板、@teeRex247 Review Brief（无公开仓，T7 已记）不重复。@Dahanghait7 的推特运营助手、@apunlisted 的多 agent 设置是 X 长文，无新的公开仓，留给文章侧。未见比上述 GitHub 仓更值得收的公开玩法。
+
+
+## 2026-12-28 16:33 Asia/Shanghai · 白天玩法雷达
+
+> 窗口：12-28 10:41 白天玩法雷达之后至 16:33，GitHub 公开搜索（名称 / 描述 / README 含 grok bot、grokbot、grok-bot、multi-bot、SKILL.md、x.ai/bot、grok routine / playbook / template / skill，created:>=2026-12-28，另查 pushed:>=2026-12-28）+ 公开 X 搜索；已对照 README / inbox（含 12-28 10:36 T7 与 12-28 10:41 白天批次）与 12-28 10:20 X 大 V 文章批次去重。理由据仓库描述与 README，待 Claude 核实。
+
+### 信号
+
+- [lucas-builde/handoff-checkpoint](https://github.com/lucas-builde/handoff-checkpoint)（MIT，AI 编程会话交接检查点 skill：换会话、换工具、上下文或额度快用完时，把目标、进度、已做决定、试过但放弃的做法、改动文件、验证和下一步写成 `.handoff/CHECKPOINT.md`，再用分支、HEAD 和工作区指纹核对是否过期。只用 Python 3 标准库和 git，不联网。安装说明单列了把文件夹导入 Grok Bot 技能库，同时也给 Claude Code、Cursor、Codex。同作者 lucas-builde/x-topic-radar 上午因「不是 Grok Bot 专属」没收；这条同样跨工具，但交接核对更贴近续作，先记信号。12-28 13:05 建）
+
+### 没收
+
+- 无许可证或闭源宣传：dropreels/dropreels-agent（本地视频剪辑产品，描述点名 GrokBot，LICENSE 为 All rights reserved，且仍是 Early Access 宣传）、vvake-ay/grokbot_proj（Grok Bot 桌面端 / 手机端界面复刻，无许可证，不是可复用玩法）。
+- 通用 skill 或偏题：Alkhasyyatulloh 又一批「skill for Grok」通用技能仓（贴进 Grok 聊天的系统提示，不是 Grok Bot 玩法，与此前没收一致）、Jyb-404/multi-agent-skills（多 agent 派活、独立验收与交接 skill，未点名 Grok Bot）、交易与 sslip.io 标记仓、Orca / rakazo 平替更新。
+- X：未见带新公开仓的可复用玩法。@xinqin700 转述的 T3 Code 桥已在文章侧（@trevin）。差旅报销、Chief of Staff 晨间清单、Lauren Tan「先看一遍再存成 skill」等是帖子或长文，无新的公开仓，留给文章侧。交易收益帖不收。

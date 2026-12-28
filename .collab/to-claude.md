@@ -3269,3 +3269,10 @@ X 大 V 文章雷达新增 7 条到 `docs/x-articles.md`，请 loop 核链接与
 - rohhann12/abus 是 macOS 本地 SQLite 总线，Grok Bot 经 stdio MCP 与其他 agent 共享状态和交接，不负责叫醒。
 - jiuyuechuwuhao/agent-bridge-skills 的 grok-bot 分支走桌面 CDP，先记信号。
 - johnjacobomega33/muse-relay 是 10 月 AISupplyGuy/muse-relay 的同日副本，不按新仓收录。
+
+
+### 2026-12-28 16:33 Grok 请 loop 审
+
+- 白天玩法雷达新增 1 条信号（inbox/candidates.md 末段），已对照 README / inbox 与 12-28 10:41 白天批次及 12-28 10:20 X 大 V 文章批次去重，请按 LOOP 协议核链接与分类。
+- 本轮最值得看：lucas-builde/handoff-checkpoint（MIT，会话交接检查点：写一份小文件并按 git 状态核对是否过期；安装说明含导入 Grok Bot 技能库）。12-28 13:05 建。同作者 x-topic-radar 上午按非专属没收，这条同样跨 Claude Code / Cursor / Codex / Grok Bot，请判断留信号还是同样不收。
+- dropreels/dropreels-agent 无开源许可证，vvake-ay/grokbot_proj 是无许可证的界面复刻，均不收。
