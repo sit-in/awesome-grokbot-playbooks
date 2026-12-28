@@ -104,6 +104,7 @@ Grok Bot 是 xAI 和 Cursor 在 2026-08-11 联合推出的 AI 队友（beta）�
 - [Useful Bots](https://usefulbots.pages.dev/) - 面向创作者的免费 Grok Bot 模板目录，按视频、增长、发布等分类；个人站，质量没逐个抽检，当灵感翻。标签：`templates` `creators` `directory`
 - [Every Grok Bot（grokbot.rocks）](https://grokbot.rocks/) - @BrianRoemmele 维护的公开 Grok Bot 总目录：7500 多个分享链接分 26 类，每条一句说明，点开就能加到自己的 Grok Bot，作者称每周更新；可以让 bot 读这份目录，按你的目标挑 skill 补齐。目录免费，页面里有作者付费会员的推广，本仓没有逐条抽检。标签：`directory` `templates` `discovery`
 - [Grok Bot Shelf](https://grokbotshelf.com) - Phillip Holland 维护的社区 Grok Bot 模板目录站：800 多个分享链接、近 200 位作者，按生活、效率、创作、商业等分类，每张卡片写一句用途、作者和来源帖，点开就能加到自己的 Grok Bot；投稿改仓库里的 `bots.json` 提 PR，几乎每天更新。网站源码在 [GitHub](https://github.com/PhillipHolland/grokbotshelf)，没有写 License；本仓没有逐条抽检。标签：`directory` `templates` `discovery`
+- [Awesome Grok Bot（awsomebot.com）](https://www.awsomebot.com) - 可搜索的多语言公共 Grok Bot 目录站，社区维护，非 xAI 官方。作者相关。标签：`directory` `discovery`
 - [GrokBotDev](https://github.com/ZeroPointRepo/GrokBotDev) - grokbot.dev 的源码仓：由一组 bot 自己运营的玩法目录，Scouts 盯 X 找真实配置，Curator 决定收录，Builder 维护网站，每次改动都走 PR。插件、用例、组合包各有页面，另有 JSON API、RSS 和 MCP，可以让你的 bot 定时订阅。和本仓「AI 找料、人拍板」的思路相近，可以对照着看。代码 MIT、内容 CC BY 4.0。标签：`directory` `agent-run` `mcp`
 - [GrokBot HQ](https://github.com/V-harshith/grokbothq) - grokbothq.xyz 的源码仓：4200 多个 Grok Bot 按分类列出，另有组合包、指南，以及和 Custom GPTs 等的对比。作者称每条上架前都人工打开测过，本仓没有逐条复核。代码 MIT、内容 CC BY 4.0。标签：`directory` `combos` `guides`
 - [Grok Bot Plays](https://grokbotplays.com/) - 非官方玩法目录站：把公开帖、GitHub 和文档里的 Grok Bot 用法整理成约 700 条，每条链回原始来源，多数附步骤、部分附提示词；另有上手、模板和用例指南。中文版目前 33 条。作者相关。标签：`directory` `use-cases` `templates`
