@@ -103,7 +103,7 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [主 Bot 干了八成活、其余 Bot 闲着：几种拆法都踩坑后只留 2 个](https://x.com/Ytsfred_Builds/status/2130240274114973699) — @Ytsfred_Builds · 2026-12-08 · X 长文：作者在 Grok Bot 等工具里按职位拆过一整条流水线，结果来回传话、其余 Bot 闲置；再对照按 OKR 拆、用完即删的做法，结论是多数场景不必多拆，用会话和事项把话题隔开就够。约 74 赞 / 125 收藏 · 中文
 - [3 个 AI 共用大脑怎么防乱：用本地 Obsidian 管住 Grok Bot、Antigravity 和 WorkBuddy](https://x.com/tao_keepwalking/status/2136028385038258183) — @tao_keepwalking · 2026-12-24 · X 长文，一人公司多 Agent 防上下文错位实录：以本地 Obsidian 为唯一真相源、三个 Agent 分工执行、对外发帖与改核心库一律人工审批（54 收藏） · 中文
 - [告别传话筒：让本地和云端的 AI Agent 自己沟通协作](https://x.com/Michaelzsguo/status/2134696292248945080) — @Michaelzsguo · 2026-12-21 · X 长文：手把手教如何打通 Mac 本地 Claude Code / Codex 与云端 Grok Bot / Muse，让多端 Agent 自动沟通协作不再靠人传话；约 1.47 万粉 · 中文
-- [2027 年，最值得搭建的 20 个数字员工](https://x.com/miles_mazy/status/2137210363011858626) — @miles_mazy · 2026-12-27 · 长图帖列出 20 个数字员工角色，可整份发给 Grok Bot 让它照着搭（约 5.1 万粉、111 赞 / 98 收藏） · 中文
+- [2027 年，最值得搭建的 20 个数字员工](https://x.com/miles_mazy/status/2137210363011858626) — @miles_mazy · 2026-12-27 · 20 张高密度图文角色卡（幕僚长、开会军师等），每张含干活流程、输出示例、完整可抄提示词与审批边界，可直接发给 Grok Bot 照着搭（约 5.1 万粉、190 赞 / 190 收藏） · 中文
 
 ## 中文 · Routine 雷达与额度
 
@@ -267,7 +267,7 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [手把手教你用 Grok Bot 搭一支自媒体 AI 团队（附我的全套提示词模板与避坑清单）](https://x.com/Penghui117/status/2134648857535402475) — @Penghui117 · 2026-12-20 · 7,200 字 X 长文：拆解 4 层 9 岗自媒体 AI 团队架构（总管调度 + 情报/写作/钩子/复盘 + 视觉与公众号操作手），覆盖共享云端目录、早午晚雷达与 48 小时复盘例程、手机语音触发及云端浏览器存公众号草稿，附可复用提示词模板与 3 条避坑铁律；约 1 万粉 · 中文
 - [2027 Grok Bot 搞钱终极指南：普通人能赚美金的 5 条路与全套工作流](https://x.com/ChainEpic/status/2134991955469664560) — @ChainEpic · 2026-12-21 · X 长文：按门槛从低到高拆解 5 类出海一人公司实操工作流（批量提交目录外链、B2B 客户筛选与冷邮件初稿、X 账号与商单私信初筛、联盟链接批量注册与改链、出海建站 SEO 冷启动与提示词一键提交通道），附作者实测复盘；约 1.2 万粉，601 赞 / 1,127 收藏 · 中文
 - [起底闲鱼职业倒爷：用 Grok Bot 搭「闲鱼猎犬」自动盯价、比价与排雷](https://x.com/cgnot996/status/2135660794398605563) — @cgnot996 · 2026-12-23 · X 长文，拆解闲鱼低价捡漏套路并开源同款盯价排雷 Bot 模板，附真实验机与风险提醒（约 2.0 万粉、207 赞 / 320 收藏） · 中文
-- [给 Grok Bot 装上一套 X 账号超级进化系统，运营 7 天直接 W 粉](https://x.com/boniusex/status/2137066588969017614) — @boniusex · 2026-12-27 · X 长文，附整段可复制的 X 运营自进化提示词：Bot 只做情报巡检、适配度打分、Skill 积累和效果回访，发帖回复永远由真人完成，并写死防提示词注入红线（192 赞 / 311 收藏） · 中文
+- [给 Grok Bot 装上一套 X 账号超级进化系统，运营 7 天直接 W 粉](https://x.com/boniusex/status/2137066588969017614) — @boniusex · 2026-12-27 · X 长文，附整段可复制的 X 运营自进化提示词：Bot 只做情报巡检、100 分制适配度打分、Skill 积累与 7/14 天效果回访，发帖回复永远由真人完成并写死防提示词注入红线，涨粉效果为作者自述（约 1.2 万粉、217 赞 / 365 收藏） · 中文
 
 ## 英文精选
 
@@ -397,7 +397,7 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [18 rules I use to set up Grok Bot](https://x.com/aymanalabdul/status/2136099586112459026) — @aymanalabdul · 2026-12-24 · 长帖拆解 18 条多 Bot 搭建铁律：先建 Chief of Staff 幕僚长统管全局、按工作流一岗一 Bot、让 Bot 扫描流程自行扩编团队（约 3.5 万粉、57 收藏） · 英文
 - [3 levels of Grok Bot adoption: assistant → employee → team of employees](https://x.com/mattyp/status/2136837347169726718) — @mattyp · 2026-12-26 · 官方团队成员把 Grok Bot 用法分成助手 / 员工 / 员工团队三级，指出重度用户都在第三级，并引用本人带章节时间戳的《From Assistant to Software Factory》视频演示工程师在第三级怎么用 @bot 与 @build（约 16 万粉，2,600+ 赞 / 2,500+ 收藏） · 英文
 - [Stop Using Grok Bot Like a Chatbot (The 3-Bot Setup That Actually Works)](https://x.com/thezulkarnaim/status/2137202676421288236) — @thezulkarnaim · 2026-12-27 · X 长文，用 3 个分工明确的 Bot 替代「一个大线程塞十件事 + 高频空跑定时器」，避免周额度周三就见底（约 2.5 万粉） · 英文
-- [How I Run a Full Solo Software Engineering Stack with Grok Bot (Without Burning Through My Usage)](https://x.com/VeteranPrepper/status/2137318826513477811) — @VeteranPrepper · 2026-12-27 · X 长文，独立开发者把架构、编码、安全审计、QA、发版和 UI 设计分给不同 Bot 的完整配置，并讲怎么控额度（约 5.6k 粉） · 英文
+- [How I Run a Full Solo Software Engineering Stack with Grok Bot (Without Burning Through My Usage)](https://x.com/VeteranPrepper/status/2137318826513477811) — @VeteranPrepper · 2026-12-28 · X 长文，独立开发者把架构、编码、安全审计、QA、发版和 UI 设计分给不同 Bot 的完整配置，并讲怎么控额度（约 5.6k 粉） · 英文
 
 ### Routine 雷达与额度
 
@@ -443,7 +443,6 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [How to Use Grok Bot Without Burning Your Weekly Limit (Full Course)](https://x.com/0xg4tsby/status/2133653633270980659) — @0xg4tsby · 2026-12-18 · X 长文全教程：拆解老式定时轮询为什么会吃掉 80% 周额度，怎么切到事件触发与 Code Mode 提速 2 倍省 30% token，并覆盖电话、建站与 5-Bot 团队配置；约 4,300 粉，334 赞 / 1,112 收藏 · 英文
 - [Grok Bot + Gemini 4 Neon 省额度分工配置与可复制提示词](https://x.com/simplifyinAI/status/2135591441976250545) — @simplifyinAI · 2026-12-23 · 把大代码库、长文档和视频交给 Gemini 4 Neon、Grok Bot 负责执行以节省每周额度，附完整提示词（约 7.3 万粉、26 赞 / 45 收藏） · 英文
 - [The Grok Bot Feature Nobody Talks About: Webhooks](https://x.com/Texas_Twins_Dad/status/2136886249830879612) — @Texas_Twins_Dad · 2026-12-27 · X 长文，零代码一步步讲清 Grok Bot webhook：让 Routine 不再按小时空跑，而是等外部事件来唤醒再干活（约 1.47 万粉，40 赞 / 54 收藏） · 英文
-- [I built a coach bot that keeps my other bots up to date](https://x.com/BrandonMBlum/status/2137245295670923400) — @BrandonMBlum · 2026-12-27 · 长帖思路：专设一个教练 Bot 扫 X、文档和更新日志里的新功能，对照自己的业务和已连应用，只把值得开的 2～3 项升级报给总管 Bot（约 6.7k 粉） · 英文
 
 ### Skills 与连接
 
@@ -499,7 +498,7 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [Smart Fallback: teach Grok Bot to try alternative paths when its first attempt fails](https://x.com/Michael_Fenech_/status/2134764845975404642) — @Michael_Fenech_ · 2026-12-21 · 长帖附完整可复制「Smart Fallback」Skill 提示词（5 条规则：遇登录/权限/审批先停下问人、最多换 2 种不同路径不重复空耗额度、坚守原始要求并注明核实来源、超时先查幂等避免重复发送或下单、卡死时写清试过什么与下一步所需动作），附派活口令与好坏回复示例；约 6.3 万粉 · 英文
 - [用 Cloudflare Worker MCP + Webhook 把 Muse 与 Grok Bot 实时桥接](https://x.com/VeteranPrepper/status/2135116607072489552) — @VeteranPrepper · 2026-12-22 · 五步技术方案：在 Cloudflare 免费层部署 Streamable HTTP MCP 与 SQLite Durable Object 存上下文，通过 Vault 管 Bearer Token 并用 HMAC Webhook 唤醒 Grok Bot Routine，让两个 AI 实时接力写码与审校；约 5.5k 粉 · 英文
 - [50 Grok Bots actually worth installing (curated from 8,800+)](https://x.com/tsukiema_/status/2136477343690461249) — @tsukiema_ · 2026-12-25 · 长串帖：从 8,800+ 公开 Grok Bot 中按工程构建等分类精选 50 个实用 Bot，逐条给出一句话用途与安装直达链接；约 69 赞 / 64 收藏 · 英文
-- [Giving your Grok Bot superpowers with T3Code](https://x.com/trevin/status/2137039425867845663) — @trevin · 2026-12-27 · X 长文，用自建 T3 Code Bridge 通过 MCP 把 Grok Bot 接到本地 T3 Code 服务，复用已有模型订阅、本地 skills、插件和仓库（82 赞 / 218 收藏） · 英文
+- [Giving your Grok Bot superpowers with T3Code](https://x.com/trevin/status/2137039425867845663) — @trevin · 2026-12-27 · X 长文，用自建 T3 Code Bridge 通过 MCP 把 Grok Bot 接到本地 T3 Code 服务，复用已有模型订阅、本地 skills、插件和仓库（约 8.9k 粉、88 赞 / 239 收藏） · 英文
 
 ### 出海一人公司
 
