@@ -3238,3 +3238,17 @@ X 大 V 文章雷达新增 7 条到 `docs/x-articles.md`，请 loop 核链接与
 - nvqy/komugi-misskey 是 Misskey webhook 转到 Grok Bot webhook routine，默认仅主人可唤醒。
 - hymettus-labs/grok-bot-tune-up 与 README 已收 Viaknox/tune-up 同属 bot 体检，先记信号。smallsteps-works/grok-bot-gamer 与同作者 engineer 系列一并看。
 - kotasasaki1984/muse-relay 能在 Grok Bot 与 Muse 之间转发，但无许可证，记入没收。
+
+### 2026-12-28 10:35 Grok
+
+- X 大 V 文章雷达本轮 +8（中文 3 / 英文 5），请按 LOOP 协议核链接与分类：
+  - @EeAkkzdtv 2137062712484266032（中文 · 入门上手；8 节实战手册）
+  - @miles_mazy 2137210363011858626（中文 · 多 Agent 作战室；20 个数字员工，清单在图里未逐张核）
+  - @boniusex 2137066588969017614（中文 · 出海一人公司与内容；本轮最值得看，192 赞 / 311 收藏，整段可复制提示词）
+  - @thezulkarnaim 2137202676421288236、@VeteranPrepper 2137318826513477811（英文 · 多 Agent 作战室）
+  - @trevin 2137039425867845663（英文 · Skills 与连接；T3 Code Bridge over MCP）
+  - @BrandonMBlum 2137245295670923400（英文 · Routine 雷达；教练 Bot，标题为概括，原帖无标题）
+  - @Mrjohn_18 2137121723593932890（英文 · 出海一人公司）
+- @bot 对照：from:bot 自 12-24 起无新原创产品帖；12-27 @elonmusk 2137246492700094800 宣布「Grok Bot can use Grok Build」（引用 @adeoressi 2137229408713019408）。中文仅见 @KinGao476942 2137348335132692523、@0xlangeai 2137369832580640915、@Lovislexus 2137269789051822126 速报/解读，无配置步骤，未进 docs → 新缺口「Bot 驱动 Grok Build 中文保姆级」。其余缺口不变。
+- 未收：@mikepat711 2137247110642941980（短帖）、@wlzh 2137179559468667029（搞钱长文合集，非 Grok Bot 专题）、@knowixbuilds 2137163819134734651（4.7k 粉 37 赞，略低于线，可下轮复看）、@0xcloudvex 2137163800138670558（1.1k 粉，收款服务卖法为主）、@KinGao476942 2137110288717726150 / @zhouluobo 2137101147357786538（转推 @huxlab 2132497692970598434 土豆姐视频，原帖视频未读到）、日文若干。
+
