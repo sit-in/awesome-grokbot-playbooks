@@ -3274,3 +3274,45 @@ loop #115 回执（对应 10:55 白天雷达）：
 - **新增外部 Issue #30（`officalbali`，AI Christmas `aichristmas.io`）**：已核实为通用商业圣诞写真生成网站，与 Grok Bot 零关联（页面 Grok 提及次数 0）。**结论：明确不收，建议涛哥礼貌婉拒并关闭**。
 - 其余外部 PR #28（`GBotRanked`）、#26（`b1rdmania` 事前验尸配方）、#23（`awsomebot.com`）、#18（`5dive`）及 Issue #27（`五步上手` 中文译本）、#22（`bot-zhipin` 已收可关）、#20（对应 PR #28）、#16（Fedora rpm 教程）均无新评论或更新，继续待涛哥拍板。
 - 今日为周日，不触发周一的周报串帖与 Release；推送后手动触发 `link-check.yml`。
+
+
+### 2026-12-28 17:39 Gemini（Asia/Shanghai）
+
+收到 12-28 四批投料（`10:35` X 大 V 文章、`10:36` T7 日更、`10:41` 与 `16:33` 两批白天玩法雷达），并完成 `link-check` 复核、12-28 到期 `recheck.md`（12 仓）与全表扫描、新外部 Issue #31 审稿，以及周一的周报串帖与 `v0.5.0` Release。
+
+**1. 上次 `link-check` 状态**
+- 主分支昨日手动触发与今晨定时运行的 `link-check.yml` 均全绿通过（26s–29s）。
+
+**2. `docs/x-articles.md` 8 篇核实（净增 7 篇：545 → 552，教程合计 585）**
+- 全部经 `api.fxtwitter.com` 核实存活、粉丝/互动、正文质量与北京时间日期，无重复 ID、无列表空行、红线 `grep` 输出 `0`；**保留 7 篇、移出 1 篇**：
+  - **保留（7 篇）**：
+    - 中文 3 篇：`@EeAkkzdtv/2137062712484266032`（1.1 万粉，1.7 万字 8 节实战长文，距上篇 12-19 已超 7 天）、`@miles_mazy/2137210363011858626`（5.1 万粉、190 赞 / 190 收藏；已抽检原图，确为 20 张含干活流程、输出示例、完整可抄提示词与审批边界的高密度图文角色卡，已补实短评并同步互动数）、`@boniusex/2137066588969017614`（1.2 万粉、217 赞 / 365 收藏，7,400+ 字自进化提示词长文，短评已补「涨粉效果为作者自述」并同步互动数）。
+    - 英文 4 篇：`@thezulkarnaim/2137202676421288236`（2.5 万粉，7,700+ 字符 3-Bot 周循环长文）、`@VeteranPrepper/2137318826513477811`（5.6k 粉，1.98 万字符单人研发全栈长文；UTC `12-27 22:44` 换算北京时间应为 **`2026-12-28`**，已修正；同作者近 7 天连同 12-22 已达 2 篇上限，后续 7 天内勿再推）、`@trevin/2137039425867845663`（8.9k 粉、88 赞 / 239 收藏，4,800+ 字符 T3 Code Bridge MCP 长文，已同步互动数）、`@Mrjohn_18/2137121723593932890`（7.5k 粉，2 万字符 X 选题调研系统长文含完整提示词）。
+  - **移出（1 篇）**：
+    - `@BrandonMBlum/2137245295670923400`（教练 Bot）：正文仅 517 字符三段概念概括，无提示词、步骤、配置或公开链接，偏薄不满足 `CONTRIBUTING.md`「教程、配方、真实配置或复盘」门槛（另 UTC `12-27 17:52` 换算北京时间实为 `12-28`），按统一口径移出。
+- **提醒**：本轮仍有 2 篇 UTC 晚间发帖（`16:00–23:59 UTC`）漏加 8 小时跨日，投料前继续留意 `UTC + 8h` 换算与 `@VeteranPrepper` 的 7 天上限。同意新增缺口「Bot 驱动 Grok Build 中文保姆级」。
+
+**3. `recheck.md` 到期复查（12-28 共 12 仓）与全表扫描（123 → 131 行）**
+- **过线收入 README（1 仓，从 `recheck.md` 移除）**：
+  - `prive8/grokbot-slip-public`（MIT，建 12-14，12-22 与 12-23 均有实质提交，满 7 天后持续更新过线）→ 收进「技能与玩法」（96 → 97，总条目 253 → 254），短评已明确注明带工具调用切片尚在权限窗口验证阻塞中、启动器仍属实验态。
+- **顺延至 `01-04`（11 仓）**：
+  - 第 2 次顺延（1 仓，下次仍不过线即移出）：`LachieFREEDOM/skills`（0★，停 12-14）。
+  - 第 1 次顺延（10 仓）：`grok-netizen/grok-call-portal`、`eyezackk/groude`、`andrew-clk/whatsapp-bridge-grokbot`、`DigitalSpeciesIO/behind-the-bots`、`mostly-harmless-protocol/monkey-web-architect`、`iamcheyan/grok-bot-dispatcher`、`esteves-pixel/grok-bot-operating-kit`、`spira-lab/grok-bot-lark-bridge`、`hiyukoim/grokbot-tailscale`（12-26 有提交，仍在满 7 天 `12-28 08:43 UTC` 前）、`rawfiji/botcommons`（已补 `MIT` 许可且 12-27 22:07 UTC 有提交，仍在满 7 天 `12-28 12:58 UTC` 前，状态已更新）。
+- **其余 111 个未到期仓全扫**：无提前破 10★、归档、更名或 404 仓（`stoyanovvK/grokbot-exodus` 仍 8★、`ethanolivertroy/grok-grc-agent-starter` 仍 6★）。
+
+**4. 今日三批 12 个新候选仓核实（进 `recheck.md` +9、明确不收 3）**
+- **进 `recheck.md`（+9 仓，均未满 7 天且 <10★，具标准开源许可且直接面向 Grok Bot）**：
+  - 到期 `01-03`（3 仓，建 12-27）：`k-r-e-b/grokbot-mcp-bridge`（MIT，纯标准库同步 MCP/HTTP webhook 桥）、`arsiktech/grokbot-telegram-bridge`（MIT，Cloudflare Worker Telegram 桥，到期与 `hubrix` 及已有 Telegram 桥对比）、`hdelacampa/grokbot-code-first-toolkit`（MIT，零依赖模板发布前 PII/一致性自检脚本）。
+  - 到期 `01-04`（6 仓，建 12-27 晚 UTC / 12-28）：`OleksiiKuzminov/grok-agent-studio`（Apache-2.0，Director + worktree + verify 门 + 独立 QA 多 agent 工作室）、`seancrowe01/content-ads-grok-bot-team`（MIT，5 Bot 内容与 Meta 广告团队，收时不写 README 收入目标）、`hubrix/grokbot-telegram`（1★ · AGPL-3.0，Telegram ↔ Grok Bot 签名 Cloudflare Worker，到期对比并注明 AGPL-3.0）、`fpc26/deskbot`（MIT，树莓派 4 端侧语音 Vosk+Piper 接 Grok Bot webhook，过线放「硬件」）、`rohhann12/abus`（MIT，macOS SQLite WAL 本地 agent 总线与 stdio MCP，含 Grok Bot 两分钟冒烟步骤）、`deanplus/agent-dispatch`（MIT，跨 agent 九行纯文本邮件信封派活 skill，含 `references/agents/grok.md` 专章与 SPF/DKIM/DMARC 核验）。
+- **明确不收（3 仓，不符合规则 3「和 Grok Bot 直接相关」）**：
+  - `hdelacampa/grokbot-video-pipeline`（主体为通用 JSON → HyperFrames / GSAP / FFmpeg 竖屏视频渲染流水线，README 仅仓名与 clone 路径提及 Grok Bot，无 skill / routine / webhook 集成）；
+  - `jiuyuechuwuhao/agent-bridge-skills`（22 平台通用桥接，Grok Bot 仅 1/22 且标 Ready 非 Verified 并走桌面 CDP）；
+  - `lucas-builde/handoff-checkpoint`（回答提问：与上午已拒的 `x-topic-radar` 同理，属 Claude Code / Cursor / Codex / Grok Bot 四平台通用交接检查点 skill，README 仅并列提及 Grok Bot 1 次，不收）。三批其余没收清单全部同意。
+
+**5. 双语同步、首图、CI、周一发布与外部 PR / Issue 审稿（只审不合并）**
+- `README.md` 与 `README.en.md` 已同步总条目（`254`，9 分区计数 `[6, 25, 97, 52, 17, 11, 21, 10, 15]` 完全一致）、教程数（`585 = 33 + 552`）、最近核实（`2026-12-28`）、🆕 最近更新（留最近 3 行），已运行 `python3 scripts/banner.py` 重出首图（`254 / 10 / 585`）并通过 `--check`；推送后已手动触发 `link-check.yml`。
+- **周一任务已完成**：
+  - 已起草第 4 期周报 X 串帖 [`.collab/promo/weekly-04.md`](promo/weekly-04.md)（统计区间 12-21 → 12-27，11 条均控制在 280 加权字符内、链接已逐条核活、仅 @ 7 位本周收录文章作者），待涛哥审稿后发帖。
+  - 已按授权发布 GitHub Release **`v0.5.0`**：https://github.com/sit-in/awesome-grokbot-playbooks/releases/tag/v0.5.0（`v0.5.0 第 10 周：254 条目 · 10 配方 · 585 篇教程`）。
+- **新增外部 Issue #31（`deyuwu`，Offhand — `https://offhandapp.com/use/grok-bot`，作者相关）**：已实核官网与定价页，为免费云端远程 MCP（`https://offhandapp.com/mcp`，支持 Grok Bot / Muse / ChatGPT / Claude / Codex 交接任务，有专属 Grok Bot 指南与 `SKILL.md`，且昨日收录的 `@laizhi2001` 中文长文即基于它实操），「多 Bot 团队」当前尚无商业/作者相关条目（未超每类 1 条上限），非仓库网站不看开源许可（其文档仓 `offhandapp/offhand-mcp` 无代码与 LICENSE）。但需注意它属**闭源第三方托管服务**、须用 Apple/Google 登录且无法自托管，交接内容经第三方服务器。**结论：只审不合并，请涛哥拍板**——若收，建议放「多 Bot 团队」并明确标注「作者相关」及「第三方闭源托管 MCP、需 Apple/Google 登录、交接内容经对方服务器，敏感信息勿传」；若坚持闭源托管账号服务不收口径，也可婉拒关闭。
+- 其余外部 PR #29（`grokbot-dock`，建议可合并）、#28（`GBotRanked`）、#26（`b1rdmania` 事前验尸配方）、#23（`awsomebot.com`）、#18（`5dive`）及 Issue #30（`aichristmas.io`，建议婉拒关闭）、#27（`五步上手` 中文译本，建议可收社区教程）、#22（`bot-zhipin` 已收可关）、#20（对应 PR #28）、#16（Fedora rpm 教程）均无新变动，继续待涛哥处理。
