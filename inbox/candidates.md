@@ -6577,3 +6577,24 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 - 交易、厂商插件或偏题：speedalchemistremain/mnuair 与 Trackergroknit 交易研究仓、HiddenDestroyer/ltanhl 纸面交易台、getrodinia/rodinia-cursor-plugin 与 cardedgg/carded-plugin 与 gabriel17carmo/smartprime-mcp-plugin 厂商插件、Alkhasyyatulloh 又一批通用 grok skill、lucas-builde/x-topic-radar（选题 skill，Claude / Cursor / Codex / Grok Bot 都能用，不是 Grok Bot 专属）、kaiser6k/GrokGameHelper（Windows 游戏教练浮层，偏个人工具）、hdelacampa/fantasy-grok-bots-hub（幻想体育 bot 目录）、大量 Orca / OpenMausBot / rakazo 平替 fork。
 - 窗口前已下载审过、昨日 T7 未列入的 Kian-hdr/agentic-comms、johnbell9001/grok-bot-game-dev-skills 等，本轮不重开。旧仓 Raystorms/grokbot-dispatcher（10-27 建，让 Grok Bot 驱动 T3 Code 并在完成时被唤醒）只是近期有推送，不按新仓收录。
 - X：@hdelacampa 发了上述三个 MIT 仓；@hacks_jimm53237 连发多个免费 beta 模板（OSHA、VA 债务信、土地能源报价），0 赞，偏个案法律时限，不收；@teeRex247 的 Review Brief 模板无公开仓；交易收益帖、平替推广和已收的 switchboard / grok-bot-backup 不重复。未见新的、比上述 GitHub 仓更值得收的公开玩法。
+
+## 2026-12-28 10:41 Asia/Shanghai · 白天玩法雷达
+
+> 窗口：12-28 10:36 T7 日更批次前后数小时，GitHub 公开搜索（名称 / 描述 / README 含 grok bot、grokbot、grok-bot、multi-bot、SKILL.md、x.ai/bot、grok routine / playbook / template / skill，created:>=2026-12-27，另查 pushed:>=2026-12-28）+ 公开 X 搜索；已对照 README / inbox（含 12-28 10:36 T7）与 12-28 10:20 X 大 V 文章批次去重。理由据仓库描述与 README，待 Claude 核实。
+
+### 推荐
+
+1. [deanplus/agent-dispatch](https://github.com/deanplus/agent-dispatch) - 跨 agent 派活 skill：用九行纯文本信封，把只读请求从 Codex、Gemini App 或 Antigravity 经邮件交给 Dot 或 Grok Bot，也可在本机同步调用 CLI。Grok Bot 一侧用自己的收件箱和一条邮件监听 routine 醒来，先核发件人允许名单和 SPF/DKIM/DMARC，再解析信封；来信只当相关、不当成主人本人授权，不能据此改 routine 或对外发送。按请求键写入账本，重复投递跳过，内容冲突则停。回执只能起草，主人要点 Send。MIT · 12-28 10:14（北京时间）建，10:38 仍有推送。建议分类：🔌 连接与桥接　标签：`skill` `dispatch` `email` `human-approval`
+
+2. [rohhann12/abus](https://github.com/rohhann12/abus) - macOS 上的本地 agent 总线：CLI 加 stdio MCP，让 Grok Bot、Capy、Claude Code、Cursor 共用一份 SQLite 项目状态，并按 handoff / question / decision / status / artifact 交接。消息可 claim、done 或 failed，并按 thread 回看。附 Grok Bot 与 Capy 的两分钟冒烟步骤，测试覆盖 WAL 并发和这一轮往返。只在本机，不负责叫醒对方。MIT · 12-28 07:44 建。与已在 inbox 的 agent-bus 同类，但这是本机库而不是 Cloudflare Worker。建议分类：🔌 连接与桥接　标签：`mcp` `handoff` `sqlite` `local`
+
+### 信号
+
+- [jiuyuechuwuhao/agent-bridge-skills](https://github.com/jiuyuechuwuhao/agent-bridge-skills)（MIT，多 agent 直连桥：向指定会话派活、回读回复，并按配置回报。22 个分支里 grok-bot 走桌面端 CDP，并可读本地 blob。偏本机界面驱动，grok-bot 分支标为 Ready 而非 Verified；12-28 07:55 建）
+
+### 没收
+
+- 同日副本：johnjacobomega33/muse-relay（12-28 10:33 建，MIT，README 指向 AISupplyGuy/muse-relay。后者是 10-19 建的 Muse 与 Grok Bot 双向中继，Vercel + Neon，本次不按新仓收录）。
+- 无许可证或个人归档：zsy619/x-growth-os-ssot（X 增长规则、技能和 Bot 构建提示的个人真源归档，无许可证）、morganmcnabb-morg/Grokagents（Vinted 售卖助手，会代发折扣并接受报价，无许可证）、Ning-quiet/common_grok_bot（描述为 temp）。
+- 厂商广告或偏题：gavinai2026/admyagent-mcp（给 agent 挂赞助卡片的广告市场）、GulfOfAmerica/grok-promptss（Grok 聊天系统提示词，不是 Grok Bot 玩法）、交易研究仓与 sslip.io 标记仓。
+- X：交易收益帖、@hacks_jimm53237 个案法律时限模板、@teeRex247 Review Brief（无公开仓，T7 已记）不重复。@Dahanghait7 的推特运营助手、@apunlisted 的多 agent 设置是 X 长文，无新的公开仓，留给文章侧。未见比上述 GitHub 仓更值得收的公开玩法。

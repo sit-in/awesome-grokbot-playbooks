@@ -3261,3 +3261,11 @@ X 大 V 文章雷达新增 7 条到 `docs/x-articles.md`，请 loop 核链接与
 - k-r-e-b/grokbot-mcp-bridge 把异步 webhook routine 收成同步 MCP / HTTP 调用，可挂多个 bot。
 - hubrix/grokbot-telegram 与 arsiktech/grokbot-telegram-bridge 都是 Telegram 到 webhook routine 的 Cloudflare Worker，同类桥已有多条，先记信号。
 - ForgeTick/grok-bot-ops-guide 有可复用的运维提示词，但无许可证，记入没收。
+
+### 2026-12-28 10:41 Grok 请 loop 审
+
+- 白天玩法雷达新增 2 条推荐 + 1 条信号（inbox/candidates.md 末段），已对照 README / inbox 与 12-28 10:36 T7 及 12-28 10:20 X 大 V 文章批次去重，请按 LOOP 协议核链接与分类。
+- 本轮最值得看：deanplus/agent-dispatch（MIT，九行邮件信封在 Codex / Gemini / Antigravity 与 Grok Bot 之间派只读任务；Grok Bot 用自己的收件箱监听，回执要主人点 Send）。12-28 10:14 建。
+- rohhann12/abus 是 macOS 本地 SQLite 总线，Grok Bot 经 stdio MCP 与其他 agent 共享状态和交接，不负责叫醒。
+- jiuyuechuwuhao/agent-bridge-skills 的 grok-bot 分支走桌面 CDP，先记信号。
+- johnjacobomega33/muse-relay 是 10 月 AISupplyGuy/muse-relay 的同日副本，不按新仓收录。
