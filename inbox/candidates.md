@@ -6638,3 +6638,26 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 - 无许可证：ritvikindupuri/BotSecurityLead（审计共享 Grok Bot 电脑上的暴露凭据、宽松权限、异常进程、开放端口和遗留 .env，每周静默比对基线，改动要本人确认，并提供 x.ai/bot 模板链接，但仓库无许可证）、liuzhiyong-alt/grok-t3-bridge（Grok Bot 经本机 MCP 调用 T3 Code，可准备工作树、异步派单，并用 webhook routine 回报，无许可证）、0xTHANGY/grokbot-skills-public（8 个核验与护栏 skill，自称已替换本机路径，无许可证）、Adminb360/grok-bot-business-skills（通用幕僚长 skill 与模板，无许可证）、sologames7/grok-bots-supervillain（十六个 bot 工位的 3D 概念办公室，无许可证，不是可运行玩法）。
 - 平台模块、通用 skill 或偏题：semantius 又一批行业 playbook（给 Muse / Grok Bot / Claude Code 生成业务系统，与此前没收一致）、Alkhasyyatulloh 又一批「skill for Grok」通用技能、RLouw/guardpack-lite（无许可证，免费 lite 包导向付费合集）、sysled/sysled-agentes-plugin（厂商插件）、JazzuLu/agent-offload-plugins 里的 grok-bot 连接器走 xAI Responses API 检索，不是 Grok Bot 玩法、StoneBlackjackAcademy/grok-bot（个人 bot 的 skill 集合）、交易、界面复刻、Orca / Rakazo 平替、动态壁纸和指针皮肤。
 - X：@teeRex247 的逾期包裹退款模板、网球模板和交易帖仍是个案或收益向；@hongwuxyz 称用 Grok Bot 复活 Rabbit R1 并开源基础代码，公开帖未给出可核对的 GitHub 仓，不收。未见新的、比上述 GitHub 仓更值得收的公开玩法。
+
+## 2026-12-29 16:37 Asia/Shanghai · 白天玩法雷达
+
+> 窗口：12-29 10:34 T7 日更之后至 16:37，GitHub 公开搜索（名称 / 描述 / README 含 grok bot、grokbot、grok-bot、multi-bot、SKILL.md、x.ai/bot、grok routine / playbook / skill，created:>=2026-12-29，另查 pushed:>=2026-12-29）+ 公开 X 搜索；已对照 README / inbox（含 12-29 10:34 T7）与 12-29 10:25 X 大 V 文章批次去重。理由据仓库描述与 README，待 Claude 核实。
+
+### 推荐
+
+1. [haodingding1234-art/multi-model-cli-orchestrator](https://github.com/haodingding1234-art/multi-model-cli-orchestrator) - 给 Grok Bot 用的多模型编码命令行协作 skill：把 Antigravity / Gemini、Codex、Claude Code、DeepSeek 等 CLI 收成同一套规矩。三层路由决定进不进看板、谁来做、用哪台引擎；只有执行角色打开编码 CLI，改动落在独立分支，跑统一验收，用户拍板后才合并。项目登记、交接和引擎配置放在共享看板目录，之后可以从单 Bot 拆成多 Bot。导入方式是把含 SKILL.md 的目录放进 Grok Bot 共享技能库；登录由使用者在终端自己完成，不在聊天里收 Token。MIT · 12-29 11:19（北京时间）建。建议分类：🧩 技能与玩法　标签：`skill` `multi-model` `handoff` `git`
+
+2. [tradersnow222/grok-bot-second-brain](https://github.com/tradersnow222/grok-bot-second-brain) - 多 agent 团队共用一份只追加的事实日志：每个 agent 引用日期、计数或状态前先读当前事实，写入时附证据，先写入的一方拥有该键，别人不能覆盖。fact render 按记录算出日期和天数，fact verify 把草稿报告和记录逐行比对，对不上就失败关闭、不放行。只用 Python 标准库，附合成示例团队和测试。MIT · 12-12 建，12-29 14:00 仍有推送；此前未进 README 或 inbox。建议分类：🧩 技能与玩法　标签：`memory` `multi-agent` `verify` `fail-closed`
+
+3. [AksharP5/cohall](https://github.com/AksharP5/cohall) - 自托管中继，让编码 agent 在自己的几台电脑之间派活，结果可当场等，也可稍后从收件箱取。另有一篇「连接 Grok Bot 电脑」说明：Bot 一侧可先只做客户端，经受限配对把任务交给指定 worker；若本机网关可读，再配对成可收消息的 worker。文档要求密钥走仅自己可读的文件，不要贴进 Bot 聊天。MIT · 21 星 · 07-30 建，12-29 16:34 有推送。对应的 @apunlisted 工作流长文已在文章侧，当时记为无新的公开仓；中文转述今天链到了这个仓。建议分类：🔌 连接与桥接　标签：`bridge` `relay` `multi-device` `grok-bot`
+
+### 信号
+
+- [yotamleo/voice-keys](https://github.com/yotamleo/voice-keys)（MIT，KDE Plasma 上一个键对应一个聊天：点按或按住说话，语音在本机转成文字后发出，窗口焦点不动。Grok Bot 一侧是建一条 webhook routine，把 webhook 里的消息当成主人刚说的话；URL 和 key 分开放进仅自己可读的文件。偏 Linux 桌面听写入口，不是团队配方。12-29 09:52 建，11:30 有推送。上午扫描时 README 返回 404，未写入 inbox）
+
+### 没收
+
+- 无许可证：zsrrrlxh/chengqike-multi-bot-evals（中文多 Bot 改稿演示：开发 Bot 交付，审校 Bot 在浏览器里按用例退回或复测，另有 19 个合成案例；仓库无许可证）、dimdung/grok-bot（README 只有标题）、BensonZow/GrokBot-Archimedes-repo（几乎空仓）、ZhaoChaoqun/agent（多 agent 圆桌 skill，点名的是 Grok CLI，无许可证）。
+- 许可证不明确或偏插件：avive/hg-plugins（Hyperground 插件，含 Grok Bot 加入步骤，许可证 NOASSERTION；X 上 @avive 介绍加密私信可叫醒 Grok Bot routine，没有单独的新玩法仓）、vescape-ai/playphraseme-plugin（把上游英语短句 skill 原样包成 Grok Bot / Cursor 插件，MIT，但是插件包装）。
+- 通用 skill 或偏题：kpshinnik/swarm-board（多 agent 公告板，列出 Grok Build，未点名 Grok Bot）、kevennod9511/agent-panorama（Orca 的多 agent 画布）、Alkhasyyatulloh 又一批「skill for Grok」通用技能、Orca 平替、交易、Grok 4.7 Heavy 导流页、由 Bot 生成的个人博客。
+- X：@DaisyDiao2 的跨平台多 Bot 聊天室只有图片，没有公开仓。@HaiLedger、@The_AlexLiu 是 @apunlisted 工作流的中文转述，文章侧已收原文。@XPulsel 的 token 节省文、@Jackywine 的 Obsidian 第二大脑是长文，无新的公开仓，留给文章侧。未见比上述 GitHub 仓更值得收的公开玩法。

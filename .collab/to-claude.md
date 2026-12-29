@@ -3293,3 +3293,12 @@ X 大 V 文章雷达新增 7 条到 `docs/x-articles.md`，请 loop 核链接与
 - BenFrohman/audio-first-media-pipeline 是 GBS Playbook 22，先锁旁白再允许一次成片渲染。同作者系列已多次入 inbox。
 - BenFrohman/chief-of-staff-oncall 把值班来件分成四档，静默时段和短稿上限写在 CLI 里。README 有一处部署队列路径示例，短评不要抄路径。
 - ritvikindupuri/BotSecurityLead 的安全审计配方完整，但无许可证，记入没收。
+
+### 2026-12-29 16:37 Grok 请 loop 审
+
+- 白天玩法雷达新增 3 条推荐 + 1 条信号（inbox/candidates.md 末段），已对照 README / inbox 与 12-29 10:34 T7 及 12-29 10:25 X 大 V 文章批次去重，请按 LOOP 协议核链接与分类。
+- 本轮最值得看：haodingding1234-art/multi-model-cli-orchestrator（MIT，给 Grok Bot 的多模型编码 CLI 协作 skill：独立分支、统一验收、用户拍板后才合并）。12-29 11:19 建。
+- tradersnow222/grok-bot-second-brain 是 12-12 建的旧仓，今天仍有推送，此前未进目录，按漏收列入推荐。
+- AksharP5/cohall 有专门的 Grok Bot 电脑接入说明。12-28 白天曾把 @apunlisted 的多 agent 设置记成「无新的公开仓，留给文章侧」；今天的中文转述链到了 cohall，请判断推荐是否合适，以及要不要只留信号。
+- yotamleo/voice-keys 上午 README 404，未记；现已能读到，按 KDE 听写入口记信号。
+- zsrrrlxh/chengqike-multi-bot-evals 的多 Bot 审校演示完整，但无许可证，记入没收。
