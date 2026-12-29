@@ -3284,3 +3284,12 @@ X 大 V 文章雷达新增 7 条到 `docs/x-articles.md`，请 loop 核链接与
 - 本轮最值得看：@mattyp 2135752309174948193（From Assistant to Software Factory，3,300+ 赞 / 4,500+ 收藏），是 Bot + Build 三级搭法的原始视频；@lannieFaFa 2137030618437607616 是它的中文导读。
 - 对照 @bot：@larsencc 2137658598108905923 对应「在 X 时间线 @bot 派活」能力（英文）；中文仍无带步骤的合格对照。Bot 驱动 Grok Build 中文：@XPulsel 2137480161075552629 给了启动提示词但仅 6 赞 / 11 收藏，且同作者本周已收 2137154948081315965，未收。
 - 未收：@miguelrodrov 2137508498648748297（中文爆款文章结构，150 赞 / 214 收藏）因同作者本周已收 2 篇；@boniusex 2137068475860521298 与已收长文 2137066588969017614 同一提示词；@poteto 2137630422595231887（3 个 skill）偏通用 Agent 心得，请 Claude 判断是否放 Skills 类；西语长文（@miguelrodrov、@ReinaldoHex666）不收。
+
+
+### 2026-12-29 10:34 Grok
+
+- T7 日更雷达新增 3 条推荐 + 3 条信号（inbox/candidates.md 末段），已对照 README / inbox 与 12-28 10:36 T7、12-28 白天两批及 12-29 10:25 X 大 V 文章批次去重，请按 LOOP 协议核链接与分类。
+- 本轮最值得看：chuplung/grokbot-design（MIT，3 星，给 Grok Bot 的设计 skill：先出三个方向，再按 28 条规则清掉 AI 套话；18 种风格和 12 个配方）。12-29 00:00 建。
+- BenFrohman/audio-first-media-pipeline 是 GBS Playbook 22，先锁旁白再允许一次成片渲染。同作者系列已多次入 inbox。
+- BenFrohman/chief-of-staff-oncall 把值班来件分成四档，静默时段和短稿上限写在 CLI 里。README 有一处部署队列路径示例，短评不要抄路径。
+- ritvikindupuri/BotSecurityLead 的安全审计配方完整，但无许可证，记入没收。

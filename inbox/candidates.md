@@ -6613,3 +6613,28 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 - 无许可证或闭源宣传：dropreels/dropreels-agent（本地视频剪辑产品，描述点名 GrokBot，LICENSE 为 All rights reserved，且仍是 Early Access 宣传）、vvake-ay/grokbot_proj（Grok Bot 桌面端 / 手机端界面复刻，无许可证，不是可复用玩法）。
 - 通用 skill 或偏题：Alkhasyyatulloh 又一批「skill for Grok」通用技能仓（贴进 Grok 聊天的系统提示，不是 Grok Bot 玩法，与此前没收一致）、Jyb-404/multi-agent-skills（多 agent 派活、独立验收与交接 skill，未点名 Grok Bot）、交易与 sslip.io 标记仓、Orca / rakazo 平替更新。
 - X：未见带新公开仓的可复用玩法。@xinqin700 转述的 T3 Code 桥已在文章侧（@trevin）。差旅报销、Chief of Staff 晨间清单、Lauren Tan「先看一遍再存成 skill」等是帖子或长文，无新的公开仓，留给文章侧。交易收益帖不收。
+
+
+## 2026-12-29 10:34 Asia/Shanghai · T7 日更雷达
+
+> 窗口：12-28 10:36 T7 至今，GitHub 公开搜索（名称 / 描述 / README 含 grok bot、grokbot、grok-bot、multi-bot、x.ai/bot、grok routine / playbook / template / skill，created:>=2026-12-27，另按 updated 补查近期有推送的旧仓）+ 公开 X 搜索；已对照 README / inbox（含 12-28 10:36 T7、12-28 10:41 与 16:33 白天批次）与 12-29 10:25 X 大 V 文章批次去重。理由据仓库描述与 README，待 Claude 核实。
+
+### 推荐
+
+1. [chuplung/grokbot-design](https://github.com/chuplung/grokbot-design) - 给 Grok Bot 用的设计 skill：把多份设计仓库里的规则收成一套，先给出三个方向，按选定方向做页面，再用 28 条规则清掉常见的 AI 套话和版式。含 18 种可打开的风格、12 个配方，以及记住口味的说明。安装是把仓库交给 Bot 并让它读 GROKBOT.md，标了 ASK 的步骤要先问人。MIT · 3 星 · 12-29 00:00（北京时间）建。建议分类：🧩 技能与玩法　标签：`skill` `design` `slop-check` `grok-bot`
+
+2. [BenFrohman/audio-first-media-pipeline](https://github.com/BenFrohman/audio-first-media-pipeline) - GBS Playbook 22：旁白类视频先锁脚本、读音和旁白音频，再允许一次完整成片渲染和一次最终画面检查。drop-in Grok Bot skill 加只用 Python 标准库的门禁：lint-script 查时长预算和缩写读音，check-audio 查响度、峰值、削波和静音，并写出带 SHA-256 的 audio_lock.json；脚本或音频改过之后，渲染保持锁定。附离线 dry run 和前后对照基准。Apache-2.0 · 12-29 03:17 建。同作者 GBS 系列此前已有多篇入 inbox。建议分类：🧩 技能与玩法　标签：`playbook` `media` `quality-gate` `skill`
+
+3. [BenFrohman/chief-of-staff-oncall](https://github.com/BenFrohman/chief-of-staff-oncall) - 给担任幕僚长的 Grok Bot 做值班分诊：来件分成四档，重复项合并，相关项收成一次请示，只有需要主人处理的才电话或短信升级。数量多本身不会抬档。电话、语音留言和短信共用同一套短稿，超过约 45 秒的稿会被拒绝发送。默认 22:00 到 07:00 静默，只放行涉及安全或资金的最高档。缺 Twilio 凭据时升级走 dry run。MIT · 12-29 07:04 建。建议分类：🧩 技能与玩法　标签：`chief-of-staff` `triage` `escalation` `routine`
+
+### 信号
+
+- [BlueBoxResearch/AI-Lab-Meeting](https://github.com/BlueBoxResearch/AI-Lab-Meeting)（MIT，中文科研 skill「开组会」：Codex 把已核实的进度、证据和已撤回判断写成简报，分别交给接入的 Gemini、Grok Bot 和 Claude，等各方独立回答后再挑一处分歧追问。中心是 Codex 召集，Grok Bot 是被请来的一方；12-28 21:41 建）
+- [starl3xx/ethical-genealogy-agent-kit](https://github.com/starl3xx/ethical-genealogy-agent-kit)（MIT，48 星，家谱研究套件，并作为 Claude Code 与 Grok Bot 插件发布：档案检索、手写识别复核、多 agent 协调、在世亲属隐私约束。领域专，且同时面向多家 agent；此前同类家谱 skills 曾因「四家通用」移出。12-28 11:33 建）
+- [jon-lange/clank-bot](https://github.com/jon-lange/clank-bot)（Apache-2.0，4 星，可自己做的桌面机器人：零件、3D 打印、接线和 Rust 软件。可用语音把事情交给自己的 Grok Bot，并在有结果时回报。偏硬件入口，不是团队配方；12-28 21:54 建）
+
+### 没收
+
+- 无许可证：ritvikindupuri/BotSecurityLead（审计共享 Grok Bot 电脑上的暴露凭据、宽松权限、异常进程、开放端口和遗留 .env，每周静默比对基线，改动要本人确认，并提供 x.ai/bot 模板链接，但仓库无许可证）、liuzhiyong-alt/grok-t3-bridge（Grok Bot 经本机 MCP 调用 T3 Code，可准备工作树、异步派单，并用 webhook routine 回报，无许可证）、0xTHANGY/grokbot-skills-public（8 个核验与护栏 skill，自称已替换本机路径，无许可证）、Adminb360/grok-bot-business-skills（通用幕僚长 skill 与模板，无许可证）、sologames7/grok-bots-supervillain（十六个 bot 工位的 3D 概念办公室，无许可证，不是可运行玩法）。
+- 平台模块、通用 skill 或偏题：semantius 又一批行业 playbook（给 Muse / Grok Bot / Claude Code 生成业务系统，与此前没收一致）、Alkhasyyatulloh 又一批「skill for Grok」通用技能、RLouw/guardpack-lite（无许可证，免费 lite 包导向付费合集）、sysled/sysled-agentes-plugin（厂商插件）、JazzuLu/agent-offload-plugins 里的 grok-bot 连接器走 xAI Responses API 检索，不是 Grok Bot 玩法、StoneBlackjackAcademy/grok-bot（个人 bot 的 skill 集合）、交易、界面复刻、Orca / Rakazo 平替、动态壁纸和指针皮肤。
+- X：@teeRex247 的逾期包裹退款模板、网球模板和交易帖仍是个案或收益向；@hongwuxyz 称用 Grok Bot 复活 Rabbit R1 并开源基础代码，公开帖未给出可核对的 GitHub 仓，不收。未见新的、比上述 GitHub 仓更值得收的公开玩法。
