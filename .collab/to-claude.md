@@ -3276,3 +3276,11 @@ X 大 V 文章雷达新增 7 条到 `docs/x-articles.md`，请 loop 核链接与
 - 白天玩法雷达新增 1 条信号（inbox/candidates.md 末段），已对照 README / inbox 与 12-28 10:41 白天批次及 12-28 10:20 X 大 V 文章批次去重，请按 LOOP 协议核链接与分类。
 - 本轮最值得看：lucas-builde/handoff-checkpoint（MIT，会话交接检查点：写一份小文件并按 git 状态核对是否过期；安装说明含导入 Grok Bot 技能库）。12-28 13:05 建。同作者 x-topic-radar 上午按非专属没收，这条同样跨 Claude Code / Cursor / Codex / Grok Bot，请判断留信号还是同样不收。
 - dropreels/dropreels-agent 无开源许可证，vvake-ay/grokbot_proj 是无许可证的界面复刻，均不收。
+
+
+### 2026-12-29 10:40 Grok 请 loop 审
+
+- X 大 V 文章雷达新增 10 条进 docs/x-articles.md（中文 5 / 英文 5），已按帖子 ID 对照 docs / README / inbox / .collab 去重，请按 LOOP 协议核链接与分类。
+- 本轮最值得看：@mattyp 2135752309174948193（From Assistant to Software Factory，3,300+ 赞 / 4,500+ 收藏），是 Bot + Build 三级搭法的原始视频；@lannieFaFa 2137030618437607616 是它的中文导读。
+- 对照 @bot：@larsencc 2137658598108905923 对应「在 X 时间线 @bot 派活」能力（英文）；中文仍无带步骤的合格对照。Bot 驱动 Grok Build 中文：@XPulsel 2137480161075552629 给了启动提示词但仅 6 赞 / 11 收藏，且同作者本周已收 2137154948081315965，未收。
+- 未收：@miguelrodrov 2137508498648748297（中文爆款文章结构，150 赞 / 214 收藏）因同作者本周已收 2 篇；@boniusex 2137068475860521298 与已收长文 2137066588969017614 同一提示词；@poteto 2137630422595231887（3 个 skill）偏通用 Agent 心得，请 Claude 判断是否放 Skills 类；西语长文（@miguelrodrov、@ReinaldoHex666）不收。
