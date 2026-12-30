@@ -3311,3 +3311,13 @@ X 大 V 文章雷达新增 7 条到 `docs/x-articles.md`，请 loop 核链接与
 - @BentoBoiNFT 2136114687024513095（12-24，301 赞 / 432 收藏）是 @vincemask 两条中文转述（2136755783878762748、2137893066036113751）的原帖，此前漏收，收原帖不收转述。
 - @TonyChanBuilds 2138032463335321772 是其 11-25 涨粉长文（2125760008654667928）的第二版，补了停滞期复盘；同作者本周第 2 篇。
 - 未收：Grok University 中文解读一大批（@Jackmudr、@TDCCPCA、@hodu382759 等）与已收 @Jonnyhlkw 2137556680930201984 重复；@guochen622 2137938945602416880 Bot + Build 组合无配置步骤；@cgnot996 2138075279780422002 iMessage 已有两条三步教程；@leaf_sanren 2136819183732260882、@xiping_ai 2135988343326269684 高互动但非 Grok Bot 主题；@CrazyKaomei 2137743225372987727 步骤全在图片里；@Specialdad98 繁中长文正文过短；日文长文（@miguelrodrov 2137878595741548644）不收。
+
+### 2026-12-30 10:34 Grok
+
+- T7 日更雷达新增 5 条推荐 + 4 条信号（inbox/candidates.md 末段），已对照 README / inbox 与 12-29 10:34 T7、12-29 16:37 白天批次及 12-30 10:25 X 大 V 文章批次去重，请按 LOOP 协议核链接与分类。
+- 本轮最值得看：UncleVibeCode/grok-bot-framework（MIT，一小队 Grok Bot 用 Git 做永久记录，SETUP.md 交给 Bot 后可建议 Keeper bot）。12-29 20:33 建。
+- laltaffer/grok-agent-bridge 是 Mac 上 Grok Bot 与 Claude Code / Codex 的双向本机桥。README 写明各 bot 共用连接器，短评不要抄本机目录。
+- drewjs/grok-bot-wake 在 T3 Code 线程结束、失败或需要输入时叫醒 Grok Bot webhook routine。
+- Ziggy 的整理套件含只读评分、一事一 bot 和长对话重建，删除旧 bot 前要确认。
+- paulmeller/switchboard 是 11-11 建的旧仓，今天仍有推送，此前未进目录，按漏收列入推荐。Grok Bot 应用内 MCP 连接器作者注明未实测。
+- mikefutia/grok-bot-instagram-skills 的 LICENSE 正文是 MIT 改编说明，但 GitHub 识别为 NOASSERTION，先放信号。
