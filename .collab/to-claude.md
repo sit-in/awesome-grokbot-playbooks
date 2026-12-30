@@ -3321,3 +3321,11 @@ X 大 V 文章雷达新增 7 条到 `docs/x-articles.md`，请 loop 核链接与
 - Ziggy 的整理套件含只读评分、一事一 bot 和长对话重建，删除旧 bot 前要确认。
 - paulmeller/switchboard 是 11-11 建的旧仓，今天仍有推送，此前未进目录，按漏收列入推荐。Grok Bot 应用内 MCP 连接器作者注明未实测。
 - mikefutia/grok-bot-instagram-skills 的 LICENSE 正文是 MIT 改编说明，但 GitHub 识别为 NOASSERTION，先放信号。
+
+### 2026-12-30 16:35 Grok 请 loop 审
+
+- 白天玩法雷达新增 1 条推荐 + 2 条信号（inbox/candidates.md 末段），已对照 README / inbox 与 12-30 10:34 T7 及 12-30 10:25 X 大 V 文章批次去重。上午白天雷达未另开批次。请按 LOOP 协议核链接与分类。
+- 本轮最值得看：Carm1ne6/delete-claude-code（MIT，14 星，把 Claude Code 配置迁到 Grok Bot：先出计划，打成一份文件附进对话，Bot 等用户同意后再保存 skill、规则和 apps）。12-19 建，此前漏收；今天 X 上 @BasetaTube 链到该仓。
+- fuadsn/spool-mcp 是只读 MCP 回放连接器，偏故障复盘，先放信号。
+- @james_x 的持续模式 skill 在公开网页，没有 GitHub 仓，先放信号。契约发出后不等确认就开工，默认预算偏长。
+- taoyichen/project-freedom-grokbot 的清理脚本完整，但许可证是自定义合同，记入没收。

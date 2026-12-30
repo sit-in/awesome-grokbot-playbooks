@@ -6691,3 +6691,25 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 - 无许可证：anianianisingh123-jpg/grok-bot-multi-agent-system（个人多 agent 架构与模板，无许可证）、bemor187/jobkit（求职助手脚本与 skill，无许可证）、dsinghal7720-cpu/grok-bot-hotel-ops（酒店运营多助手自述，无许可证）、Joao-Maykom-Ribeiro/Monitoramento-Grok-bot（摘要 bot 的权限案例，无许可证）、gsangeryee/hermes-multi-bot-kit（Hermes 多 Bot 模板，无许可证）、xinlihhh/accounting-agent-workflows（会计流程样例，导向付费包，无许可证）、doyeonjeong/four-bots（四个 Grok bot 做 YouTube 的展示页，无许可证）、0xkaize/grok-bot（个人手册站，无 README、无许可证）。
 - 空仓、偏题或不是玩法：svanhoesen6987/GrokBotConnector（空仓）、nolanfound/Grokbot-FrameVault（网页视频下载扩展）、vimapeco24/grok-bot-flow（纸面交易流水线）、94carlsmith/Grok-bot（xAI Python SDK 副本）、TokuEng/toku-plugin 与 FuelMyAgent/fuelmyagent-plugin（厂商插件）、nicolasortizzz/agent-relay-mcp（描述写 Codex 与 Grok Bot 中继，README 却是 ChatGPT MCP 套件）、Alkhasyyatulloh 又一批通用 grok skill、交易、Orca 平替、主题和由 Bot 生成的站点。
 - X：@teeRex247 的报税复查模板仍是个案。@robertdhawley 的 Spotify DJ 插件此前已按厂商插件记入没收。@iphonegalaxymd 的数据经纪商移除 skill 是长文，无新的公开仓，留给文章侧。交易收益帖、通用 skills 清单和目录模板宣传不收。未见比上述 GitHub 仓更值得收的公开玩法。
+
+
+## 2026-12-30 16:35 Asia/Shanghai · 白天玩法雷达
+
+> 窗口：12-30 10:34 T7 日更之后至 16:35，GitHub 公开搜索（名称 / 描述含 grok bot、grokbot、grok-bot、multi-bot、x.ai/bot、grok routine / playbook / skill，created:>=2026-12-30，另按 pushed 与 topic:grok-bot 补查更新的旧仓）+ 公开 X 搜索；已对照 README / inbox（含 12-30 10:34 T7）与 12-30 10:25 X 大 V 文章批次去重。理由据仓库描述与 README，待 Claude 核实。
+
+### 推荐
+
+1. [Carm1ne6/delete-claude-code](https://github.com/Carm1ne6/delete-claude-code) - 一条命令把 Claude Code 里的说明、规则、skill、斜杠命令、子代理、MCP 和权限迁到 Codex、Antigravity 或 Grok Bot。不加写入参数时只打印计划。Grok Bot 没有可直接拷入的本机配置，所以工具打成一份 Markdown，附到对话里；Bot 先说明要保存什么，等用户同意后再写入。技能和斜杠命令变成全队共享的私有 skill；子代理逐个问是做成 skill 还是单独的 Bot；MCP 的密钥走安全卡片，不进聊天，配置里手写的密钥也不会写进这份文件。hooks、记忆和插件不迁移。MIT · 14 星 · 12-19 建，12-20 后未再推送；此前未进 README 或 inbox。今天 X 上有帖链到这个仓。建议分类：🧩 技能与玩法　标签：`migration` `claude-code` `skill` `grok-bot`
+
+### 信号
+
+- [fuadsn/spool-mcp](https://github.com/fuadsn/spool-mcp)（MIT，把一次 MCP 工具会话录下来，收成可离线打开的 HTML，再按记录回放、改其中一次返回并对比差异。Grok Bot 一侧是只读命令连接器，提供时间线、查看和回放；README 写明命令连接器和文件在同一账号的各 bot 之间共用。偏 MCP 故障复盘工具，不是团队配方。12-15 建，12-30 16:04 仍有推送）
+- [@james_x 帖 2138188256995053586](https://x.com/james_x/status/2138188256995053586)（给 Grok Bot 的持续模式 skill：先写清完成条件和预算，再按规划、执行、验证循环推进，只有做完、预算用完或碰到必须由人决定的动作才停。skill 放在公开网页，没有 GitHub 仓。3 赞。默认最多 30 轮或 6 小时，且契约发出后不等确认就开工）
+
+### 没收
+
+- 许可证不是常规开源许可：taoyichen/project-freedom-grokbot（审计人设膨胀、失效 skill 指针和无效 hooks，默认 dry-run 后可重置成五条操作立场；LICENSE 是自定义的开放研究互惠与反圈地合同，GitHub 识别为 NOASSERTION。12-30 12:20 建）
+- 无许可证或空仓：piyasak/TangTao（描述是一人加一个 Grok Bot 的自动流程，README 404，无许可证）、thebusyfarmer24-del/Grok-bot（README 几乎只有标题）
+- 偏题或厂商插件：chaoleiwong/botteam（终端多 agent 工作台，接的是 Grok CLI，README 未提 Grok Bot）、Clave-AI/clave-plugin（餐厅运营插件）、threews/three-ws-3d-studio（3D 生成插件，12-30 08:30 有推送）、swcstudiospace/PumpDesk（迷因币交易台，X 上配收益截图）、Alkhasyyatulloh 又一批通用 grok skill、Grok Bot 替代品与由 Bot 生成的站点。
+- 已在 inbox 点名、不重复：BenFrohman/grokbot-field-guide（12-20 信号里作为同作者同批列出；作者今天在 X 再发了一次）。
+- X：@wonoh74 介绍 Teams 频道里 routine 可以不靠提及就运行，是产品说明，无公开仓。@g4nhw7jczUw0YE6 的夜间技能改版回放没有公开仓，留给文章侧。交易收益帖不收。
