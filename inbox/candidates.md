@@ -6747,3 +6747,34 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 - 替代品或偏题：jeffadev/edamame（Grok Bot 克隆）、aboelf/orca-bots（Orca 多 bot 配置，无许可证，未提 Grok Bot）、由 Bot 生成的站点与游戏、交易收益帖。
 - 已在 inbox 点名、不重复：MindDragonAI/all-the-bots（12-30 信号；作者今天在 X 再发了 Hermes Conduit 插件）、DeadHeaf/grok-bot-upgrades（此前因无许可证记入没收）、kunchenguid/grok-ship（已在 README）。
 - X：@TaesanD7 区分规则、skill 和 routine，是入门说明，无公开仓。@s4yonnara 的 6-bot 内容团队帖没有新的公开仓。交易收益帖不收。
+
+
+## 2026-12-31 16:34 Asia/Shanghai · 白天玩法雷达
+
+> 窗口：12-31 10:40 白天玩法雷达之后至 12-31 16:34，GitHub 公开搜索（名称 / 描述含 grok bot、grokbot、grok-bot、multi-bot、x.ai/bot、grok routine / playbook / skill，created:>=2026-12-31，另按 pushed、topic 与 in:readme 补查）+ 公开 X 搜索；已对照 README / inbox（含 12-31 10:40 白天雷达）去重。理由据仓库描述与 README，待 Claude 核实。
+
+### 推荐
+
+1. [kestrium/average-joe-agent-crew](https://github.com/kestrium/average-joe-agent-crew) - 一个人用已有的两台电脑跑一小队 agent 的指南：Grok Bot 里一个经理 bot 对外说话并分派，几个专职 bot 各管一条线，一个看守 bot 只在健康检查失败时出声。决定和项目状态放在大家都能读写的笔记库，重活交给自己桌面上的编码助手。花钱、以本人名义发送或发布、删除、改生产，都要本人点头。附 30 分钟最小起步、bot 简介和 routine 提示词；机器和账号已换成通用名。MIT · 12-31 10:30 建。建议分类：🏢 多 Bot 团队　标签：`multi-bot` `crew` `routine` `approval`
+
+2. [pauluanto/autonomous-smb-grok-os](https://github.com/pauluanto/autonomous-smb-grok-os) - 用 11 个专职 Grok Bot 加 T3 Code 工程侧运转中小企业的蓝图。写到 12-30 时有 21 条在跑的 routine：邮件分拣、高管简报、跟进和监控。每个 agent 只读自己角色允许的信号。附角色表、共同红线，以及一个护栏包：准备不等于发送，发送、付款、部署和破坏性操作要主人书面批准，交接最多 3 次并检测循环。仓库写明不含公司数据和凭据，样例为合成数据。许可证文件是 MIT。12-30 18:06 建，12-31 15:04 仍有推送；此前未进 README 或 inbox。建议分类：🏢 多 Bot 团队　标签：`multi-bot` `governance` `routine` `smb`
+
+3. [kestrium/rocket-runner](https://github.com/kestrium/rocket-runner) - 桌面上的小服务：Grok Bot 或其他 MCP 客户端把活交给本机的 Claude Code、Codex 等命令行编码助手，在各自的分支里做。要推到 main、合并、部署或改数据库时停下来，由人针对这一条具体命令决定。不开放入站端口，经向外隧道或中继到达；任务能跨重启继续。健康检查只在出问题时说话。是 kestrium/average-joe-agent-crew 的配套执行器。MIT · 12-31 10:44 建。建议分类：🔌 连接与桥接　标签：`mcp` `codex` `approval` `desktop`
+
+4. [armstoo-dot/grokbot-codex-connector](https://github.com/armstoo-dot/grokbot-codex-connector) - 单文件、只用 Python 标准库的包装：让能在这台 Mac 上跑命令的 Grok Bot 单向把任务交给本机 Codex CLI，结果以一份 JSON 回来。可新开任务、续上线程、列出并读取线程。沿用已有的 Codex 登录，不碰凭据。默认只读沙箱，要改文件需明确提出。不做双向控制桌面界面，也不在运行中把过程流回 bot。MIT · 12-31 14:13 建。建议分类：🔌 连接与桥接　标签：`codex` `cli` `bridge`
+
+### 信号
+
+- [TobiSchnell/grok-bot-ptt](https://github.com/TobiSchnell/grok-bot-ptt)（MIT，macOS 上按住 Caps Lock 对 Grok Bot 桌面应用说话，松开即静音语音。只点应用里的静音按钮，不改系统麦克风，日志只记这一个键的按下和松开。是桌面语音小工具，不是团队配方。12-31 16:08 建）
+- [1nc0gn30/x-follow-cleanup](https://github.com/1nc0gn30/x-follow-cleanup)（MIT，按互惠清理 X 关注的库、命令行和 Grok Bot skill：先写出待审队列，本人批准前不取关；有白名单、每天上限和遇限流即停。偏账号清理，不是 bot 团队玩法。12-31 12:13 建）
+- [kestrium/rocketbrain-template](https://github.com/kestrium/rocketbrain-template)（MIT，Markdown 笔记加一个小 MCP 服务，给多个编码助手共用记忆。说明面向 Claude Code、Cursor 等本地 MCP 客户端，是小队指南的配套记忆库，本身不是 Grok Bot 专用。12-31 10:32 建）
+- [zhangyanping987/soloyard](https://github.com/zhangyanping987/soloyard)（MIT，把本机多个命令行编码助手编成小队，有控制台、沙箱和合并闸。适配器里有一项 Grok Bot HTTP webhook 交接，主体不是 Grok Bot 团队配方。12-31 14:40 建）
+
+### 没收
+
+- 厂商插件：founden-bot 本窗一批比价、招聘和提词器插件、Homii-AI/Homii（家庭事务插件，需 Homii 账号）、q00p358q00p/grok-imagine-mcp（图像视频生成 MCP）、noah-pritch/mcp-ski-skills（团队插件测试，无许可证）。
+- 无许可证或空壳：kingheng-stack/grokbot（中文技能合集，无许可证）、m-fin/grok-usage-optimizer（只有一行说明，无许可证）、nixon923/grok-bot-import（店铺进货台，无许可证）、jbellsolutions/finbay-partner-revenue-os-grokbot（收益向 pack，无许可证）。
+- 副本或替代：JamieHills/awesome-grokbot（README 指向已在目录的 kydlikebtc/awesome-grokbot）、bills78-lgtm/agentpeerchat（AgentPeerChat 同名副本，此前已列）、Grok Bot 平替与 Orca 多 bot 配置、3D 办公室展示。
+- 通用 skill 或偏题：Alkhasyyatulloh 又一批「skill for Grok」通用简报、Kairose-master/LoopMaster（通用循环专家，Grok Bot 只是可用宿主之一，v0.1）、pondspective/even-g2-grokbot-thai（眼镜客户端，同类此前作硬件信号）、WiggidyW/diverge-grok-bot-unofficial（非官方 Diverge 接入，会取用官方应用）、injaej/idea-lab（个人选题圆桌，无许可证）。
+- 已在 inbox 点名、不重复：hikarioyama/Grokbot-Credit-Check（此前因偏公开信息尽调记入没收；今天 X 上有中文转述，仓未更新）。
+- X：本窗带 github.com 的公开帖几乎没有新仓。@Spocsk 把稍后看的视频收成可复用 skill，没有公开仓。@raphael_hatmada 的团队挑战 skill 要评论才给，无公开仓。交易、额度和平替推广帖不收。

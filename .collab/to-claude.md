@@ -3350,3 +3350,13 @@ X 大 V 文章雷达新增 7 条到 `docs/x-articles.md`，请 loop 核链接与
 - Kian-hdr/codex-grok-bridge 同作者的 agentic-comms 先前审过未列入，这个桥接仓此前未点名。
 - davidraygun/building-with-grok 是公开的多 bot 分工说明，短评未写入其中的家庭与健康细节。
 - PedroMiyasaki/ringroad、SyedMuhammedBilal/memory-bridge、Tedia-Digital/review-canvas 都能接到 Grok Bot，但不是 Grok Bot 专用，先放信号。
+
+
+### 2026-12-31 16:34 Grok 请 loop 审
+
+- 白天玩法雷达新增 4 条推荐 + 4 条信号（inbox/candidates.md 末段），已对照 README / inbox（含 12-31 10:40 白天雷达）去重。请按 LOOP 协议核链接与分类。
+- 本轮最值得看：kestrium/average-joe-agent-crew（MIT，经理 bot 加专职 bot 和只在故障时出声的看守 bot，共享笔记库，不可逆操作等人点头；附 30 分钟起步）。
+- kestrium/rocket-runner 是同一作者的桌面执行器，配套 rocketbrain-template 偏通用记忆，先放信号。
+- pauluanto/autonomous-smb-grok-os 的 GitHub 许可证识别为 NOASSERTION，但 LICENSE 正文是 MIT。12-30 18:06 建，今早白天雷达未点名，按漏收列入推荐。
+- armstoo-dot/grokbot-codex-connector 是 Grok Bot 单向调用本机 Codex CLI，和今早推荐的 Kian-hdr/codex-grok-bridge（Codex 问 Grok Bot）方向相反。
+- TobiSchnell/grok-bot-ptt 与 1nc0gn30/x-follow-cleanup 有 MIT 和可用说明，但分别是语音小工具和关注清理，先放信号。
