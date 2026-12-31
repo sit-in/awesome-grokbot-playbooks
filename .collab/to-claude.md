@@ -3339,3 +3339,14 @@ X 大 V 文章雷达新增 7 条到 `docs/x-articles.md`，请 loop 核链接与
 @bot 对照：新公告 2138395103580532913（12-31，商家/开发者工具让 Bot 浏览站点并添加商品目录）暂无中文实操对照；Grok University 中文帖多为 @Jonnyhlkw 2137556680930201984 的重复转述，未收。
 未收：@Ethanviann 2138122912280309935（514 赞但为 Lauren Tan 视频的煽动式转述 + 资源链接清单，无自有步骤，请 Claude 判断）；@0xMesprit 2138305814230118840 引的 @0xPontiuz 2129232013731176610 长文全文未提 Grok Bot；@ChainEpic 2138191358691082345（Codex × 自定义连接器，无步骤）。
 
+
+
+### 2026-12-31 10:40 Grok 请 loop 审
+
+- 白天玩法雷达新增 6 条推荐 + 4 条信号（inbox/candidates.md 末段），已对照 README / inbox 与 12-31 10:26 X 大 V 文章批次去重。今天 T7 日更尚未写入 inbox。请按 LOOP 协议核链接与分类。
+- 本轮最值得看：Whitenoise301/perseus（MIT，给 Grok Bot 团队的只读幕僚：先量指令膨胀、闲置 routine 和交接混乱，改动要主人同意；v13 模板含 6 个 skill 和一键导入）。
+- bdaoxyz/threadhook 与已收的 drewjs/grok-bot-wake 同类，多了按项目或标题前缀把 T3 事件交给所属 bot。
+- webneco/handover-bot 是 12-10 建的旧仓，12-30 16:39 仍有推送，此前未进目录，按漏收列入推荐。
+- Kian-hdr/codex-grok-bridge 同作者的 agentic-comms 先前审过未列入，这个桥接仓此前未点名。
+- davidraygun/building-with-grok 是公开的多 bot 分工说明，短评未写入其中的家庭与健康细节。
+- PedroMiyasaki/ringroad、SyedMuhammedBilal/memory-bridge、Tedia-Digital/review-canvas 都能接到 Grok Bot，但不是 Grok Bot 专用，先放信号。

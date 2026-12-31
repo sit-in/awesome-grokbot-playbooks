@@ -6713,3 +6713,37 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 - 偏题或厂商插件：chaoleiwong/botteam（终端多 agent 工作台，接的是 Grok CLI，README 未提 Grok Bot）、Clave-AI/clave-plugin（餐厅运营插件）、threews/three-ws-3d-studio（3D 生成插件，12-30 08:30 有推送）、swcstudiospace/PumpDesk（迷因币交易台，X 上配收益截图）、Alkhasyyatulloh 又一批通用 grok skill、Grok Bot 替代品与由 Bot 生成的站点。
 - 已在 inbox 点名、不重复：BenFrohman/grokbot-field-guide（12-20 信号里作为同作者同批列出；作者今天在 X 再发了一次）。
 - X：@wonoh74 介绍 Teams 频道里 routine 可以不靠提及就运行，是产品说明，无公开仓。@g4nhw7jczUw0YE6 的夜间技能改版回放没有公开仓，留给文章侧。交易收益帖不收。
+
+
+## 2026-12-31 10:40 Asia/Shanghai · 白天玩法雷达
+
+> 窗口：12-30 16:35 白天玩法雷达之后至 12-31 10:40，GitHub 公开搜索（名称 / 描述含 grok bot、grokbot、grok-bot、multi-bot、x.ai/bot、grok routine / playbook / skill，created:>=2026-12-30，另按 pushed 与 topic:grok-bot 补查更新的旧仓）+ 公开 X 搜索；已对照 README / inbox（含 12-30 16:35 白天雷达）与 12-31 10:26 X 大 V 文章批次去重。今天 T7 尚未写入 inbox。理由据仓库描述与 README，待 Claude 核实。
+
+### 推荐
+
+1. [Whitenoise301/perseus](https://github.com/Whitenoise301/perseus) - 给 Grok Bot 团队的只读幕僚：先量指令膨胀、闲置 routine 和交接混乱，再给出按例外排序的短清单。把始终加载的目录成本和按需打开的正文成本分开报。改动要主人点头，并由拥有这项工作的 bot 自己改。另有共享资料库的指针规则，以及把公版书做成可检索卡片的 skill。仓库是去掉个人数据的 v13 模板：6 个 skill、8 条规则、1 个可选的每周只读检查。有一键导入模板。MIT · 12-30 20:18 建。建议分类：🧩 技能与玩法　标签：`skill` `bot-team` `cleanup` `read-only`
+
+2. [bdaoxyz/threadhook](https://github.com/bdaoxyz/threadhook) - Mac 上的小程序，监视本机 T3 Code。线程结束、失败、取消或提问时，按项目或标题前缀把事件直接发给拥有该线程的那个 Grok Bot webhook routine，而不是先叫醒一个中转 bot 再转发。可先只记录、不发送。密钥只放在仅本人可读的文件里，不进聊天和日志。T3 的事件流不是稳定接口，字段变了会停下而不是猜。与已在 inbox 的 drewjs/grok-bot-wake 同类，差别是按归属把一次事件只交给一个 bot。MIT · 12-31 01:47 建。建议分类：⏰ Routine 与摘要　标签：`webhook` `t3-code` `routing` `routine`
+
+3. [tomj20wils-rgb/wilsscout](https://github.com/tomj20wils-rgb/wilsscout) - 给 Grok Bot 的本地小工具：Bot 先用自带的 X 搜索，把结果存成文件而不在对话里展开，再由 WilsScout 过滤、排序，打出更短的候选名单。可找值得回复的帖、选题，或自己帖子下的回复。它不联网、不抓取、不要 API key，也不发帖；草稿由人批准。MIT · 12-30 16:55 建。建议分类：🧩 技能与玩法　标签：`x` `token` `cli` `approval`
+
+4. [webneco/handover-bot](https://github.com/webneco/handover-bot) - 一个 Grok Bot：把另一个 bot 的长对话收成短交接条，写明目标、决定、已做、待做和关键引用，再贴进新 bot 接着做。只读最近一段对话；密钥类内容写成 [REDACTED]。不会自动触发，也不能清空原对话。有一键导入模板。MIT · 12-10 建，12-30 16:39 仍有推送；此前未进 README 或 inbox。建议分类：🧩 技能与玩法　标签：`handover` `skill` `template`
+
+5. [davidraygun/building-with-grok](https://github.com/davidraygun/building-with-grok) - 公开说明一套约 20 个专职 bot 怎么分工：只跟一个前门 bot 说话，由它分派；邮件事件和定时 routine 叫醒对应专职 bot；新 routine 默认关闭，等人打开。跨模型协作由一个 crew lead 调度其他编码助手，写代码的一方不审自己的代码，上线要人批准。实际系统是私有的，仓库只写组织方式和教训。MIT · 12-30 20:44 建。建议分类：🏢 多 Bot 团队　标签：`multi-bot` `orchestration` `approval`
+
+6. [Kian-hdr/codex-grok-bridge](https://github.com/Kian-hdr/codex-grok-bridge) - 在 Codex 里向指定的 Grok Bot 提问，答案回到原来的对话。Codex 发一次签名 webhook，bot 把一条文字结果写到临时信箱，等待中的 MCP 调用再交回提问的那次对话。Mac 休眠时答案可在中继上保留，醒来后按原请求编号取回。回复按不可信文本处理，桥本身不让 bot 控制这台 Mac、其余对话或文件。MIT · 12-30 13:18 建。同作者的 agentic-comms 先前审过，这个仓此前未点名。建议分类：🔌 连接与桥接　标签：`codex` `mcp` `webhook` `bridge`
+
+### 信号
+
+- [PedroMiyasaki/ringroad](https://github.com/PedroMiyasaki/ringroad)（MIT，一个 skill：把公司情况讲一遍，生成一个工程主管、各业务负责人和每个仓库一个 bot 的团队。聊天侧可以是 Grok Bot，也可以是 OpenBot、ChatGPT dots 或 Claude Duet；写代码侧是另一类工具。测得最多的是 OpenBot 加 Orca，不是 Grok Bot 专用配方。12-30 19:59 建）
+- [SyedMuhammedBilal/memory-bridge](https://github.com/SyedMuhammedBilal/memory-bridge)（MIT，在 Claude Code、Cursor、Codex 和 Grok Bot 等之间转换长期记忆和规则，保留日期、分类和来源。偏通用迁移工具。12-28 建，12-30 18:28 有推送）
+- [Tedia-Digital/review-canvas](https://github.com/Tedia-Digital/review-canvas)（MIT，agent 需要人做决定时，在浏览器里生成一页，把问题和选项放在对应位置，人点选后送回对话。支持 Claude Code、Codex 和 Grok Bot。偏通用评审页。12-29 建，12-30 23:10 有推送）
+- [zerotorr/mac-mini-fleet](https://github.com/zerotorr/mac-mini-fleet)（MIT，家用 Mac mini 机群的 LaunchAgents、Docker/Caddy 模板和健康检查，说明由 Grok Bot 维护。公开副本已换成示例主机名和占位符。偏机器运维模板，不是 bot 团队玩法。12-31 02:15 建）
+
+### 没收
+
+- 厂商插件：mXiyaan/signupkit-plugin（Signupkit 插件）、Stagetrac/GROK-PLUGIN（Stagetrac 连接）、leaknix/breach-check-mcp（托管泄露查询 MCP）。
+- 无许可证：MrRichyDaDev/agent-dashboard（佣金看板）、ValentinSeyl-sys/ai-inbox-guide（用私有 GitHub 仓让 Grok Bot 和 ChatGPT Dot 交换任务）、pancyyy83-maker/multi-agent-slack-guide（Slack 里接多个助手的说明）、cacherefresh/TEMPLATE-REPO-WITH-GROKBOT-LEADENGINEER（个人仓库模板）。
+- 替代品或偏题：jeffadev/edamame（Grok Bot 克隆）、aboelf/orca-bots（Orca 多 bot 配置，无许可证，未提 Grok Bot）、由 Bot 生成的站点与游戏、交易收益帖。
+- 已在 inbox 点名、不重复：MindDragonAI/all-the-bots（12-30 信号；作者今天在 X 再发了 Hermes Conduit 插件）、DeadHeaf/grok-bot-upgrades（此前因无许可证记入没收）、kunchenguid/grok-ship（已在 README）。
+- X：@TaesanD7 区分规则、skill 和 routine，是入门说明，无公开仓。@s4yonnara 的 6-bot 内容团队帖没有新的公开仓。交易收益帖不收。
