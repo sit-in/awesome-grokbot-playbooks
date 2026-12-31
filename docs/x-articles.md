@@ -222,6 +222,7 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [Grok Bot 配 +1 美国号接入 iMessage：电脑端/手机端开通步骤与实测边界](https://x.com/hejushang8/status/2134528360839881206) — @hejushang8 · 2026-12-20 · 给出电脑端（设置→Bot→iMessage→Link Phone）和手机端（设置→Texting）两套开通路径，并实测说明不接短信验证码、支持私聊与群聊派活、发图文语音查 Gmail/X/控电脑且不留 App 记录；约 2.38 万粉 · 中文
 - [30 个可一键免费添加的公开 Grok Bot 分类合集](https://x.com/mr_mofun/status/2135340942651781588) — @mr_mofun · 2026-12-22 · 按舰队与省钱、开发与云构建、视频与设计、情报与雷达四大类整理 30 个公开 Bot，每条附一句话定位与一键添加链接；32 赞 / 52 收藏 · 中文
 - [Muse 太蠢像豆包？3 步用更强的 AI 控制 Muse 当后台工具人](https://x.com/laizhi2001/status/2136837993176428631) — @laizhi2001 · 2026-12-26 · X 长文：用免费的 Offhand MCP 把 Muse 接成自定义连接器，让 Grok Bot 等更强的 Agent 给它派活；附可复制的接入指令，配每分钟检查的静默脚本，没活不烧额度，付款或删除前先问（约 6.2k 粉，40 赞 / 44 收藏） · 中文
+- [在 Grok Bot 聊天里做完一支 AI 视频：接 PixVerse 插件](https://x.com/KinGao476942/status/2138286560919560697) — @KinGao476942 · 2026-12-30 · 给出一句建 Bot 提示词（新建 PixVerse bot 并连接 PixVerse 插件），从分镜、提示词到出片和用自然语言改片都在同一对话里完成，手机端也能用；约 2 万粉、115 赞 · 中文
 
 ## 中文 · 出海一人公司与内容
 
@@ -276,6 +277,7 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [给 Grok Bot 装上一套 X 账号超级进化系统，运营 7 天直接 W 粉](https://x.com/boniusex/status/2137066588969017614) — @boniusex · 2026-12-27 · X 长文，附整段可复制的 X 运营自进化提示词：Bot 只做情报巡检、100 分制适配度打分、Skill 积累与 7/14 天效果回访，发帖回复永远由真人完成并写死防提示词注入红线，涨粉效果为作者自述（约 1.2 万粉、217 赞 / 365 收藏） · 中文
 - [我是怎么用 Grok Bot 运营 X 账号，做到每个月几百万浏览量](https://x.com/XPulsel/status/2137154948081315965) — @XPulsel · 2026-12-27 · X 长文，从把账号接进工作台开始，分步讲用 Grok Bot 搭 X 运营流程，浏览量为作者自述（约 6.3k 粉、78 赞 / 149 收藏） · 中文
 - [别从零搭 Bot：社区 2900+ 模板里挑出 10 个做 X 自媒体和出海的现成岗位](https://x.com/sunnyfionac/status/2138072685297234103) — @sunnyfionac · 2026-12-30 · 按 X 运营团队等分组，每个模板写清职责与怎么喂料（热点选题、爆款钩子、去 AI 味、发布前审核等），附一键添加链接（约 5.5k 粉） · 中文
+- [我是如何用 Grok Bot 在 5 周内把 X 粉丝做到 5,000 的（中文版）](https://x.com/miguelrodrov/status/2138237012536606759) — @miguelrodrov · 2026-12-30 · X 长文中文版：11 月 17 日 67 粉到 12 月 23 日破 5,000 粉，逐段复盘 5 周里怎么用 Grok Bot 做 X 增长；约 6.6k 粉、约 100 赞 / 120 收藏 · 中文
 
 ## 英文精选
 
@@ -619,6 +621,8 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [How to Use Grok Bot to Grow on X in 2027](https://x.com/Mrjohn_18/status/2137121723593932890) — @Mrjohn_18 · 2026-12-27 · X 长文，用 Grok Bot 提前发现正在升温的话题和讨论、找到别人没注意的选题机会再动笔（约 7.5k 粉） · 英文
 - [My X views went up over 3.5x in one month with a content system built with AI](https://x.com/BentoBoiNFT/status/2136114687024513095) — @BentoBoiNFT · 2026-12-24 · 用 Grok Bot 搭自定义 X 看板、找同领域超出作者平时 3 倍浏览的帖子，再交 Claude 按语气指南起草，30 天 120 万+ 浏览（约 21.9 万粉、301 赞 / 432 收藏） · 英文
 - [How I got 6,000 followers on X in 60 days using Grok Bot (step-by-step)](https://x.com/TonyChanBuilds/status/2138032463335321772) — @TonyChanBuilds · 2026-12-29 · X 长文第二版，60 天从 39 粉到 6,000，补上了 12 月中增长停滞那段的复盘与调整（78 赞 / 73 收藏） · 英文
+- [How I run Grok Bot and T3 Code together without drowning in threads](https://x.com/bossriceshark/status/2138319972749517084) — @bossriceshark · 2026-12-31 · 额度烧太快后改成每个 Bot 固定一条 T3 Code 线程，用双向 webhook 互相传话，附桥接 Bot 链接与演示视频；约 160 收藏 · 英文
+- [Guide: make your personal agents (incl. Grok Bot) coordinate on Vercel Board](https://x.com/julianbenegas8/status/2138368608946249759) — @julianbenegas8 · 2026-12-31 · 多个个人 Agent（含 Grok Bot）共用一块 Vercel Board 协同派活的接入指南；约 60 赞 / 60 收藏 · 英文
 
 ## 不收的例子
 
