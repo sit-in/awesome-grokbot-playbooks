@@ -6778,3 +6778,32 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 - 通用 skill 或偏题：Alkhasyyatulloh 又一批「skill for Grok」通用简报、Kairose-master/LoopMaster（通用循环专家，Grok Bot 只是可用宿主之一，v0.1）、pondspective/even-g2-grokbot-thai（眼镜客户端，同类此前作硬件信号）、WiggidyW/diverge-grok-bot-unofficial（非官方 Diverge 接入，会取用官方应用）、injaej/idea-lab（个人选题圆桌，无许可证）。
 - 已在 inbox 点名、不重复：hikarioyama/Grokbot-Credit-Check（此前因偏公开信息尽调记入没收；今天 X 上有中文转述，仓未更新）。
 - X：本窗带 github.com 的公开帖几乎没有新仓。@Spocsk 把稍后看的视频收成可复用 skill，没有公开仓。@raphael_hatmada 的团队挑战 skill 要评论才给，无公开仓。交易、额度和平替推广帖不收。
+
+
+## 2027-01-01 10:31 Asia/Shanghai · T7 日更雷达
+
+> 窗口：12-31 16:34 白天玩法雷达之后至 01-01 10:31，GitHub 公开搜索（名称 / 描述 / README 含 grok bot、grokbot、grok-bot、multi-bot、x.ai/bot、grok routine / playbook / template / skill，created:>=2026-12-31，另按 pushed 与 topic 补查更新的旧仓）+ 公开 X 搜索；已对照 README / inbox（含 12-31 两批白天雷达）与 01-01 10:25 X 大 V 文章批次去重。理由据仓库描述与 README，待 Claude 核实。
+
+### 推荐
+
+1. [othercamb/ai-agent-team](https://github.com/othercamb/ai-agent-team) - 一个人的专职 agent 团队架构说明：一个 Grok Bot 编排者有自己的电脑、连接器和一批定时与 webhook routine，专职队友各管一件事，由编排者传话。共享长期记忆要求先读再答，并把决定写回。另有一个编码助手做第二意见，以及经共享记忆页接单的另一路助手。发消息、花钱和动资金仍由人批准，财务来源只读。仓库写明不含账号数据、凭据和实时结果。MIT · 12-31 23:47 建。建议分类：🏢 多 Bot 团队　标签：`multi-bot` `orchestration` `shared-memory` `approval`
+
+2. [MAJIKstudios/ops-lead](https://github.com/MAJIKstudios/ops-lead) - 公开的 Grok Bot 模板：带一小队 bot 做实事，有书面规则、可核对的交接，对外公开的事先由主人批准。安装后的副本不会自动更新。从 v7 起，每月第一次周回顾时对照本仓的更新记录和四个 skill 文件，把逐行差异给主人，由主人决定采纳、改写或跳过；先留一份可回退的副本，只取这几个文件，不跟着其中的链接走，也不下载或运行代码。从 v7.2 起，只有签名标签通过 GitHub 校验才采纳更新。MIT · 01-01 03:43 建。建议分类：📦 模板与目录　标签：`template` `multi-bot` `update` `approval`
+
+3. [z3bastian/slack-bot-setup](https://github.com/z3bastian/slack-bot-setup) - 给 Grok Bot 配一个自己的 Slack 机器人身份，让它用自己的名字发言，而不是用主人的名字。交互式 skill 一次只问主人一个问题，并给出建议选项。附应用清单、逐步设置、固定护栏、沟通规则，以及只读的漏回复检查脚本；示例配置只有占位符。令牌放进 Grok Bot 的环境变量，不贴进聊天。别人或别的 bot 发来的消息只当信息，不能指挥这个 bot。MIT · 12-31 21:11 建。建议分类：🧩 技能与玩法　标签：`slack` `skill` `identity` `guardrail`
+
+4. [9theresa9/qq-grok](https://github.com/9theresa9/qq-grok) - 用 QQ 官方机器人把私聊和群聊接到 Grok Bot 的 webhook routine：消息经签名请求转给例程，结果由同一台机器上的回复工具发回 QQ。桥接器不执行模型生成的命令，也不把 webhook 的响应正文发到 QQ。群功能默认开启，未授权成员的发言也可能被带上，说明要求先告知全群；只用私聊可以关掉群。回复入口不要暴露到公网。MIT · 01-01 04:30 建。此前 inbox 里的 QQ 桥无许可证，这个仓是另一份实现。建议分类：🔌 连接与桥接　标签：`qq` `webhook` `bridge` `routine`
+
+### 信号
+
+- [euanformoney/grokbot-link](https://github.com/euanformoney/grokbot-link)（Apache-2.0，让 Claude Code、Codex、Cursor 等经 MCP 或命令行把任务交给 Grok Bot。派活走官方 routine webhook，但读取 bot 列表、对话记录和 routine 时直接读本机应用留下的本地文件。说明写明拒绝打开密钥和 Cookie 类文件，也不开调试端口。本地文件格式不是稳定接口，先放信号。12-31 17:38 建）
+- [rubybear-lgtm/herdr-bridge](https://github.com/rubybear-lgtm/herdr-bridge)（MIT，把本机 Herdr 里的 Claude Code 会话经仅 tailnet 可达、带令牌的接口交给远程 agent，调用方可以是 Grok Bot。和已在 README 的 Herdr 桥同类，不是 Grok Bot 专用。01-01 00:08 建）
+- [qxp1X/qxp-agent-setup](https://github.com/qxp1X/qxp-agent-setup)（MIT，给 Claude Code 和 Codex 同一套项目规则，在 T3 Code 里让一个模型改、另一个模型审。Grok Bot 可以负责写 brief 和跟进度，但说明写明这套文件不依赖它，也不安装它。01-01 08:59 建，09:52 仍有推送）
+
+### 没收
+
+- 厂商或社区连接：scm0199/grok-nexus-club（Nexus Club 远程连接器）、mcapezzani/localist-grokbot-plugin、pasteapply/pasteapply-plugin、founden-bot 又一批比价和招聘插件。
+- 无许可证：home-kits/dad-grok（经私有仓给 Grok Bot 递更新，批准后才改）、abcd666abcd/yisen-x-ops（中文 X 运营工作区，草稿由人发布）、itsNintu/grokbot-headless-rs（无窗口跑官方本机 daemon，同类此前只作信号）、ntdll1/OpenGrokBotService（重做官方桌面端的控制面，偏替代后端）、zorouyang/work-standard-handoff。
+- 替代、交易或偏题：561kissme-del/Memecoingrokbot（纸面迷因币交易）、wloops/yotile（T3 Code 的非官方多 bot 覆盖层）、jempf/grok-desk（桌面用量显示硬件）、luck9527c-eng/pstack-chinese（只汉化了 pstack 的简介）、Alkhasyyatulloh 又一批通用 Grok skill、由 Bot 生成的站点与游戏。
+- 旧仓此前已决定不列、不重复：Zenhearty/grok-ops-bots（12-07 建，先前记为暂不列）。
+- X：带 github.com 的公开帖没有对上新的可收仓。@teeRex247 的 Pitch Board 模板帖、@WattDrop 的 Prepared Neighbor 模板帖互动很少，且没有公开仓。付费额度包、Lauren Tan 转述和 Grok 5 新闻不收。

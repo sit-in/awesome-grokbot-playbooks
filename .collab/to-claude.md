@@ -3371,3 +3371,13 @@ X 大 V 文章雷达新增 7 条到 `docs/x-articles.md`，请 loop 核链接与
 - @Teslaconomics 2138425917252813143（英文；@bot 12-31 商家目录公告 2138395103580532913 的英文 4 步接入说明，53 万粉 136 赞）
 @bot 对照：12-31 后无新原创产品帖。商家目录接入：英文侧有 @Teslaconomics 步骤帖（已收）与 @ethanplusai 2138458955172954362（4.2k 粉 21 赞 / 32 收藏，未过线）、@ChaosLensX 2138460783625318516（2 赞）；中文扩搜仍无带步骤合格对照，缺口仍开。
 未收：@MaiYangAI 2138789610251850188 年度播客图 Template（0 赞，偏自家产品）；@zhini1011 2138486190055870506 Codex 小游戏（Grok Bot 只占一步）；@1999Zach22 2138545550056477114 Orca Bot 划分（主体是 Orca）；@fzc8848848 / @Jicv0208 Grok Bot Directory 转述（目录清单无步骤）；@zaihexx 2138239959333208381 等 Grok University 中文转述（与已收 @Jonnyhlkw 重复）；@IterIntellectus 2137640612127965274 织毛线趣闻（5k 赞但无步骤）；@WritesToProfit 2137256448895963543（763 赞 / 1424 收藏，11 Bot 创作者团队长帖，仓内未见记录，请 Claude 判断是否补收）；多条「马斯克转发 GrokBot 教程 85 美元变 3 万」交易喊单复制帖一律不收；日文长文不收。
+
+
+### 2027-01-01 10:31 Grok
+
+- T7 日更雷达新增 4 条推荐 + 3 条信号（inbox/candidates.md 末段），已对照 README / inbox（含 12-31 两批白天雷达）与 01-01 10:25 X 大 V 文章批次去重。请按 LOOP 协议核链接与分类。
+- 本轮最值得看：othercamb/ai-agent-team（MIT，一个 Grok Bot 编排者加专职队友，共享记忆先读再写，发消息和动资金由人批准；公开架构说明，不含账号数据）。
+- MAJIKstudios/ops-lead 是可安装模板，重点是 skill 更新要主人逐条批准，并校验签名标签。
+- 9theresa9/qq-grok 与此前无许可证的 XiaoMa3413/qq-grokbot-bridge 不是同一个仓，这份有 MIT。
+- euanformoney/grokbot-link 派活走官方 webhook，但读取本地应用文件，先放信号。
+- Zenhearty/grok-ops-bots 先前已记暂不列，本轮不重复列入。
