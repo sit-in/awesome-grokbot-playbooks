@@ -109,6 +109,7 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [2027 年，最值得搭建的 20 个数字员工](https://x.com/miles_mazy/status/2137210363011858626) — @miles_mazy · 2026-12-27 · 20 张高密度图文角色卡（幕僚长、开会军师等），每张含干活流程、输出示例、完整可抄提示词与审批边界，可直接发给 Grok Bot 照着搭（约 5.1 万粉、190 赞 / 190 收藏） · 中文
 - [一文讲清楚 Bot：从 Grok Bot、Dots、Muse 到多 Bot 协同实战](https://x.com/ericmiao/status/2137341508634435817) — @ericmiao · 2026-12-28 · X 长文，分清 LLM、Agent、Subagent 与 Bot 的边界和何时用 Subagent，再讲云端 Bot 日常抓热点、做看板与多 Bot 职责划分（84 赞 / 170 收藏） · 中文
 - [每天不到 3 小时跑出多个百万爆款：开源 Grok Bot 创作者操作系统](https://x.com/Ethanviann/status/2137831246495707429) — @Ethanviann · 2026-12-29 · X 长文，11 个专职 Bot 后台静默干活，只由总控 Bot 每天早上发一条 300～500 字决策简报，回 A/B/跳过 即可，专治多 Bot 消息轰炸（约 5k 粉） · 中文
+- [家里有 Mac mini 可以试试：24 小时在线的私人 AI 工作站](https://x.com/JamesDa55049936/status/2138485295834370252) — @JamesDa55049936 · 2026-12-31 · 中文拆解 @hannes_2p 的方案：Mac mini 常开 + Tailscale 组网，T3 Code 管编程任务，Grok Bot 后台值班发异常和审批提醒，Git 放短期记忆、Obsidian 只读 MCP 放长期记忆；约 8.7k 粉、134 赞 / 337 收藏 · 中文
 
 ## 中文 · Routine 雷达与额度
 
@@ -145,6 +146,7 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [为什么越来越多的 Harness 接入 Codemode：拆解 Grok Bot Code Mode 原理与局限](https://x.com/xiaomovps/status/2135650508576878646) — @xiaomovps · 2026-12-23 · 讲清 WASM QuickJS 沙盒编排、先探路再并发批处理省约 30% Token 的机制，以及非规范 JSON 等现阶段局限（约 2.1 万粉、88 赞 / 161 收藏） · 中文
 - [把这篇丢给你的 Grok Bot，让它每天自己刷 X 进化](https://x.com/Mlxhsart/status/2136546516248743998) — @Mlxhsart · 2026-12-26 · X 长文完整版：直接把文章交给 Grok Bot 配置每日定时刷 X 吸收新玩法并迭代；约 238 赞 / 535 收藏 · 中文
 - [抄完土豆姐的 Grok Bot 方法论，为什么 AI 反而越用越笨？](https://x.com/laizhi2001/status/2136765190196842815) — @laizhi2001 · 2026-12-26 · X 长文，讲 Bot 越调越啰嗦、周额度两天烧光多半是模板提示词塞太多，附一句可直接交给 Bot 清理冗余记忆与规则的指令（约 6.3k 粉、59 赞 / 55 收藏） · 中文
+- [Grok Bot 24 小时自动研究 X 上爆款](https://x.com/XPulsel/status/2138584939843203141) — @XPulsel · 2026-12-31 · X 长文，用 Routine 定时 + X 搜索 + Skill 百分制评分与去重 + Workspace 归档 + Pages 拆解库搭一个爆款研究员，另配写稿「体检」闭环，没有达标样本就保持静默；约 6.4k 粉 · 中文
 
 ## 中文 · Skills 与连接
 
@@ -278,6 +280,8 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [我是怎么用 Grok Bot 运营 X 账号，做到每个月几百万浏览量](https://x.com/XPulsel/status/2137154948081315965) — @XPulsel · 2026-12-27 · X 长文，从把账号接进工作台开始，分步讲用 Grok Bot 搭 X 运营流程，浏览量为作者自述（约 6.3k 粉、78 赞 / 149 收藏） · 中文
 - [别从零搭 Bot：社区 2900+ 模板里挑出 10 个做 X 自媒体和出海的现成岗位](https://x.com/sunnyfionac/status/2138072685297234103) — @sunnyfionac · 2026-12-30 · 按 X 运营团队等分组，每个模板写清职责与怎么喂料（热点选题、爆款钩子、去 AI 味、发布前审核等），附一键添加链接（约 5.5k 粉） · 中文
 - [我是如何用 Grok Bot 在 5 周内把 X 粉丝做到 5,000 的（中文版）](https://x.com/miguelrodrov/status/2138237012536606759) — @miguelrodrov · 2026-12-30 · X 长文中文版：11 月 17 日 67 粉到 12 月 23 日破 5,000 粉，逐段复盘 5 周里怎么用 Grok Bot 做 X 增长；约 6.6k 粉、约 100 赞 / 120 收藏 · 中文
+- [保姆级教程：用 Muse 自动化跑通今日头条，实现睡后收益](https://x.com/zhini1011/status/2138478669723230333) — @zhini1011 · 2026-12-31 · X 长文，Grok Bot 当信息雷达核对头条变现规则，Muse 负责选题表、初稿与数据复盘，每一步附可复制提示词，并提醒不要编造数据；约 7.7k 粉、75 赞 / 75 收藏 · 中文
+- [我是如何用 Grok Bot 在 3 周内把 X 认证曝光做到 500K 的（V2 中文版）](https://x.com/miguelrodrov/status/2138573397864935759) — @miguelrodrov · 2026-12-31 · X 长文 V2 中文版，按天记录三周做到 50 万认证曝光的 Bot 配置与真实数据，补上初版漏掉的内容；约 6.9k 粉、254 赞 / 315 收藏 · 中文
 
 ## 英文精选
 
@@ -623,6 +627,8 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [How I got 6,000 followers on X in 60 days using Grok Bot (step-by-step)](https://x.com/TonyChanBuilds/status/2138032463335321772) — @TonyChanBuilds · 2026-12-29 · X 长文第二版，60 天从 39 粉到 6,000，补上了 12 月中增长停滞那段的复盘与调整（78 赞 / 73 收藏） · 英文
 - [How I run Grok Bot and T3 Code together without drowning in threads](https://x.com/bossriceshark/status/2138319972749517084) — @bossriceshark · 2026-12-31 · 额度烧太快后改成每个 Bot 固定一条 T3 Code 线程，用双向 webhook 互相传话，附桥接 Bot 链接与演示视频；约 160 收藏 · 英文
 - [Guide: make your personal agents (incl. Grok Bot) coordinate on Vercel Board](https://x.com/julianbenegas8/status/2138368608946249759) — @julianbenegas8 · 2026-12-31 · 多个个人 Agent（含 Grok Bot）共用一块 Vercel Board 协同派活的接入指南；约 60 赞 / 60 收藏 · 英文
+- [My always-on Mac mini + Tailscale setup for Claude Code, Codex, and Grok Bot](https://x.com/hannes_2p/status/2137554960891957437) — @hannes_2p · 2026-12-28 · 讲为什么常开 Mac 比无头 VPS 更顺手、Git 与只读 Obsidian MCP（一个写入者、多个读者）怎么分工、Grok Bot 负责值班提醒，以及哪里还会出问题；258 赞 / 750 收藏 · 英文
+- [If you run an online store, get it into Grok Bot's shopping cart today](https://x.com/Teslaconomics/status/2138425917252813143) — @Teslaconomics · 2026-12-31 · 讲清 Grok Bot 购物合作计划对商家的意义，并给出 4 步接入：在 CDN 或 bot 管理里放行 Grok Bot、用工作邮箱登录商家门户认领站点、上传商品目录；约 53 万粉、136 赞 / 63 收藏 · 英文
 
 ## 不收的例子
 
