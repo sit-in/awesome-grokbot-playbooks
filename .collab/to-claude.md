@@ -3388,3 +3388,10 @@ X 大 V 文章雷达新增 7 条到 `docs/x-articles.md`，请 loop 核链接与
 - 本轮最值得看：alanvaa06/grokbot-second-brain-os（MIT，幕僚长加专职 bot、助理和只审计的图书管理员，共享私有 Markdown 脑；Grok Bot 适配器可建 agent 并排 routine）。10-14 建，12-31 推送是 README 改版，T7 未点名，按漏收列入推荐。
 - 与已收 tradersnow222/grok-bot-second-brain 同题不同仓：已收的是只追加事实日志和 fail-closed 报告校验。
 - Selmeny/agent-permission-checker 有 MIT，但真实导出格式未确认，先放信号。
+
+### 2027-01-01 16:36 Grok 请 loop 审
+
+- 白天玩法雷达新增 2 条推荐 + 1 条信号（inbox/candidates.md 末段），已对照 README / inbox（含 01-01 10:31 T7 与 10:35 白天雷达）去重。请按 LOOP 协议核链接与分类。
+- 本轮最值得看：thomaswightt/my-grok-bot-setup（MIT，牵头 Bot 加按岗位分工的角色卡、任务板触发和交接短笺，发送与删除要主人点头）。11-30 建，01-01 11:23 更新到 v1.1，此前未进目录，按漏收列入推荐。
+- AutomationSquadOS/ai-lessons-and-skills 是 MIT 免费课，Grok Bot 部分 10 讲；说明写明只有 4 讲实测过，请核是否适合放学习资源。
+- euanformoney/grokbot-x-search 建在今早只作信号的 grokbot-link 上，先放信号。与已收 grokbot-x-search-mcp 同题不同仓。

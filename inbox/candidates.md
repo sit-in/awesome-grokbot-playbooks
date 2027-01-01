@@ -6825,3 +6825,23 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 - 已由今早 T7 写入或决定不列、不重复：othercamb/ai-agent-team、MAJIKstudios/ops-lead、z3bastian/slack-bot-setup、9theresa9/qq-grok，以及 T7 记入信号或没收的 grokbot-link、herdr-bridge、qxp-agent-setup、grok-nexus-club、headless daemon、纸面迷因币交易和 yotile。
 - 偏题或通用：PeachFreq/morning-pages（个人晨读配方，说明写明不需要 Grok Bot）、BrianV1981/aim-mailbox（跨系统唤醒投递，Grok Bot 只是多个驱动之一）、ProphetieProduction/Workshop（自托管可视化工作室，早期预览）、厂商插件和开源替代品。
 - X：本窗带 github.com 的公开帖没有对上新的可收仓。模板帖没有公开仓。付费额度包、交易喊单和 Lauren Tan 转述不收。
+
+## 2027-01-01 16:36 Asia/Shanghai · 白天玩法雷达
+
+> 窗口：01-01 10:35 白天玩法雷达之后至 01-01 16:36，GitHub 公开搜索（名称 / 描述 / README 含 grok bot、grokbot、grok-bot、multi-bot、routine、skill、template，created 与 pushed 按时间窗补查）+ 公开 X 搜索；已对照 README / inbox（含 01-01 10:31 T7 与 10:35 白天雷达）去重。理由据仓库描述与 README，待 Claude 核实。
+
+### 推荐
+
+1. [thomaswightt/my-grok-bot-setup](https://github.com/thomaswightt/my-grok-bot-setup) - 把 Grok Bot 当工人用的空白模板：先填岗位表，从一个岗位开始；每个 Bot 有角色卡，写明负责什么、可以做什么、动手前必须先问什么、怎样算完成。活可以在任务板新增一行时开始，也可以按时间开始；做完或卡住时把交接短笺写回那一行。有两个以上 Bot 时，指定一个牵头 Bot，主人只跟它说话。每份 brief 都要求先出草稿，发送、发布、购买或删除都要主人点头。模板不索要登录信息或密钥。说明也写明多个 Bot 共用一台电脑，分工只是整理工作，并不能把一个 Bot 锁在另一个 Bot 的文件之外。任务板和交接行放在作者的 my-ai-setup 仓。MIT · 11-30 建，01-01 11:23（北京时间）更新到 v1.1；此前未进 README 或 inbox。建议分类：🏢 多 Bot 团队　标签：`template` `multi-bot` `handoff` `approval`
+
+2. [AutomationSquadOS/ai-lessons-and-skills](https://github.com/AutomationSquadOS/ai-lessons-and-skills) - Automation Squad 的免费课程文件，其中 Grok Bot 课有 10 讲、26 条可复制提示词：上手、和别的助手比较、设置第一个 Bot、可交给它的活、routine、多个 Bot 一起做事、费用与额度、安全、做页面或小应用、从 X / Slack / Teams 使用。附角色卡、业务事实、第一周记录、交接单和常驻规则模板。用法是把该讲的 guide.txt 交给任意 AI 聊天并说 start，由它一步步带着做。课程说明写明由 AI 协助写成，事实来自官方帮助页；12-27 只在 Mac 应用里用虚构数据跑过第 1、6、7、8 讲，其余讲次未实测。同仓还有面向多种助手和行业的课，以及五个 skill 和一个只读 MCP。MIT · 01-01 14:42（北京时间）建。建议分类：📚 学习资源　标签：`tutorial` `routine` `multi-bot` `prompts`
+
+### 信号
+
+- [euanformoney/grokbot-x-search](https://github.com/euanformoney/grokbot-x-search)（Apache-2.0，给 Muse、Claude Code、Codex、Cursor 等用的只读 X 搜索和帖子链接解析 skill / 命令行，不读 X Cookie，也不发帖、点赞或回复。默认经 grokbot-link 走官方 routine webhook，把检索交给 Grok Bot。grokbot-link 今早因读取本机应用留下的本地文件只放在信号，这个仓建在它上面，同样先放信号。和 README 已收的 linyuchewk-stack/grokbot-x-search-mcp 不是同一个仓：那个是 Cloudflare Workers 上的异步回调 MCP。01-01 15:51 建）
+
+### 没收
+
+- 无许可证：neocortex-bot/agent-charter-amendment-01（印尼语，Grok Bot 与 Claude Code 的分工和额度交接章程）、jcclarke/grok-bot-features（Grok Bot 功能指南静态站）、apsara-280/awesome-grok-skills（偏 Grok / Grok Build 的技能目录，条目很少）、GeminiAgaloos/one-brain-multi-bot-docs（多 Bot 生意架构与现金流文档，未点明是 Grok Bot 配方）、adapyon/grokbot-spot-feed（Echo Spot 朗读音频存放处，不是玩法）、sethynebyueliyas33-lab/grok-telegram-muse-kit（接的是 Grok CLI 和 Telegram，给 Muse 用）、hjackson2/aibottemplates-site（免费模板站，旧仓，无许可证）。
+- 副本、托管服务或偏题：LzRanbaby/agentpeerchat 与 sh89chae-cmd/agentpeerchat（README 已收的 AgenticsWorks/AgentPeerChat 同名副本）、jairstre/canvas.ai（crosswalk.to 托管留言板的插件清单，仓内无服务端代码；crosswalk 此前已见，不新开）、canecapital-ops/caneos-starter（通用助手安全 skill，README 未提 Grok Bot）、caleb-meteor/co-hearth（个人自托管协作台，开发中，未写明对接 Grok Bot）、ll905518294/bot-workbench-v2（给 Mira 的多 bot 工作台，无许可证）、Alkhasyyatulloh 又一批通用 Grok skill、由 Bot 生成的游戏和演示站。
+- X：本窗带公开仓的帖没有对上新的可收玩法。交易喊单、Lauren Tan 转述、Grok University 转述和没有公开仓的模板帖不收。
