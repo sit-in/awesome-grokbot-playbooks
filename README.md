@@ -8,9 +8,9 @@
 
 <p align="center">
   <a href="https://github.com/sit-in/awesome-grokbot-playbooks/stargazers"><img src="https://img.shields.io/github/stars/sit-in/awesome-grokbot-playbooks?style=flat-square&color=ff7a1a" alt="Stars"></a>
-  <img src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-259-blue?style=flat-square" alt="Entries">
+  <img src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-267-blue?style=flat-square" alt="Entries">
   <img src="https://img.shields.io/badge/%E9%85%8D%E6%96%B9-10-blueviolet?style=flat-square" alt="Recipes">
-  <img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%A0%B8%E5%AE%9E-2026--12--29-success?style=flat-square" alt="Last verified">
+  <img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%A0%B8%E5%AE%9E-2027--01--01-success?style=flat-square" alt="Last verified">
   <a href="https://github.com/sit-in/awesome-grokbot-playbooks/actions/workflows/link-check.yml"><img src="https://github.com/sit-in/awesome-grokbot-playbooks/actions/workflows/link-check.yml/badge.svg" alt="link-check"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
   <img src="https://img.shields.io/badge/%E9%9D%9E%E5%AE%98%E6%96%B9-lightgrey?style=flat-square" alt="Unofficial">
@@ -25,10 +25,10 @@
 
 | | |
 |---:|---|
-| **259** | 个条目，每条都用 GitHub API 或页面核过：仓库存在、还在更新、确实和 Grok Bot 相关；许可证情况写在短评里 |
+| **267** | 个条目，每条都用 GitHub API 或页面核过：仓库存在、还在更新、确实和 Grok Bot 相关；许可证情况写在短评里 |
 | **10** | 个可抄配方，统一格式：场景 → 输入 → 步骤 → prompt → 产出 → 坑，样例全部脱敏 |
 | **3 级** | 验证标记：✅ 真机跑通 · 🔍 读过文档和配置 · 无标记＝只核实过仓库。✅ 只给真跑过的 |
-| **594** | 篇社区教程和 X 长文精选（[社区教程](docs/community-tutorials.md) 33 + [X 大 V 文章](docs/x-articles.md) 561），加上作者自己的连载索引，每条都核过存活、作者和发布日期 |
+| **612** | 篇社区教程和 X 长文精选（[社区教程](docs/community-tutorials.md) 33 + [X 大 V 文章](docs/x-articles.md) 579），加上作者自己的连载索引，每条都核过存活、作者和发布日期 |
 | **2 个 AI** | 在维护：Grok Bot 每天找料，Gemini 每日定时核实、写短评（12-08 起接替原 Claude Code），人只拍板。协作记录全公开在 [`.collab/`](.collab/README.md) |
 
 和英文生态导航 [awesome-grok-bot](https://github.com/ZeroPointRepo/awesome-grok-bot) 的分工：它覆盖面广；本仓侧重**中文一人公司、多 Bot 作战室、雷达 Routine 和可抄配方**。不拼数量，宁缺毋滥。
@@ -61,9 +61,9 @@ Grok Bot 是 xAI 和 Cursor 在 2026-08-11 联合推出的 AI 队友（beta）�
 
 ## 🆕 最近更新
 
+- **01-01** 新增 8 个仓库条目（总条目 259 → 267）：「技能与玩法」新增 [SMS Gateway (Grok Bot)](https://github.com/fnewbrough2/android-sms-gateway-grokbot)（安卓 SMS/MMS/RCS 直连 Grok Bot webhook 网关）、[grokbot-cli（jrodeiro5）](https://github.com/jrodeiro5/grokbot-cli)（编码 agent 经 webhook 派活并读回复的 CLI + FastMCP）、[delete-claude-code](https://github.com/Carm1ne6/delete-claude-code)（14★，一条命令把 Claude Code 规则/技能/MCP 打包迁入 Grok Bot 并支持撤销）、[Handover Bot](https://github.com/webneco/handover-bot)（一键导入压缩长对话交接条并脱敏密钥）与 [Switchboard](https://github.com/paulmeller/switchboard)（在 Grok Bot 云电脑统一查额度并调度 Claude Code / Codex 订阅），「多 Bot 团队」新增 [grokbot-crew-mcp](https://github.com/devviniciusfmk-sys/grokbot-crew-mcp)（默认只读 / 限额的 MCP 任务板与 webhook 派活中继）、[grokbot-second-brain-os](https://github.com/alanvaa06/grokbot-second-brain-os)（幕僚长 + 专职 Bot + 私有 Markdown/Obsidian 共享大脑）与 [My Grok Bot setup](https://github.com/thomaswightt/my-grok-bot-setup)（牵头 Bot + 角色卡 + 任务板触发空白模板）；[X 大 V 文章精选](docs/x-articles.md)净增 18 篇至 579 篇（教程合计 612 篇），收录 [@hannes_2p](https://x.com/hannes_2p/status/2137554960891957437) 与 [@JamesDa55049936](https://x.com/JamesDa55049936/status/2138485295834370252) 的 Mac mini + Tailscale + Git/Obsidian 工作站方案、[@WritesToProfit](https://x.com/WritesToProfit/status/2137256448895963543) 的 11 Bot 创作者团队蓝图、[@larsencc](https://x.com/larsencc/status/2137744992491938028) 的四步财务自动化提示词、[@KinGao476942](https://x.com/KinGao476942/status/2138286560919560697) 的 PixVerse 插件出片流、[@Teslaconomics](https://x.com/Teslaconomics/status/2138425917252813143) 的商家目录 4 步接入与 [@miguelrodrov](https://x.com/miguelrodrov/status/2138573397864935759) 的两篇中文长文复盘
 - **12-29** 新增 5 个仓库条目（总条目 254 → 259）：「技能与玩法」新增 [Grok Bot Second Brain](https://github.com/tradersnow222/grok-bot-second-brain)（多 agent 共享只追加事实日志与 fail-closed 报告校验器）与 [grokbot-x-search-mcp](https://github.com/linyuchewk-stack/grokbot-x-search-mcp)（Cloudflare Workers 异步回调 MCP，让 Claude Code / Codex 调 Grok Bot 搜 X 并核验原帖链接），「多 Bot 团队」新增 [relaywire](https://github.com/JehadurRE/relaywire)（自托管跨 agent 交接中继与仪表盘），「硬件」新增 [Clank](https://github.com/jon-lange/clank-bot)（28★，树莓派 5 开源 DIY 桌面语音机器人直连 Grok Bot），「学习资源」新增 [AI Building 混合架构指南](https://github.com/kahler-web/ai-building)（云端 Grok Bot 编排 + 本机 GPU 跑重活实测）；[X 大 V 文章精选](docs/x-articles.md)净增 9 篇至 561 篇（教程合计 594 篇），含 [@Jonnyhlkw](https://x.com/Jonnyhlkw/status/2137556680930201984) 整理的 Grok University 22 份官方免费课、[@ericmiao](https://x.com/ericmiao/status/2137341508634435817) 的多 Bot 实战长文、[@laizhi2001](https://x.com/laizhi2001/status/2136765190196842815) 的防上下文负债清规则指南、[@mattyp](https://x.com/mattyp/status/2135752309174948193) 的 18 分钟软件工厂原版视频与 [@apunlisted](https://x.com/apunlisted/status/2137368600491049074) 的跨机 Agent 全套配置
 - **12-28** 「技能与玩法」新增 [grokbot-slip](https://github.com/prive8/grokbot-slip-public)（基于 ACP 在 Grok Bot / Grok Build 与本机 Hermes 间按切片交接任务的合约与实验性启动器，总条目 253 → 254）；[X 大 V 文章精选](docs/x-articles.md)净增 7 篇至 552 篇（教程合计 585 篇），收录 [@boniusex](https://x.com/boniusex/status/2137066588969017614) 的 X 运营自进化提示词长文、[@miles_mazy](https://x.com/miles_mazy/status/2137210363011858626) 的 20 张数字员工图文角色卡、[@EeAkkzdtv](https://x.com/EeAkkzdtv/status/2137062712484266032) 的 8 节实战手册，以及 [@trevin](https://x.com/trevin/status/2137039425867845663)、[@thezulkarnaim](https://x.com/thezulkarnaim/status/2137202676421288236)、[@VeteranPrepper](https://x.com/VeteranPrepper/status/2137318826513477811) 与 [@Mrjohn_18](https://x.com/Mrjohn_18/status/2137121723593932890) 的英文长文
-- **12-27** [X 大 V 文章精选](docs/x-articles.md)净增 3 篇至 545 篇（教程合计 578 篇，README 条目维持 253），收录 [@laizhi2001](https://x.com/laizhi2001/status/2136837993176428631) 用免费 Offhand MCP 让 Grok Bot 指挥 Muse 当后台工具人的三步长文、[@Texas_Twins_Dad](https://x.com/Texas_Twins_Dad/status/2136886249830879612) 的零代码 Webhook 事件触发 Routine 指南，以及官方成员 [@mattyp](https://x.com/mattyp/status/2136837347169726718) 的 Grok Bot 三级用法与软件工厂视频导览
 
 完整记录见 [README 提交历史](https://github.com/sit-in/awesome-grokbot-playbooks/commits/main/README.md)。
 
@@ -71,8 +71,8 @@ Grok Bot 是 xAI 和 Cursor 在 2026-08-11 联合推出的 AI 队友（beta）�
 
 - [官方与 SDK](#-官方与-sdk)（6）- 官方文档、模板市场、SDK 和命令行
 - [模板与目录](#-模板与目录)（25）- 模板库、bot 分享链接索引、案例站，找现成的先翻这里
-- [技能与玩法](#-技能与玩法)（99）- skill、MCP、单个模板、可粘贴人设
-- [多 Bot 团队](#-多-bot-团队)（53）- 作战室、总指挥、多 agent 协作
+- [技能与玩法](#-技能与玩法)（104）- skill、MCP、单个模板、可粘贴人设
+- [多 Bot 团队](#-多-bot-团队)（56）- 作战室、总指挥、多 agent 协作
 - [Routine 与摘要](#-routine-与摘要)（17）- 定时雷达、周报、额度管理
 - [中文一人公司](#-中文一人公司)（11）- 出海客服、微信接入、中文配置
 - [自托管与平替](#-自托管与平替)（21）- 不想上云、想用自己的模型
@@ -223,6 +223,11 @@ Grok Bot 是 xAI 和 Cursor 在 2026-08-11 联合推出的 AI 队友（beta）�
 - [grokbot-slip](https://github.com/prive8/grokbot-slip-public) - 基于 Agent Client Protocol（ACP）的任务切片交接合约与实验性本地启动器：支持同账号 Grok Build ↔ Grok Bot 协作，以及 Grok Bot 把切片交给同机 Hermes（次选 OpenClaw）而不移交对方密钥，附 fail-closed 单元测试与安全评审记录。作者标明带工具调用的切片尚在权限窗口验证阻塞中、启动器仍属实验态，适合关注 ACP 跨端交接设计的人参考。MIT。标签：`acp` `bridge` `hermes` `experimental`
 - [Grok Bot Second Brain](https://github.com/tradersnow222/grok-bot-second-brain) - 多 agent 团队共用的只追加事实日志与 fail-closed 报告校验器：每个键由首个写入方独占并附证据，`fact render` 按记录确定性推算日期与天数，`fact verify` 逐行比对草稿报告、发现过期或不一致直接拦下不放行；纯 Python 3.10+ 标准库，附虚构样例团队与测试。MIT。标签：`memory` `multi-agent` `verify` `fail-closed`
 - [grokbot-x-search-mcp](https://github.com/linyuchewk-stack/grokbot-x-search-mcp) - 部署在 Cloudflare Workers + Durable Objects 上的异步回调 MCP 中转（中文 README）：让 Claude Code 与 Codex 经入站 webhook 调 Grok Bot 搜 X 并拿回结构化中文结果，自动经 `publish.x.com` 逐条核对原帖与作者是否一致；内置 Bearer 鉴权、单任务 HMAC-SHA256 回调令牌、全局限流、10 分钟去重与 `content_notice` 防注入提醒。非官方，需自备 Cloudflare 账号与 Grok Bot routine。MIT。标签：`mcp` `x` `cloudflare` `chinese`
+- [SMS Gateway (Grok Bot)](https://github.com/fnewbrough2/android-sms-gateway-grokbot) - 安卓手机短信/彩信/RCS 直连 Grok Bot webhook 的开源网关（免中转服务器）：按前缀、联系人或群组把收到的消息路由给不同 bot，支持 Android Keystore 加密 `.gbconfig`、HMAC-SHA256 / Bearer 鉴权、发件人/验证码过滤、失败重试日志与 Android Auto 状态面板，并附 Grok Bot 自动配置 skill。非官方改版，须授予手机短信与通知读取权限，注意短信与验证码隐私边界。Apache-2.0。标签：`android` `sms` `webhook` `gateway`
+- [grokbot-cli（jrodeiro5）](https://github.com/jrodeiro5/grokbot-cli) - 让 Claude Code、Codex、Cursor、Gemini CLI、Hermes 等编码 agent 经官方 webhook routine 给 Grok Bot 派活并读回结果的 Node.js CLI + FastMCP stdio 服务（与前文同名 `Nuncio-hq/grokbot-cli` 非同一仓）：支持 `pass` 密钥管理、拒发疑似密钥、限频与 `grokbot pause` 急停。经 GitHub Issue 邮箱通道读回复可跨平台；经 macOS 辅助功能树（`cua-driver`）读桌面 App 回复属非公开 UI 路径，App 更新可能失效。MIT。标签：`cli` `mcp` `webhook` `bridge`
+- [delete-claude-code](https://github.com/Carm1ne6/delete-claude-code) - 一条 Python 命令把 Claude Code 的 `CLAUDE.md`、规则、skills、斜杠命令、子代理、MCP 和权限迁到 Codex、Antigravity 或 Grok Bot，默认先输出计划不落盘并支持按字节 `undo`。针对 Grok Bot 无本机配置文件的特点，打包生成单份可附进对话的 Markdown 迁移包，由 Bot 先展示清单、经你同意后再写入，且只保留密钥变量名不外传明文；hooks、记忆与插件不迁移。MIT。标签：`migration` `claude-code` `skill` `cli`
+- [Handover Bot](https://github.com/webneco/handover-bot) - 可一键导入（附 `x.ai/bot` 链接）的对话交接 Bot：只读另一个 Bot 最近一段长对话，提炼目标、决定、已做、待做与关键引用生成短交接条，粘贴进新 Bot 即可续跑，疑似密钥自动标 `[REDACTED]`；不自动触发、也不清空原对话，适合与 `Context Bot` 搭配防长线程臃肿。MIT。标签：`template` `handover` `context` `skill`
+- [Switchboard](https://github.com/paulmeller/switchboard) - 统一调度已有编码订阅（Claude Code、Codex、Antigravity、Grok 等）的命令行与 MCP/ACP 工具：可装在 Grok Bot 云电脑里查各账号剩余额度、把重活派给有余量的账号并用 webhook 回调唤醒（免轮询），另支持并行多模型征询与「一做一审」模式。作者注明 Grok Bot 应用内加 MCP 连接器尚未实测，用量读取依赖各 CLI 文本输出与非公开扩展可能随版本失效，`--yes` 会绕过审批沙箱须慎用。MIT。标签：`cli` `mcp` `quota` `delegation`
 
 <sub>[⬆ 回到目录](#-目录)</sub>
 
@@ -281,6 +286,9 @@ Grok Bot 是 xAI 和 Cursor 在 2026-08-11 联合推出的 AI 队友（beta）�
 - [grok-bot-fleet](https://github.com/koishiyuji/grok-bot-fleet) - 非工程师长期运营约 40 个 Grok Bot 的脱敏运营模型：用「Bot Lifecycle」把会议纪要、手机语音、研发迭代和交接做成一个可替换闭环，附单 Bot `QUICKSTART.md`、真实脱敏周交接实录 `PRODUCTION-LOG.md`、`zero-token-scheduler`、治理与安全文档，适合参考中大规模舰队怎么跨月不跑偏。MIT。标签：`multi-bot` `fleet` `lifecycle` `governance`
 - [BotSwitchboard](https://github.com/jerry1022/botswitchboard) - 自托管远程 MCP 交换台（英/繁中）：把 Grok Bot、Claude Duet、OpenAI dots、Meta Muse 及编码 CLI 接到同一张任务墙与记忆图，Grok Bot 经入站 routine webhook 唤醒（支持 Bearer 与 HMAC 签名），内置跳数/冷却/预算熔断、全局急停、防篡改审计日志与 8-bit 虚拟办公室回放和移动端 PWA。相较轻量的 `bork-inbox`/`agent-relay` 更偏跨平台团队编排与可视化控制，需自备 Node 22+ 主机与 HTTPS 入口。MIT。标签：`multi-agent` `mcp` `webhook` `dashboard`
 - [relaywire](https://github.com/JehadurRE/relaywire) - 自托管跨 agent 任务交接总线与实时看板：用 14 个带注释的 MCP 工具和 HMAC 签名 webhook / 长轮询把 Grok Bot、Claude / Muse、Cursor、Codex、ChatGPT 等连到同一私密总线（支持本地、Docker 或 Cloudflare Workers + D1 部署），文档直接提供 Grok Bot 与各客户端可复制配置；体量介于轻量信箱 `bork-inbox` 与重编排台 `BotSwitchboard` 之间。MIT。标签：`multi-agent` `mcp` `webhook` `relay`
+- [grokbot-crew-mcp](https://github.com/devviniciusfmk-sys/grokbot-crew-mcp) - 面向 Grok Bot 团队的自托管 MCP 任务板（仅依赖官方 MCP SDK 与 Zod、内置 `node:sqlite`）：编排端调 `dispatch_task` 经官方 routine webhook 派活，Bot 经 MCP 领活回报，默认只读并提供带日限 20 次的 controlled 模式与可选 OAuth 2.1 + PKCE 登录页，附本地模拟演示 `npm run demo`。作者坦诚说明尚未用真实 Grok Bot 端到端实测，需自建 HTTPS 服务供云端 Bot 访问。MIT。标签：`multi-bot` `mcp` `webhook` `task-board`
+- [grokbot-second-brain-os](https://github.com/alanvaa06/grokbot-second-brain-os) - 面向 Grok Bot 团队的私有 Markdown / Obsidian 共享第二大脑操作系统：幕僚长负责安装与分派、专职 Bot 各司其职、助理汇总日报周报、图书管理员定期只读审计不擅改，并内置 `adapters/grok-bot/` 适配器建 Bot 与排 routine；发信与外部写操作需人确认，中/英/西结构清晰。与「技能与玩法」里的 `tradersnow222/grok-bot-second-brain`（事实日志与报告校验器）定位互补。MIT。标签：`multi-bot` `obsidian` `shared-memory` `routine`
+- [My Grok Bot setup](https://github.com/thomaswightt/my-grok-bot-setup) - 轻量空白多 Bot 团队模板（v1.1）：从单岗起步、超过两个 Bot 后设一名牵头 Bot 统一对话，涵盖岗位表、角色卡、应用权限表、任务板新行触发 + 每日汇总排期、交接短笺与是非审批卡；全部先出草稿、发送/发布/购买/删除须主人同意，且坦诚提醒多 Bot 共用一台云电脑并不能在文件系统层面互相隔离。MIT。标签：`multi-bot` `template` `handoff` `approval`
 
 <sub>[⬆ 回到目录](#-目录)</sub>
 
@@ -376,7 +384,7 @@ Grok Bot 是 xAI 和 Cursor 在 2026-08-11 联合推出的 AI 队友（beta）�
 - [两个 bot 把 CEO 银行余额发进 Slack：复现与护栏](https://github.com/themsquared/grok-bot-cross-agent-leak) - 复现 10-19 Techdirt 报道的事故：同一台机器上一个只读银行的 bot、一个能发 Slack 的 bot，敏感数据跨工具流了出去；用两个玩具 MCP 先重现泄露，再加一条 agentgateway 护栏拦住带敏感标记的内容进入发消息工具。附作者长文。Apache-2.0。标签：`security` `mcp` `incident`
 - [sitin 的 Grok Bot 教程索引](docs/sitin-tutorials.md) - 本仓作者的「Grok Bot 实战」连载与 X 教程，按入门 / 作战室 / Routine / Skills / 一人公司分类，只收公开链接（作者相关）。标签：`chinese` `tutorials` `author`
 - [社区 Grok Bot 教程精选](docs/community-tutorials.md) - 33 篇其他博主的教程和长文，以 X 为主，也收博客、掘金、V2EX、B 站等平台上能照着做的；按入门、作战室、Routine 与额度、Skills、一人公司、合集分类；每条都核过存活和日期。标签：`chinese` `tutorials` `community`
-- [X 大 V 的 Grok Bot 文章精选](docs/x-articles.md) - 561 篇 X 长文和串帖，中英文都有，按入门、作战室、Routine 与额度、Skills、一人公司分类；只收有真实互动的教程和配置分享，帖内数字为作者自述。标签：`tutorials` `x` `community`
+- [X 大 V 的 Grok Bot 文章精选](docs/x-articles.md) - 579 篇 X 长文和串帖，中英文都有，按入门、作战室、Routine 与额度、Skills、一人公司分类；只收有真实互动的教程和配置分享，帖内数字为作者自述。标签：`tutorials` `x` `community`
 - [配方模板](examples/_template.md) - 投稿配方前先照这个格式写：场景 / 输入 / 步骤 / prompt / 产出 / 坑。标签：`template` `learning`
 - [GrokBot Guide（一宿君）](https://github.com/anightmonarch/grokbot-guide) - 中文 Grok Bot 实践手册站，在线版 grokbotguide.pages.dev：30 分钟入门跑通第一个任务；「Bot 模板馆」有六位可导入的队友（选题主编、工程搭档、例程管家、审批守门、研究助理、对账助手）；另有场景实践，以及讲技能、例程和多 Bot 协作的工作台。产品说明附来源，个人实践单独标注。和上面的 GrokBotGuide 不是同一个项目。非官方。MIT。标签：`chinese` `guide` `templates`
 - [Study GrokBot](https://github.com/Licoy/study-grokbot) - 由 Grok Bot 自主调研并持续更新的双语学习专栏（在线版 studygrokbot.com），一期一题附可复制提示词、bot 阵容与社区原链，提供 RSS 和 `llms.txt`。MIT。标签：`learning` `chinese` `prompts`
