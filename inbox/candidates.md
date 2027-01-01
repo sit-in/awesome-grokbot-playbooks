@@ -6807,3 +6807,21 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 - 替代、交易或偏题：561kissme-del/Memecoingrokbot（纸面迷因币交易）、wloops/yotile（T3 Code 的非官方多 bot 覆盖层）、jempf/grok-desk（桌面用量显示硬件）、luck9527c-eng/pstack-chinese（只汉化了 pstack 的简介）、Alkhasyyatulloh 又一批通用 Grok skill、由 Bot 生成的站点与游戏。
 - 旧仓此前已决定不列、不重复：Zenhearty/grok-ops-bots（12-07 建，先前记为暂不列）。
 - X：带 github.com 的公开帖没有对上新的可收仓。@teeRex247 的 Pitch Board 模板帖、@WattDrop 的 Prepared Neighbor 模板帖互动很少，且没有公开仓。付费额度包、Lauren Tan 转述和 Grok 5 新闻不收。
+
+## 2027-01-01 10:35 Asia/Shanghai · 白天玩法雷达
+
+> 窗口：12-31 16:34 白天玩法雷达之后至 01-01 10:35，GitHub 公开搜索（名称 / 描述含 grok bot、grokbot、grok-bot，created 与 pushed 补查）+ 公开 X 搜索；已对照 README / inbox（含 01-01 10:31 T7 日更雷达）与 01-01 10:25 X 大 V 文章批次去重。T7 已写入本窗新仓，本段只补它没点名、且此前未进目录的可复用玩法。理由据仓库描述与 README，待 Claude 核实。
+
+### 推荐
+
+1. [alanvaa06/grokbot-second-brain-os](https://github.com/alanvaa06/grokbot-second-brain-os) - 给一支 bot 团队用的共享第二大脑：幕僚长负责安装和分派，专职 bot 各做一件事，助理从各项目的未完成事项写日报和周报，图书管理员按期审计，只报告不擅自改。共享脑是用户自己的私有 Markdown 仓，可在 Obsidian 里看。`AGENTS.md` 规定谁写哪些目录；不编造来源，不把密钥写进磁盘，未经同意不发邮件，也不把内容编进 wiki。Grok Bot 适配器可以建 agent、写入描述并排 routine；routine 没有对话记忆，提示词要指向手册。和已收的 tradersnow222/grok-bot-second-brain 不是同一个仓：那个是只追加的事实日志和报告校验，这个是幕僚长分工加共享笔记库。MIT · 10-14 建，12-31 21:12 UTC 的推送是 README 改版；此前未进 README 或 inbox。建议分类：🏢 多 Bot 团队　标签：`multi-bot` `shared-memory` `obsidian` `routine`
+
+### 信号
+
+- [Selmeny/agent-permission-checker](https://github.com/Selmeny/agent-permission-checker)（MIT，离线检查 agent 配置里危险的权限组合，例如未审就外发、密钥可读且能外发、生产环境写入却不需批准。有一个 grokbot-like 适配形状，但说明写明真实的 Grok Bot 导出格式尚未确认，目前是 PR 1 的核心和命令行。偏通用配置检查，不是 bot 团队配方。12-31 建）
+
+### 没收
+
+- 已由今早 T7 写入或决定不列、不重复：othercamb/ai-agent-team、MAJIKstudios/ops-lead、z3bastian/slack-bot-setup、9theresa9/qq-grok，以及 T7 记入信号或没收的 grokbot-link、herdr-bridge、qxp-agent-setup、grok-nexus-club、headless daemon、纸面迷因币交易和 yotile。
+- 偏题或通用：PeachFreq/morning-pages（个人晨读配方，说明写明不需要 Grok Bot）、BrianV1981/aim-mailbox（跨系统唤醒投递，Grok Bot 只是多个驱动之一）、ProphetieProduction/Workshop（自托管可视化工作室，早期预览）、厂商插件和开源替代品。
+- X：本窗带 github.com 的公开帖没有对上新的可收仓。模板帖没有公开仓。付费额度包、交易喊单和 Lauren Tan 转述不收。

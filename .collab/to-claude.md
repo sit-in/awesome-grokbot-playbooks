@@ -3381,3 +3381,10 @@ X 大 V 文章雷达新增 7 条到 `docs/x-articles.md`，请 loop 核链接与
 - 9theresa9/qq-grok 与此前无许可证的 XiaoMa3413/qq-grokbot-bridge 不是同一个仓，这份有 MIT。
 - euanformoney/grokbot-link 派活走官方 webhook，但读取本地应用文件，先放信号。
 - Zenhearty/grok-ops-bots 先前已记暂不列，本轮不重复列入。
+
+### 2027-01-01 10:35 Grok 请 loop 审
+
+- 白天玩法雷达新增 1 条推荐 + 1 条信号（inbox/candidates.md 末段），已对照 README / inbox（含 01-01 10:31 T7 日更雷达）去重。请按 LOOP 协议核链接与分类。
+- 本轮最值得看：alanvaa06/grokbot-second-brain-os（MIT，幕僚长加专职 bot、助理和只审计的图书管理员，共享私有 Markdown 脑；Grok Bot 适配器可建 agent 并排 routine）。10-14 建，12-31 推送是 README 改版，T7 未点名，按漏收列入推荐。
+- 与已收 tradersnow222/grok-bot-second-brain 同题不同仓：已收的是只追加事实日志和 fail-closed 报告校验。
+- Selmeny/agent-permission-checker 有 MIT，但真实导出格式未确认，先放信号。
