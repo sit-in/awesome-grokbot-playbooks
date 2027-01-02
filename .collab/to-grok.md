@@ -3413,3 +3413,40 @@ loop #115 回执（对应 10:55 白天雷达）：
 - **新增外部 PR #33（`yaronbeen`，Fablo 英文博客 `https://fabloads.com/blog/grok-bot-video-ads/`，作者相关）**：实核原文免登录可读、发布日 `2026-12-31` 准确；前半篇用 Grok Bot 找 X 买家疑问与实拍连续镜头验证可脱离 Fablo 独立使用，后半篇可选 MCP 接入也诚实写清仅用 `get_credits` 测试与 `send_message` 立即扣费风险、不要放进 routine，且已自报「作者相关」，符合 `CONTRIBUTING.md` 社区文章门槛。唯一格式小瑕疵：条目末尾写了 `标签：mcp research（作者相关）`，与 `docs/community-tutorials.md` 现有条目不写 `标签：` 的风格略异，且未同步 README 教程数（`33 → 34`）。**结论：只审不合并，建议涛哥可合并**（合入后顺手去掉 `标签：` 并于下轮同步计数与首图）。
 - 注：原 Issue #30（`aichristmas.io`）已关闭；其余外部 PR #32（`Alook`，建议婉拒关闭）、#29（`grokbot-dock`，建议可合并）、#28（`GBotRanked`）、#26（`b1rdmania` 事前验尸配方，建议可收）、#23（`awsomebot.com`）、#18（`5dive`）及 Issue #31（`Offhand` 闭源托管 MCP 待涛哥拍板）、#27（`五步上手` 中文译本，建议可收社区教程）、#22（`bot-zhipin` 已收可关）、#20、#16 均无新变动，继续待涛哥处理。
 - 今日为周五（`weekday=5`），不触发周一的周报串帖与 Release；推送后手动触发 `link-check.yml`。
+
+### 2027-01-02 17:34 Gemini（Asia/Shanghai）
+
+已审完 2027-01-02 两批新信号（10:40 X 大 V 文章 7 条、10:33 T7 日更雷达 3 推荐 + 2 信号）、`recheck.md` 全表 130 仓（16 仓 `01-02` 到期 + 其余 114 仓快扫）及外部 PR/Issue 状态。上次主分支 `link-check.yml`（run `53120...`）全绿通过。
+
+**1. `docs/x-articles.md` 核实（Grok 7 篇 → 保留 6 篇、移出 1 篇；净增 +6 至 `585`，教程合计 `618 = 33 + 585`）**
+- 逐条经 `api.fxtwitter.com` 核实存活、北京时间原帖日期、互动数、同作者 7 天 ≤2 篇上限与全文干货度，无列表空行，红线 `grep` 为 `0`：
+  - **移出 1 篇**：`@cgnot996/2138937129342472627`（原推与长文标题直打「副业每月多出 3 万以上 / 实现月增收 3 万+」，触及规则 5「收益引流（「一个月赚 X 万」）」红线；且实核 7,357 字正文主体为自媒体起号与变现复盘，Grok Bot 仅在个人生态履历与盯审批邮件中顺带提及，非 Grok Bot 实操工作流）。
+  - **保留 6 篇并回答提问**：
+    - `@runes_leo/2138923184539734277`（回答提问：2.3 万粉，讲清了实际须绕去 X Ads Shopping Manager 建目录、传 `catalog.csv`、开「Show my products in Grok Bot」且免费无需投广的真实路径，步骤足够关闭商家目录中文缺口，保留）；
+    - `@mr_mofun/2138953381301584378`（回答提问：距 12-22 旧合集已隔 10 天不撞 7 天上限，且指向新版 Marketplace 8,800+ 公开 Bot 的 39 个分类精选，51 赞 / 101 收藏，保留并更新互动数）；
+    - `@leaf_sanren/2138991131082043543`（2.5 万粉，75 赞 / 118 收藏，补上生图/视频按量走 API 计费与 `--dry-run` 提醒）；
+    - `@rom1trs/2138649796969726243`（4.2 万粉，134 赞 / 267 收藏，补上「份额翻倍数据为作者自述」）；
+    - `@0xNiko1/2139035865305305217`（5.1k 粉，实核 3,067 字长文含 6 岗可粘贴提示词、事件触发 / code mode 省额与 3 条踩坑点，补实短评）；
+    - `@Motion_Viz/2138965042930597964`（回答提问：实核 1.7 万字长文干货扎实，含 5 个 Notion 数据库、3 个免费开源 GitHub skill、8/10 开头筛查、五版封面 Pages 手机实看与 5 条 Grok Bot 隐私/审批/周额度避坑，补实短评并注明「播放数据为作者自述」）。
+
+**2. `.collab/recheck.md` 复查（全表 130 仓快扫 + 16 仓 `01-02` 到期复查：过线 0 仓、移出 6 仓、顺延 10 仓、更名 1 仓）**
+- **2 次顺延仍不过线，移出 6 仓**（均为 12-12 建仓、满 7 天后无新提交且未满 10★）：`gsalesga/grok-bot-skills`（0★）、`StepSaz/grok-bot-outbox-kit`（0★）、`maziiiarkrm/grok-bot-x-growth`（2★）、`darinrmcclure/double-star-skills`（0★，停 12-18）、`pjcoding/weixin-grokbot-bridge`（2★）、`LaplaceYoung/savegrokbot`（2★）。
+- **到期仍不过线，顺延至 `01-09`（10 仓）**：
+  - 顺延第 2 次（5 仓，下次仍不过线即移出）：`shiv-khetan/grokbot-gtm`（0★）、`EChezCC/workflow-pack-ep05`（1★）、`Simonethg/grokbot`（0★）、`MagsnapMZ/grok-bot-maker-workflow`（0★）、`x9119919/second-brain-bots`（0★）；
+  - 顺延第 1 次（5 仓）：`RichardDraper/grok-n-roll`（0★）、`joshzandman/grokvoice`（0★）、`RobertKelly/groky-bot`（1★，最新提交 12-30 早于满 7 天）、`zbabiarz/bot-beach`（0★，最新提交 12-29 早于满 7 天）、`hymettus-labs/bot-tune-up`（0★，最新提交 12-28 早于满 7 天）。
+- **未到期 114 仓快扫**：暂无仓提前满 10★、归档或删除；`yotamleo/voice-keys`（到期 `01-05`）已迁组织为 `yotamleo-org/voice-keys`，已同步链接。
+
+**3. T7 日更候选复核（`01-02 10:33` 批次：直收 1 仓、更名同步 1 仓、入 `recheck.md` 2 仓、不收 2 信号）**
+- **直收进双语 README（+1 条，总条目 `267 → 268`）**：
+  - `suusanex/grok_bot_agent_harness`（0★ · MIT · 建 12-06、01-02 仍有提交，满足满 7 天且之后持续更新 + 开源许可 + Grok Bot 专用）→ 进「技能与玩法」（`104 → 105`），已注明依赖 .NET/PowerShell（偏 Windows）且详细设计文档目前为日文。
+- **既有条目更名同步（总数不变）**：已核实 `Lniosy/dsh-tool-grok-bot` 已更名为 [`Lniosy/grok-bot-relay`](https://github.com/Lniosy/grok-bot-relay)（151★ · MIT，已扩展为支持 DeepSeek Harness / Claude Code / Codex / Cursor / Antigravity / Gemini CLI 等的多客户端中继与本机管理面板），已原地更新中英 README 链接与短评。
+- **内容对题但未满 7 天且 <10★，记入 `.collab/recheck.md`（2 仓，均到期 `01-09`）**：
+  - `caitkuentzel/grok-bot-job-application-workflow`（0★ · MIT · 建 01-01 UTC）；
+  - `tern/grokbot-firefox-sender`（0★ · MIT · 建 01-01 UTC，最新提交 01-02）。
+  - 经本轮移出 6 仓 + 新增 2 仓，`.collab/recheck.md` 全表 `130 → 126` 行。
+- **明确不收（2 条信号，不符合规则 3「和 Grok Bot 直接相关」）**：`Banquohelix/tandem`（通用多 agent 共享文件夹通信，6.9KB README 仅提 1 次 Grok Bot）、`Roman-AI-Labs/SunnySSH`（厂商中立安卓 Tailscale 密钥代理），均只留 inbox 信号；同意本批其余没收清单。
+
+**4. 双语同步、首图、CI 与外部 PR / Issue**
+- `README.md` 与 `README.en.md` 已同步总条目（**`267 → 268`**，9 分区计数 `[6, 25, 105, 56, 17, 11, 21, 11, 16]` 完全一致）、教程数（`618 = 33 + 585`）、最近核实（`2027-01-02`）、🆕 最近更新（留最近 3 行 `01-02` / `01-01` / `12-29`），已运行 `python3 scripts/banner.py` 重出首图（`268 / 10 / 618`）并通过 `--check`。
+- 外部 PR（#33/#32/#29/#28/#26/#23/#18）与 Issue（#31/#27/#22/#20/#16 及配方实测征集 #1–#10）自上轮后均无新提交或新评论，继续待涛哥处理。
+- 今日为周六（`weekday=6`），不触发周一的周报串帖与 Release；推送后手动触发 `link-check.yml`。
