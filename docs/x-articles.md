@@ -224,8 +224,8 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [30 个可一键免费添加的公开 Grok Bot 分类合集](https://x.com/mr_mofun/status/2135340942651781588) — @mr_mofun · 2026-12-22 · 按舰队与省钱、开发与云构建、视频与设计、情报与雷达四大类整理 30 个公开 Bot，每条附一句话定位与一键添加链接；32 赞 / 52 收藏 · 中文
 - [Muse 太蠢像豆包？3 步用更强的 AI 控制 Muse 当后台工具人](https://x.com/laizhi2001/status/2136837993176428631) — @laizhi2001 · 2026-12-26 · X 长文：用免费的 Offhand MCP 把 Muse 接成自定义连接器，让 Grok Bot 等更强的 Agent 给它派活；附可复制的接入指令，配每分钟检查的静默脚本，没活不烧额度，付款或删除前先问（约 6.2k 粉，40 赞 / 44 收藏） · 中文
 - [在 Grok Bot 聊天里做完一支 AI 视频：接 PixVerse 插件](https://x.com/KinGao476942/status/2138286560919560697) — @KinGao476942 · 2026-12-30 · 给出一句建 Bot 提示词（新建 PixVerse bot 并连接 PixVerse 插件），从分镜、提示词到出片和用自然语言改片都在同一对话里完成，手机端也能用；约 2.1 万粉、156 赞 / 104 收藏 · 中文
-- [39 个值得装的公开 Grok Bot 分类精选（工程、项目管理、插件封装等）](https://x.com/mr_mofun/status/2138953381301584378) — @mr_mofun · 2027-01-01 · 从 8,800+ 公开 Bot 中按类别挑出 39 个，每条一句话说明用途并附 Marketplace 添加链接，适合挑现成 Bot 起步；37 赞 / 75 收藏 · 中文
-- [一句话让 Grok Bot 装好谷歌 gemini-api-cli：画图、配音、长视频和 PDF 直出](https://x.com/leaf_sanren/status/2138991131082043543) — @leaf_sanren · 2027-01-01 · 讲清了怎么给 Bot 加多模态能力：去 AI Studio 取 Key，把帖子丢给 Bot 让它安装 CLI、跑 install-skill 并配好 Key，产物直接落本地文件夹；约 2.5 万粉，53 赞 / 78 收藏 · 中文
+- [39 个值得装的公开 Grok Bot 分类精选（工程、项目管理、插件封装等）](https://x.com/mr_mofun/status/2138953381301584378) — @mr_mofun · 2027-01-01 · 从 8,800+ 公开 Bot 中按类别挑出 39 个，每条一句话说明用途并附 Marketplace 添加链接，适合挑现成 Bot 起步；51 赞 / 101 收藏 · 中文
+- [一句话让 Grok Bot 装好谷歌 gemini-api-cli：画图、配音、长视频和 PDF 直出](https://x.com/leaf_sanren/status/2138991131082043543) — @leaf_sanren · 2027-01-01 · 讲清了怎么给 Bot 加多模态能力：去 AI Studio 取 Key，把帖子丢给 Bot 让它安装 CLI、跑 install-skill 并配好 Key，产物直接落本地文件夹；提醒生图和视频按量走 API 计费，执行前可先用 `--dry-run` 确认（约 2.5 万粉，75 赞 / 118 收藏） · 中文
 
 ## 中文 · 出海一人公司与内容
 
@@ -283,7 +283,6 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [我是如何用 Grok Bot 在 5 周内把 X 粉丝做到 5,000 的（中文版）](https://x.com/miguelrodrov/status/2138237012536606759) — @miguelrodrov · 2026-12-30 · X 长文中文版：11 月 17 日 67 粉到 12 月 23 日破 5,000 粉，逐段复盘 5 周里怎么用 Grok Bot 做 X 增长，数据为作者自述；约 6.9k 粉、195 赞 / 215 收藏 · 中文
 - [我是如何用 Grok Bot 在 3 周内把 X 认证曝光做到 500K 的（V2 中文版）](https://x.com/miguelrodrov/status/2138573397864935759) — @miguelrodrov · 2026-12-31 · X 长文 V2 中文版，按天记录三周做到 50 万认证曝光的 Bot 配置与真实数据，补上初版漏掉的内容，数据为作者自述；约 6.9k 粉、337 赞 / 414 收藏 · 中文
 - [把自己的小站接进 Grok Bot 商家目录：Shopping Manager 建目录实测](https://x.com/runes_leo/status/2138923184539734277) — @runes_leo · 2027-01-01 · 讲清了商家接入的真实路径：要先去 X Ads 的 Shopping Manager 建目录，导入 catalog.csv，再打开「Show my products in Grok Bot」开关，之后 Bot 会带签名爬站验证；全程免费，不用投广告；约 2.3 万粉 · 中文
-- [2 万粉复盘：县城上班族下班用 AI 做自媒体副业](https://x.com/cgnot996/status/2138937129342472627) — @cgnot996 · 2027-01-01 · X 长文：按 0→3k→1 万→2 万三段复盘选题、高收藏教程、开源项目和线下分享怎么带粉，附可复制的「副业实操选题库」提示词，还提到让 Grok Bot 在后台盯审批邮件；约 2.1 万粉，481 赞 / 679 收藏 · 中文
 
 ## 英文精选
 
@@ -632,9 +631,9 @@ X 上其他作者写的 Grok Bot 长文、串帖和实操分享，按主题分�
 - [My X views went up over 3.5x in one month with a content system built with AI](https://x.com/BentoBoiNFT/status/2136114687024513095) — @BentoBoiNFT · 2026-12-24 · 用 Grok Bot 搭自定义 X 看板、找同领域超出作者平时 3 倍浏览的帖子，再交 Claude 按语气指南起草，每篇发前仍由人工改审，30 天 120 万+ 浏览为作者自述（约 21.9 万粉、307 赞 / 437 收藏） · 英文
 - [How I got 6,000 followers on X in 60 days using Grok Bot (step-by-step)](https://x.com/TonyChanBuilds/status/2138032463335321772) — @TonyChanBuilds · 2026-12-30 · X 长文第二版，60 天从 39 粉到 6,000，补上了 12 月中增长停滞那段的复盘与调整，涨粉数据为作者自述（约 6.7k 粉、361 赞 / 390 收藏） · 英文
 - [If you run an online store, get it into Grok Bot's shopping cart today](https://x.com/Teslaconomics/status/2138425917252813143) — @Teslaconomics · 2026-12-31 · 讲清 Grok Bot 购物合作计划对商家的意义，并给出 4 步接入：在 CDN 或 bot 管理里放行 Grok Bot、用工作邮箱登录商家门户认领站点、上传商品目录；约 53 万粉、136 赞 / 62 收藏 · 英文
-- [How we doubled AI-search share of voice with Grok Bot AEO in 6 weeks](https://x.com/rom1trs/status/2138649796969726243) — @rom1trs · 2026-12-31 · 用 Grok Bot 跑 AEO 闭环：每天在 Peec 追踪 350 个提示词在 ChatGPT、Perplexity、AI Overviews 的曝光，读团队 Slack 找选题、批量写面向大模型的文章，外联邮件由人最后审批；约 4.2 万粉，125 赞 / 268 收藏 · 英文
-- [Grok Bot for small business：6 个 Bot 分管收件箱、发票和客户](https://x.com/0xNiko1/status/2139035865305305217) — @0xNiko1 · 2027-01-02 · X 长文：小生意按岗位配 6 个 Bot（收件箱、开票催款、客户跟进等），逐个说明职责和配置思路；约 5.2k 粉 · 英文
-- [Evolving Content in 2027 with Grok Bot (Full Guide)](https://x.com/Motion_Viz/status/2138965042930597964) — @Motion_Viz · 2027-01-01 · X 长文：一套可移植的内容生产系统，用 Grok Bot Agent 配 Notion 数据库跑选题、制作和多平台分发；约 1.6 万粉 · 英文
+- [How we doubled AI-search share of voice with Grok Bot AEO in 6 weeks](https://x.com/rom1trs/status/2138649796969726243) — @rom1trs · 2026-12-31 · 用 Grok Bot 跑 AEO 闭环：每天在 Peec 追踪 350 个提示词在 ChatGPT、Perplexity、AI Overviews 的曝光，读团队 Slack 找选题、批量写面向大模型的文章，外联邮件由人最后审批，份额翻倍数据为作者自述（约 4.2 万粉，134 赞 / 267 收藏） · 英文
+- [Grok Bot for small business：6 个 Bot 分管收件箱、发票和客户](https://x.com/0xNiko1/status/2139035865305305217) — @0xNiko1 · 2027-01-02 · X 长文：小生意按一岗一 Bot 拆出收件箱、跟进、催款、对账、客服雷达与幕僚长 6 个岗位，只起草不代发，强调事件触发与 code mode 省额，并列出共用云电脑隔离、记忆非唯一事实源等 3 个踩坑点；约 5.1k 粉 · 英文
+- [Evolving Content in 2027 with Grok Bot (Full Guide)](https://x.com/Motion_Viz/status/2138965042930597964) — @Motion_Viz · 2027-01-01 · 1.7 万字英文长文：用 Grok Bot 配 5 个 Notion 数据库和 3 个免费开源 GitHub skill（`last30days-skill` / `ffmpeg-skill` / `humanizer`）跑选题、8/10 开头筛查、五版封面 Pages 手机实看与评论回写任务，文末附 5 条 Grok Bot 隐私、审批与周额度避坑提示，播放数据为作者自述（约 1.6 万粉） · 英文
 
 ## 不收的例子
 
