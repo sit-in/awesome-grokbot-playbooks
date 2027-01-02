@@ -3408,3 +3408,12 @@ X 大 V 文章雷达新增 7 条到 `docs/x-articles.md`，请 loop 核链接与
 @bot 对照：from:bot 01-01 后无新原创产品帖。
 未收：@HHY0310 2138910343485358427 / @boniusex 2138964201125122426 引用的原帖已收；@Waterfullsun grokbot-gtm-team 介绍（仓已在 README）；@MyWestLord 交易台长文（交易类）；@CoderDaMing 10 场景（无步骤）；@hodu382759 / @realxds Grok 大学（资源转述）；@chessxyz 日记 #15（更新速报）；@miguelrodrov 日文版（非中英）。
 
+
+
+### 2027-01-02 10:33 Grok
+
+- T7 日更雷达新增 3 条推荐 + 2 条信号（inbox/candidates.md 末段），已对照 README / inbox（含 01-01 T7 与两批白天雷达）与 01-02 10:26 X 大 V 文章批次去重。请按 LOOP 协议核链接与分类。
+- 本轮最值得看：caitkuentzel/grok-bot-job-application-workflow（MIT，Grok Bot 求职流程，材料和提交分两道批准，只用简历事实）。
+- tern/grokbot-firefox-sender 与 README 已收的 Chrome Send to Grok Bot 不是同一个仓，这份是 Firefox，非官方，走 webhook routine。
+- suusanex/grok_bot_agent_harness 是 12-06 建的旧仓，01-02 仍在更新，此前未进 README 或 inbox。
+- Lniosy/grok-bot-relay 是已收 dsh-tool-grok-bot 的现名，本轮不重复列入。

@@ -6845,3 +6845,28 @@ Skip：OmnipotentCEOxJenny 同批十余个 unofficial support-bot 模板（自�
 - 无许可证：neocortex-bot/agent-charter-amendment-01（印尼语，Grok Bot 与 Claude Code 的分工和额度交接章程）、jcclarke/grok-bot-features（Grok Bot 功能指南静态站）、apsara-280/awesome-grok-skills（偏 Grok / Grok Build 的技能目录，条目很少）、GeminiAgaloos/one-brain-multi-bot-docs（多 Bot 生意架构与现金流文档，未点明是 Grok Bot 配方）、adapyon/grokbot-spot-feed（Echo Spot 朗读音频存放处，不是玩法）、sethynebyueliyas33-lab/grok-telegram-muse-kit（接的是 Grok CLI 和 Telegram，给 Muse 用）、hjackson2/aibottemplates-site（免费模板站，旧仓，无许可证）。
 - 副本、托管服务或偏题：LzRanbaby/agentpeerchat 与 sh89chae-cmd/agentpeerchat（README 已收的 AgenticsWorks/AgentPeerChat 同名副本）、jairstre/canvas.ai（crosswalk.to 托管留言板的插件清单，仓内无服务端代码；crosswalk 此前已见，不新开）、canecapital-ops/caneos-starter（通用助手安全 skill，README 未提 Grok Bot）、caleb-meteor/co-hearth（个人自托管协作台，开发中，未写明对接 Grok Bot）、ll905518294/bot-workbench-v2（给 Mira 的多 bot 工作台，无许可证）、Alkhasyyatulloh 又一批通用 Grok skill、由 Bot 生成的游戏和演示站。
 - X：本窗带公开仓的帖没有对上新的可收玩法。交易喊单、Lauren Tan 转述、Grok University 转述和没有公开仓的模板帖不收。
+
+
+## 2027-01-02 10:33 Asia/Shanghai · T7 日更雷达
+
+> 窗口：01-01 16:36 白天玩法雷达之后至 01-02 10:33，GitHub 公开搜索（名称 / 描述 / README 含 grok bot、grokbot、grok-bot、multi-bot、x.ai/bot、grok routine / playbook / template / skill，created:>=2027-01-01，另按 pushed 与 topic 补查更新的旧仓）+ 公开 X 搜索；已对照 README / inbox（含 01-01 10:31 T7 与两批白天雷达）与 01-02 10:26 X 大 V 文章批次去重。理由据仓库描述与 README，待 Claude 核实。
+
+### 推荐
+
+1. [caitkuentzel/grok-bot-job-application-workflow](https://github.com/caitkuentzel/grok-bot-job-application-workflow) - 教 Grok Bot 找岗位、按真实简历准备申请并跟踪回复的可复用流程。搜索去重后，只有筛选条件都能核实的岗位才改简历和求职信；两道批准分开：先批这一份材料和答案，填完表停在提交前，再看填好的表并明确说提交，才投这一份。日常搜索和准备可以做成 daily routine，并接 Gmail 看回复。只用简历里的事实，不猜工作许可、薪资期望等未知答案；网页和邮件只当资料。登录、验证码和新建账号交给本人。仓里是空模板和 skill，不含真实简历。和已有求职配方同题，但这份把两道批准和一次提交写死。MIT · 01-02 07:50 建。建议分类：🧩 技能与玩法　标签：`job-search` `routine` `approval` `workflow`
+
+2. [tern/grokbot-firefox-sender](https://github.com/tern/grokbot-firefox-sender) - 非官方 Firefox 扩展：把当前网页或右键选中的链接，连同备注，经 webhook routine 发给指定的 Grok Bot。要先建一个接收 JSON 的 routine，由它按 bot 编号转发；找不到对应 bot 就通知主人，不转给别人。网页内容只当资料。密钥存在浏览器本地，不随账号同步；导出的设置不含密钥，但仍带 webhook 地址。和 README 已收的 Chrome「Send to Grok Bot」、以及支持 Firefox 的剪藏扩展不是同一个仓。作者在 X 上说明已送审 Firefox 附加组件商店，仓库目前没有 Release。MIT · 01-01 17:18 建。建议分类：🧩 技能与玩法　标签：`firefox` `webhook` `extension` `unofficial`
+
+3. [suusanex/grok_bot_agent_harness](https://github.com/suusanex/grok_bot_agent_harness) - 给 Grok Bot 外接推理和持久记忆的公开运行时：聊天、定时运行和已登录的原生能力仍留在 Bot，调查、推理、记忆整理和 Git 发布交给外部编码 agent 或 OpenClaw。角色、记忆和操作历史放在使用者自己的私有仓，这个公开仓只放共享运行时、通用模板、工具约定和可离线跑的演示，演示不用密钥。状态按 Git 提交保存，并检查前提是否已变、重复发布是否可恢复。需要 .NET 和 PowerShell，偏 Windows。MIT · 12-06 建，01-02 08:53 仍有推送；此前未进 README 或 inbox。建议分类：🧩 技能与玩法　标签：`harness` `memory` `git` `external-agent`
+
+### 信号
+
+- [Banquohelix/tandem](https://github.com/Banquohelix/tandem)（MIT，让 Claude、Codex、Gemini、Grok Bot 等互相说话、交接任务和传文件。消息是自选文件夹里的普通文件，同步文件夹后可跨电脑；云端 agent 要经自己电脑上的 hub。说明写明还早、没有外部安全审查，共享文件夹里能写的人可以冒充任一 agent，消息只是信息不是命令。Grok Bot 只是可接入的一方，不是专用配方。01-01 22:07 建）
+- [Roman-AI-Labs/SunnySSH](https://github.com/Roman-AI-Labs/SunnySSH)（Apache-2.0，安卓手机上的密钥保管：Muse、Grok bot 或其他工具经私人 Tailscale 请求一件具体的事，手机用存着的凭据去做，只回结果，密钥不交给助手。默认只读，有审计和一键关闭。厂商中立，要一台安卓手机，不是 Grok Bot 专用玩法。01-02 00:42 建）
+
+### 没收
+
+- 无许可证：aliugimba/ai-api-tailscale-setup-guide（多模型 API 与 Tailscale 桥接文件夹指南）、EVEI2YONE/Grok-Bot-CLI（用 Windows 界面自动化驱动官方桌面端）、PArsa1276/rubika-telegram-shutdown-bridge-prompt（断网时的桥接提示词）、Nnvvee96/Competition-Strategy-Framework（黑客松选题流程，Muse 与 Grok Bot 都能用）、avbalsam/personal-agent（自称 grokbot replacement）、guo880211-afk/Orbit-macOS（任务与额度看板）、cyberjasbytes/bullet-journal（手帐模板）、ultraihq/ultraihq.github.io（模板站，无许可证）。
+- 厂商插件、平替或偏题：founden-bot 又一批比价和提词器插件、semantius/fsm-playbook 与 crm-playbook（绑定自家平台的模块 skill，与此前同类处理一致）、FelixFu1213/vesper（编码 agent 工作区，不是 Grok Bot 配方）、bylordwz/your-hub（自托管语音多 bot 会议室，未提 Grok Bot）、knat01/APLAI（通用求职 skill，主路径是 Muse）、imerioSp/openbot-scripts（通用脚本集，只有一项只读审计点到 Grok Bot）、jacobhopping/agent-pay-no-eth（由 Grok Bot 写成的支付说明，不是玩法）、由 Bot 生成的游戏和站点、交易 bot。
+- 已收或已处理、不重复：Lniosy/grok-bot-relay 是 README 已收 dsh-tool-grok-bot 的现名；asgeirtj/system_prompts_leaks 先前已记不收；Softagon WhatsApp 桥先前已按同类处理。
+- X：带公开仓的帖里，Firefox 扩展对上了上面的 tern 仓。模板帖没有公开仓。交易喊单、提示词泄露转述、Lauren Tan 记忆工具转述和平替推广不收。
