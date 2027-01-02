@@ -48,6 +48,7 @@
 
 ## Skills 与连接
 
+- [Turn a question on X into a video ad with Grok Bot](https://fabloads.com/blog/grok-bot-video-ads/) — Fablo Team · 博客 · 英文。用公开 X 帖子找出买家疑问，再设计一个能验证卖点的连续镜头。研究部分可独立使用；可选的 MCP 接入只用 `get_credits` 测试，`send_message` 可能立即扣费，别放进定时任务。标签：`mcp` `research`（作者相关） · 2026-12-31
 - [把 Grok Bot 和本地 Agent 打通：Webhook + GitHub Action](https://x.com/fankaishuoai/status/2111361067041673452) — @fankaishuoai · 本地 Agent 写任务文档，推到仓库后触发 Bot 的 webhook 接活 · 2026-10-17
 - [用 Tailscale SSH 连接 Grok Bot 云电脑（保姆级）](https://x.com/SpringHaoAI/status/2095915259521585458) — @SpringHaoAI · X 长文：从自己电脑 SSH 进 bot 的云电脑，传文件、看日志、写脚本。⚠️ 开 SSH 等于扩大权限面，用完关掉，别暴露公网 · 2026-09-05
 
